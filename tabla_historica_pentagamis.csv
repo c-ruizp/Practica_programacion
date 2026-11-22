@@ -1,0 +1,1066 @@
+SEASON,FECHA,JUGADOR,ID_JUGADOR,EQUIPO,PARTIDO,PTS,REB,AST,STL,BLK,LINEA,VIGENTE,SUPERADO_POR,FECHA_SUPERADO,LINEA_MEJOR
+1973-74,1973-10-13,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL @ GOS,29,13,1,0,6,29-13-1-0-6,False,Bob Lanier,1974-11-13,40-24-4-1-6
+1973-74,1973-10-13,Geoff Petrie,77844,Portland Trail Blazers,POR vs. CAP,29,3,9,6,0,29-3-9-6-0,False,Rick Barry,1974-10-29,30-10-11-9-1
+1973-74,1973-10-17,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL vs. GOS,22,11,5,1,8,22-11-5-1-8,False,Kareem Abdul-Jabbar,1975-11-14,35-19-9-1-8
+1973-74,1973-10-19,Nate Archibald,76054,Kansas City-Omaha Kings,KCK @ POR,21,4,13,4,1,21-4-13-4-1,False,Rick Barry,1976-11-30,28-5-19-5-1
+1973-74,1973-10-24,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL vs. BUF,31,21,5,5,4,31-21-5-5-4,True,,,
+1973-74,1973-10-27,Dave Bing,76166,Detroit Pistons,DET @ POR,18,1,15,2,1,18-1-15-2-1,False,Norm Van Lier,1976-02-17,18-8-15-3-1
+1973-74,1973-10-28,Elmore Smith,78188,Los Angeles Lakers,LAL vs. POR,12,16,2,0,17,12-16-2-0-17,True,,,
+1973-74,1973-10-28,Jerry West,78497,Los Angeles Lakers,LAL vs. POR,24,3,14,5,1,24-3-14-5-1,False,Rick Barry,1976-11-30,28-5-19-5-1
+1973-74,1973-11-02,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL @ CLE,35,16,11,5,0,35-16-11-5-0,False,Nikola Jokić,2024-03-11,35-17-12-6-2
+1973-74,1973-11-09,Sidney Wicks,78520,Portland Trail Blazers,POR vs. BUF,31,7,12,0,1,31-7-12-0-1,False,Kareem Abdul-Jabbar,1976-03-05,35-20-12-3-2
+1973-74,1973-11-14,Bob Lanier,600005,Detroit Pistons,DET vs. POR,41,16,3,1,3,41-16-3-1-3,False,Bob McAdoo,1975-01-17,43-17-4-2-3
+1973-74,1973-11-14,Sidney Wicks,78520,Portland Trail Blazers,POR @ DET,29,5,12,2,1,29-5-12-2-1,False,Pete Maravich,1974-11-10,30-11-12-4-1
+1973-74,1973-11-15,Lou Hudson,77074,Atlanta Hawks,ATL vs. POR,38,5,5,1,2,38-5-5-1-2,False,Kareem Abdul-Jabbar,1975-01-19,50-15-11-1-3
+1973-74,1973-11-25,John Brisker,76256,Seattle SuperSonics,SEA @ KCK,47,14,5,1,0,47-14-5-1-0,False,Kareem Abdul-Jabbar,1975-01-19,50-15-11-1-3
+1973-74,1973-11-29,Rick Barry,600013,Golden State Warriors,GOS vs. POR,22,6,9,6,1,22-6-9-6-1,False,Rick Barry,1974-10-29,30-10-11-9-1
+1973-74,1973-12-01,Jerry West,78497,Los Angeles Lakers,LAL @ POR,26,0,10,3,1,26-0-10-3-1,False,Rick Barry,1974-10-29,30-10-11-9-1
+1973-74,1973-12-05,Bob McAdoo,77498,Buffalo Braves,BUF vs. POR,37,14,1,2,3,37-14-1-2-3,False,Bob McAdoo,1974-11-19,43-19-1-5-3
+1973-74,1973-12-07,Charlie Scott,78097,Phoenix Suns,PHX vs. CAP,40,3,6,4,1,40-3-6-4-1,False,Bob McAdoo,1975-03-18,51-20-6-4-2
+1973-74,1973-12-08,Bob Lanier,600005,Detroit Pistons,DET vs. POR,28,23,1,2,4,28-23-1-2-4,False,Kareem Abdul-Jabbar,1975-12-28,28-24-7-2-6
+1973-74,1973-12-14,Fred Brown,76272,Seattle SuperSonics,SEA vs. CAP,8,5,5,6,3,8-5-5-6-3,False,Rick Barry,1975-01-21,38-6-5-7-3
+1973-74,1973-12-18,Rick Barry,600013,Golden State Warriors,GOS vs. BOS,32,5,6,3,1,32-5-6-3-1,False,Sidney Wicks,1975-01-10,33-11-7-5-2
+1973-74,1973-12-21,Dave Cowens,76462,Boston Celtics,BOS @ POR,27,19,8,1,2,27-19-8-1-2,False,Kareem Abdul-Jabbar,1975-11-14,35-19-9-1-8
+1973-74,1973-12-21,John Havlicek,76970,Boston Celtics,BOS @ POR,26,5,13,2,0,26-5-13-2-0,False,Rick Barry,1976-11-30,28-5-19-5-1
+1973-74,1973-12-21,Bob Lanier,600005,Detroit Pistons,DET vs. GOS,20,18,12,1,3,20-18-12-1-3,False,Larry Bird,1982-01-13,28-19-15-3-3
+1973-74,1973-12-26,Lou Hudson,77074,Atlanta Hawks,ATL vs. PHL,35,9,4,8,0,35-9-4-8-0,False,Micheal Ray Richardson,1985-10-30,38-11-11-9-0
+1973-74,1973-12-26,Jim Fox,76747,Seattle SuperSonics,SEA vs. LAL,25,30,9,1,3,25-30-9-1-3,True,,,
+1973-74,1973-12-27,Rick Barry,600013,Golden State Warriors,GOS vs. POR,32,14,7,2,1,32-14-7-2-1,False,Kareem Abdul-Jabbar,1976-03-05,35-20-12-3-2
+1973-74,1973-12-28,Jim Fox,76747,Seattle SuperSonics,SEA vs. POR,24,19,6,5,0,24-19-6-5-0,False,Larry Bird,1981-02-11,36-21-6-5-3
+1973-74,1973-12-29,Nate Thurmond,600001,Golden State Warriors,GOS vs. LAL,18,29,2,1,4,18-29-2-1-4,False,Kareem Abdul-Jabbar,1975-12-14,27-34-6-2-8
+1973-74,1974-01-01,Ernie DiGregorio,76568,Buffalo Braves,BUF @ POR,20,9,25,2,0,20-9-25-2-0,True,,,
+1973-74,1974-01-01,Sidney Wicks,78520,Portland Trail Blazers,POR vs. BUF,26,10,14,1,1,26-10-14-1-1,False,Magic Johnson,1981-03-29,33-15-17-6-1
+1973-74,1974-01-08,Geoff Petrie,77844,Portland Trail Blazers,POR vs. KCK,27,1,12,4,0,27-1-12-4-0,False,Pete Maravich,1974-11-10,30-11-12-4-1
+1973-74,1974-01-08,Larry Steele,78245,Portland Trail Blazers,POR vs. KCK,12,6,8,7,2,12-6-8-7-2,False,Walt Frazier,1975-12-23,21-7-9-7-2
+1973-74,1974-01-08,Sidney Wicks,78520,Portland Trail Blazers,POR vs. KCK,27,11,8,2,1,27-11-8-2-1,False,Pete Maravich,1974-11-10,30-11-12-4-1
+1973-74,1974-01-19,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL vs. POR,34,10,5,1,1,34-10-5-1-1,False,Kareem Abdul-Jabbar,1975-01-19,50-15-11-1-3
+1973-74,1974-01-26,Bob Lanier,600005,Detroit Pistons,DET vs. SEA,27,19,5,3,7,27-19-5-3-7,False,Hakeem Olajuwon,1986-04-01,34-22-5-4-7
+1973-74,1974-01-29,Bob McAdoo,77498,Buffalo Braves,BUF vs. GOS,29,15,8,1,4,29-15-8-1-4,False,Kareem Abdul-Jabbar,1975-11-14,35-19-9-1-8
+1973-74,1974-01-31,Jeff Mullins,77662,Golden State Warriors,GOS @ HOU,25,7,8,3,1,25-7-8-3-1,False,Rick Barry,1974-10-29,30-10-11-9-1
+1973-74,1974-02-03,Elmore Smith,78188,Los Angeles Lakers,LAL vs. POR,4,13,3,1,8,4-13-3-1-8,False,Bill Walton,1974-10-22,15-20-5-1-9
+1973-74,1974-02-03,Jerry West,78497,Los Angeles Lakers,LAL vs. POR,19,14,10,7,1,19-14-10-7-1,False,Kevin Garnett,1999-12-14,22-15-10-7-1
+1973-74,1974-02-09,Rick Barry,600013,Golden State Warriors,GOS vs. KCK,41,7,11,2,1,41-7-11-2-1,False,Walt Frazier,1977-03-31,41-7-11-6-1
+1973-74,1974-02-12,John Havlicek,76970,Boston Celtics,BOS @ GOS,34,4,5,4,2,34-4-5-4-2,False,Rick Barry,1975-01-21,38-6-5-7-3
+1973-74,1974-02-12,Rick Barry,600013,Golden State Warriors,GOS vs. BOS,37,14,9,3,0,37-14-9-3-0,False,Terry Cummings,1987-01-16,39-15-10-6-0
+1973-74,1974-02-12,Sidney Wicks,78520,Portland Trail Blazers,POR vs. PHX,24,8,7,3,4,24-8-7-3-4,False,Bill Walton,1976-01-23,27-22-8-3-4
+1973-74,1974-02-15,Bernie Fryer,76761,Portland Trail Blazers,POR vs. BOS,27,3,10,6,0,27-3-10-6-0,False,Rick Barry,1974-10-29,30-10-11-9-1
+1973-74,1974-02-17,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL vs. NYK,32,23,6,1,4,32-23-6-1-4,False,Kareem Abdul-Jabbar,1978-11-17,32-23-9-1-8
+1973-74,1974-02-19,Sam Lacey,77326,Kansas City-Omaha Kings,KCK vs. LAL,16,22,2,4,3,16-22-2-4-3,False,Darnell Hillman,1976-12-23,19-22-5-4-7
+1973-74,1974-02-19,Sidney Wicks,78520,Portland Trail Blazers,POR @ NYK,34,12,6,0,1,34-12-6-0-1,False,Kareem Abdul-Jabbar,1975-01-07,39-14-9-0-4
+1973-74,1974-02-20,Curtis Perry,77835,Milwaukee Bucks,MIL vs. ATL,13,19,2,6,1,13-19-2-6-1,False,Larry Bird,1982-12-12,36-19-3-6-3
+1973-74,1974-02-20,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL vs. ATL,32,12,5,2,7,32-12-5-2-7,False,Hakeem Olajuwon,1986-04-01,34-22-5-4-7
+1973-74,1974-02-22,Clifford Ray,77917,Chicago Bulls,CHI vs. POR,12,14,8,1,6,12-14-8-1-6,False,Kareem Abdul-Jabbar,1975-11-14,35-19-9-1-8
+1973-74,1974-02-22,Norm Van Lier,78406,Chicago Bulls,CHI vs. POR,19,4,15,3,0,19-4-15-3-0,False,Rick Barry,1976-11-30,28-5-19-5-1
+1973-74,1974-02-22,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL @ HOU,38,10,5,0,2,38-10-5-0-2,False,Kareem Abdul-Jabbar,1975-01-07,39-14-9-0-4
+1973-74,1974-02-24,Lucius Allen,76027,Milwaukee Bucks,MIL @ KCK,31,4,6,6,0,31-4-6-6-0,False,Rick Barry,1974-11-03,41-4-10-6-0
+1973-74,1974-02-27,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL vs. LAL,33,16,5,2,5,33-16-5-2-5,False,Kareem Abdul-Jabbar,1975-12-13,41-18-5-4-6
+1973-74,1974-02-28,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL vs. DET,18,10,9,1,4,18-10-9-1-4,False,Kareem Abdul-Jabbar,1975-11-14,35-19-9-1-8
+1973-74,1974-03-02,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL vs. SEA,31,15,7,2,5,31-15-7-2-5,False,Kareem Abdul-Jabbar,1979-12-18,39-16-9-2-5
+1973-74,1974-03-03,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL vs. HOU,44,12,3,4,4,44-12-3-4-4,False,Anthony Davis,2016-10-26,50-15-5-5-4
+1973-74,1974-03-05,Bob Lanier,600005,Detroit Pistons,DET @ GOS,21,18,6,3,4,21-18-6-3-4,False,Bill Walton,1976-01-23,27-22-8-3-4
+1973-74,1974-03-05,Rick Barry,600013,Golden State Warriors,GOS vs. DET,36,9,4,2,1,36-9-4-2-1,False,Spencer Haywood,1974-12-04,37-14-4-2-4
+1973-74,1974-03-05,Larry Steele,78245,Portland Trail Blazers,POR vs. LAL,15,5,10,9,2,15-5-10-9-2,False,Larry Bird,1985-02-18,30-12-10-9-2
+1973-74,1974-03-10,Bob McAdoo,77498,Buffalo Braves,BUF vs. POR,29,28,4,1,5,29-28-4-1-5,True,,,
+1973-74,1974-03-12,Bob Lanier,600005,Detroit Pistons,DET vs. GOS,25,19,11,1,3,25-19-11-1-3,False,Larry Bird,1982-01-13,28-19-15-3-3
+1973-74,1974-03-14,George Johnson,77149,Golden State Warriors,GOS vs. NYK,10,22,0,2,5,10-22-0-2-5,False,Bill Walton,1974-10-25,16-25-2-2-5
+1973-74,1974-03-15,Bob Lanier,600005,Detroit Pistons,DET vs. MIL,19,19,7,3,7,19-19-7-3-7,True,,,
+1973-74,1974-03-15,Connie Hawkins,76972,Los Angeles Lakers,LAL vs. GOS,21,10,9,4,2,21-10-9-4-2,False,Bob Lanier,1975-03-27,26-11-9-5-2
+1973-74,1974-03-15,Elmore Smith,78188,Los Angeles Lakers,LAL vs. GOS,25,12,0,0,11,25-12-0-0-11,False,Kareem Abdul-Jabbar,1975-12-03,29-21-2-2-11
+1973-74,1974-03-17,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL @ CHI,38,22,2,0,5,38-22-2-0-5,False,Bob Lanier,1974-11-13,40-24-4-1-6
+1973-74,1974-03-18,Sam Lacey,77326,Kansas City-Omaha Kings,KCK vs. POR,8,20,7,2,3,8-20-7-2-3,False,Kareem Abdul-Jabbar,1975-12-28,28-24-7-2-6
+1973-74,1974-03-20,Dick Snyder,78213,Seattle SuperSonics,SEA vs. GOS,30,8,10,1,2,30-8-10-1-2,False,Kareem Abdul-Jabbar,1975-01-19,50-15-11-1-3
+1973-74,1974-03-22,Dave Cowens,76462,Boston Celtics,BOS vs. POR,21,21,5,2,6,21-21-5-2-6,False,Kareem Abdul-Jabbar,1975-12-14,27-34-6-2-8
+1973-74,1974-03-24,Cazzie Russell,78045,Golden State Warriors,GOS @ PHX,46,2,5,2,1,46-2-5-2-1,False,Rick Barry,1975-01-23,55-5-5-7-1
+1973-74,1974-03-24,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL @ POR,43,13,3,2,2,43-13-3-2-2,False,Bob McAdoo,1975-01-17,43-17-4-2-3
+1973-74,1974-03-24,Sidney Wicks,78520,Portland Trail Blazers,POR vs. MIL,22,16,10,2,1,22-16-10-2-1,False,Kareem Abdul-Jabbar,1976-03-05,35-20-12-3-2
+1973-74,1974-03-26,Butch Beard,76130,Golden State Warriors,GOS vs. POR,23,9,13,2,0,23-9-13-2-0,False,Micheal Ray Richardson,1980-02-19,26-9-14-6-0
+1973-74,1974-03-26,George Johnson,77149,Golden State Warriors,GOS vs. POR,18,18,3,0,9,18-18-3-0-9,False,Kareem Abdul-Jabbar,1975-10-28,30-20-5-0-9
+1973-74,1974-03-26,Rick Barry,600013,Golden State Warriors,GOS vs. POR,64,10,9,5,0,64-10-9-5-0,True,,,
+1973-74,1974-03-27,Larry Steele,78245,Portland Trail Blazers,POR vs. GOS,28,5,9,3,1,28-5-9-3-1,False,Rick Barry,1974-10-29,30-10-11-9-1
+1974-75,1974-10-18,Bill Walton,78450,Portland Trail Blazers,POR vs. CLE,18,24,5,2,4,18-24-5-2-4,False,Kareem Abdul-Jabbar,1975-12-14,27-34-6-2-8
+1974-75,1974-10-22,Bill Walton,78450,Portland Trail Blazers,POR @ GOS,15,20,5,1,9,15-20-5-1-9,False,Hakeem Olajuwon,1989-12-12,25-20-5-3-9
+1974-75,1974-10-25,Rick Barry,600013,Golden State Warriors,GOS @ POR,34,13,4,7,0,34-13-4-7-0,False,John Drew,1978-01-29,45-17-4-7-0
+1974-75,1974-10-25,Bill Walton,78450,Portland Trail Blazers,POR vs. GOS,16,25,2,2,5,16-25-2-2-5,False,Kareem Abdul-Jabbar,1975-12-14,27-34-6-2-8
+1974-75,1974-10-27,Elmore Smith,78188,Los Angeles Lakers,LAL vs. PHX,15,8,1,4,5,15-8-1-4-5,False,Elvin Hayes,1974-11-13,21-11-3-6-6
+1974-75,1974-10-29,Bob McAdoo,77498,Buffalo Braves,BUF @ GOS,35,20,1,2,2,35-20-1-2-2,False,Elvin Hayes,1975-02-12,35-20-5-2-3
+1974-75,1974-10-29,Rick Barry,600013,Golden State Warriors,GOS vs. BUF,30,10,11,9,1,30-10-11-9-1,True,,,
+1974-75,1974-10-29,Bill Walton,78450,Portland Trail Blazers,POR vs. LAL,12,16,9,1,5,12-16-9-1-5,False,Kareem Abdul-Jabbar,1975-11-14,35-19-9-1-8
+1974-75,1974-11-03,Rick Barry,600013,Golden State Warriors,GOS @ POR,41,4,10,6,0,41-4-10-6-0,False,Walt Frazier,1977-03-31,41-7-11-6-1
+1974-75,1974-11-09,Rick Barry,600013,Golden State Warriors,GOS vs. NYK,32,5,5,5,1,32-5-5-5-1,False,Sidney Wicks,1975-01-10,33-11-7-5-2
+1974-75,1974-11-09,Charlie Scott,78097,Phoenix Suns,PHX @ HOU,32,1,13,1,0,32-1-13-1-0,False,Gail Goodrich,1975-03-09,34-3-14-5-0
+1974-75,1974-11-10,Pete Maravich,77459,New Orleans Jazz,NOJ vs. POR,30,11,12,4,1,30-11-12-4-1,False,Magic Johnson,1981-03-29,33-15-17-6-1
+1974-75,1974-11-13,Bob Lanier,600005,Detroit Pistons,DET vs. MIL,40,24,4,1,6,40-24-4-1-6,True,,,
+1974-75,1974-11-13,Bob Dandridge,76500,Milwaukee Bucks,MIL @ DET,28,12,6,3,2,28-12-6-3-2,False,Bob McAdoo,1975-03-18,51-20-6-4-2
+1974-75,1974-11-13,Elvin Hayes,76979,Washington Bullets,WAS vs. KCK,21,11,3,6,6,21-11-3-6-6,False,Hakeem Olajuwon,1987-03-10,38-17-6-7-12
+1974-75,1974-11-16,Larry Steele,78245,Portland Trail Blazers,POR vs. LAL,12,11,9,10,0,12-11-9-10-0,False,Alvin Robertson,1986-02-18,20-11-10-10-0
+1974-75,1974-11-19,Bob McAdoo,77498,Buffalo Braves,BUF vs. GOS,43,19,1,5,3,43-19-1-5-3,True,,,
+1974-75,1974-11-19,Rick Barry,600013,Golden State Warriors,GOS @ BUF,31,9,7,3,1,31-9-7-3-1,False,Sidney Wicks,1975-01-10,33-11-7-5-2
+1974-75,1974-11-19,Jim Price,77883,Milwaukee Bucks,MIL vs. PHX,43,1,6,6,0,43-1-6-6-0,False,Michael Jordan,1987-02-22,43-4-6-8-5
+1974-75,1974-11-20,Bob Lanier,600005,Detroit Pistons,DET vs. PHX,26,16,9,0,3,26-16-9-0-3,False,Kareem Abdul-Jabbar,1975-11-14,35-19-9-1-8
+1974-75,1974-11-20,Elvin Hayes,76979,Washington Bullets,WAS vs. BUF,30,14,0,3,7,30-14-0-3-7,False,Bob McAdoo,1975-10-25,36-15-2-3-7
+1974-75,1974-11-22,Phil Chenier,76386,Washington Bullets,WAS @ POR,36,4,6,4,1,36-4-6-4-1,False,Lucius Allen,1975-02-26,39-6-8-4-1
+1974-75,1974-11-23,Rick Barry,600013,Golden State Warriors,GOS @ DET,45,5,6,2,1,45-5-6-2-1,False,Bob McAdoo,1975-03-18,51-20-6-4-2
+1974-75,1974-11-23,Fred Brown,76272,Seattle SuperSonics,SEA @ POR,40,5,8,7,0,40-5-8-7-0,False,Clyde Drexler,1988-02-26,42-5-9-8-1
+1974-75,1974-11-24,Sam Lacey,77326,Kansas City-Omaha Kings,KCK vs. CLE,12,22,7,3,1,12-22-7-3-1,False,Kareem Abdul-Jabbar,1975-11-08,24-22-7-3-1
+1974-75,1974-12-03,Nate Thurmond,600001,Chicago Bulls,CHI vs. POR,9,14,9,0,8,9-14-9-0-8,False,Kareem Abdul-Jabbar,1975-11-14,35-19-9-1-8
+1974-75,1974-12-04,Spencer Haywood,76981,Seattle SuperSonics,SEA @ MIL,37,14,4,2,4,37-14-4-2-4,False,Kareem Abdul-Jabbar,1975-12-13,41-18-5-4-6
+1974-75,1974-12-04,Wes Unseld,78392,Washington Bullets,WAS vs. POR,6,21,6,4,3,6-21-6-4-3,False,Larry Bird,1981-02-11,36-21-6-5-3
+1974-75,1974-12-05,Jim Chones,76392,Cleveland Cavaliers,CLE vs. KCK,16,9,1,7,3,16-9-1-7-3,False,Kareem Abdul-Jabbar,1976-03-14,30-12-8-7-3
+1974-75,1974-12-05,Clifford Ray,77917,Golden State Warriors,GOS @ PHX,10,13,9,3,3,10-13-9-3-3,False,Kareem Abdul-Jabbar,1976-03-07,25-17-10-3-3
+1974-75,1974-12-06,Bob McAdoo,77498,Buffalo Braves,BUF vs. POR,38,18,3,2,2,38-18-3-2-2,False,Elvin Hayes,1975-02-26,39-19-5-2-3
+1974-75,1974-12-12,Rick Barry,600013,Golden State Warriors,GOS @ ATL,41,8,10,3,0,41-8-10-3-0,False,Isiah Thomas,1983-02-08,46-10-11-4-0
+1974-75,1974-12-15,Elmore Smith,78188,Los Angeles Lakers,LAL @ POR,11,23,5,1,6,11-23-5-1-6,False,Kareem Abdul-Jabbar,1975-12-14,27-34-6-2-8
+1974-75,1974-12-15,Geoff Petrie,77844,Portland Trail Blazers,POR vs. LAL,23,6,10,2,2,23-6-10-2-2,False,Alvan Adams,1976-01-23,23-10-10-2-5
+1974-75,1974-12-17,Sidney Wicks,78520,Portland Trail Blazers,POR vs. MIL,25,19,8,2,2,25-19-8-2-2,False,Bill Walton,1976-01-23,27-22-8-3-4
+1974-75,1974-12-19,Bob McAdoo,77498,Buffalo Braves,BUF @ CLE,49,11,1,0,4,49-11-1-0-4,False,Moses Malone,1982-03-13,49-12-3-1-5
+1974-75,1974-12-22,Gail Goodrich,76832,Los Angeles Lakers,LAL vs. POR,44,3,10,3,0,44-3-10-3-0,False,Isiah Thomas,1983-02-08,46-10-11-4-0
+1974-75,1974-12-23,Rick Barry,600013,Golden State Warriors,GOS vs. PHX,43,8,7,1,1,43-8-7-1-1,False,Rick Barry,1974-12-26,46-9-10-1-1
+1974-75,1974-12-26,Rick Barry,600013,Golden State Warriors,GOS vs. POR,46,9,10,1,1,46-9-10-1-1,False,Kareem Abdul-Jabbar,1975-01-19,50-15-11-1-3
+1974-75,1974-12-28,Dave Cowens,76462,Boston Celtics,BOS @ GOS,32,18,2,3,0,32-18-2-3-0,False,Dave Cowens,1975-02-28,33-19-8-4-0
+1974-75,1974-12-30,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL vs. BUF,31,23,7,0,3,31-23-7-0-3,False,Kareem Abdul-Jabbar,1978-11-17,32-23-9-1-8
+1974-75,1974-12-30,Wes Unseld,78392,Washington Bullets,WAS vs. CLE,10,28,6,2,3,10-28-6-2-3,False,Kareem Abdul-Jabbar,1975-12-14,27-34-6-2-8
+1974-75,1975-01-02,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL vs. ATL,52,10,1,0,2,52-10-1-0-2,False,Joe Barry Carroll,1983-03-05,52-14-1-1-5
+1974-75,1975-01-02,Walt Frazier,76750,New York Knicks,NYK vs. PHX,32,7,6,6,0,32-7-6-6-0,False,Rick Barry,1975-12-21,32-8-6-7-0
+1974-75,1975-01-04,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL vs. HOU,37,10,6,0,2,37-10-6-0-2,False,Kareem Abdul-Jabbar,1975-01-07,39-14-9-0-4
+1974-75,1975-01-07,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL @ KCK,39,14,9,0,4,39-14-9-0-4,False,Alvan Adams,1977-02-22,47-18-12-0-5
+1974-75,1975-01-08,Phil Chenier,76386,Washington Bullets,WAS @ PHX,26,4,6,7,2,26-4-6-7-2,False,Kareem Abdul-Jabbar,1976-03-14,30-12-8-7-3
+1974-75,1975-01-09,Rick Barry,600013,Golden State Warriors,GOS vs. NYK,33,6,4,5,1,33-6-4-5-1,False,Sidney Wicks,1975-01-10,33-11-7-5-2
+1974-75,1975-01-10,Sidney Wicks,78520,Portland Trail Blazers,POR @ PHX,33,11,7,5,2,33-11-7-5-2,False,Hakeem Olajuwon,1992-02-26,33-12-9-5-4
+1974-75,1975-01-17,Bob McAdoo,77498,Buffalo Braves,BUF vs. GOS,43,17,4,2,3,43-17-4-2-3,False,Joe Barry Carroll,1987-02-01,43-24-6-3-4
+1974-75,1975-01-18,Wes Unseld,78392,Washington Bullets,WAS vs. GOS,8,15,7,4,1,8-15-7-4-1,False,George McGinnis,1975-10-27,19-16-7-4-2
+1974-75,1975-01-19,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL vs. POR,50,15,11,1,3,50-15-11-1-3,True,,,
+1974-75,1975-01-21,Rick Barry,600013,Golden State Warriors,GOS vs. LAL,38,6,5,7,3,38-6-5-7-3,False,Hakeem Olajuwon,1987-03-10,38-17-6-7-12
+1974-75,1975-01-23,Rick Barry,600013,Golden State Warriors,GOS vs. PHL,55,5,5,7,1,55-5-5-7-1,True,,,
+1974-75,1975-01-25,Wes Unseld,78392,Washington Bullets,WAS vs. CLE,7,20,10,3,2,7-20-10-3-2,False,Kareem Abdul-Jabbar,1976-03-05,35-20-12-3-2
+1974-75,1975-01-27,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL @ NOJ,41,12,5,0,4,41-12-5-0-4,False,Kareem Abdul-Jabbar,1975-12-13,41-18-5-4-6
+1974-75,1975-01-28,Bill Walton,78450,Portland Trail Blazers,POR vs. PHX,12,13,11,0,7,12-13-11-0-7,True,,,
+1974-75,1975-01-31,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL @ PHL,28,19,5,3,5,28-19-5-3-5,False,Hakeem Olajuwon,1986-04-01,34-22-5-4-7
+1974-75,1975-02-01,Bill Walton,78450,Portland Trail Blazers,POR vs. SEA,9,15,14,1,2,9-15-14-1-2,False,Larry Bird,1982-01-13,28-19-15-3-3
+1974-75,1975-02-05,Sam Lacey,77326,Kansas City-Omaha Kings,KCK vs. POR,8,14,7,8,2,8-14-7-8-2,True,,,
+1974-75,1975-02-08,Rick Barry,600013,Golden State Warriors,GOS vs. PHX,17,4,11,4,2,17-4-11-4-2,False,Alvan Adams,1975-11-28,17-10-11-4-2
+1974-75,1975-02-12,Elvin Hayes,76979,Washington Bullets,WAS vs. MIL,35,20,5,2,3,35-20-5-2-3,False,Bill Walton,1976-01-11,36-22-6-2-3
+1974-75,1975-02-12,Wes Unseld,78392,Washington Bullets,WAS vs. MIL,17,21,9,2,0,17-21-9-2-0,False,Kareem Abdul-Jabbar,1976-01-06,20-22-10-2-5
+1974-75,1975-02-14,Nate Archibald,76054,Kansas City-Omaha Kings,KCK @ BUF,30,3,16,3,0,30-3-16-3-0,False,Magic Johnson,1981-03-29,33-15-17-6-1
+1974-75,1975-02-15,Curtis Perry,77835,Phoenix Suns,PHX vs. ATL,26,22,1,3,0,26-22-1-3-0,False,Bill Walton,1976-01-23,27-22-8-3-4
+1974-75,1975-02-18,Bob McAdoo,77498,Buffalo Braves,BUF vs. PHX,41,11,5,4,2,41-11-5-4-2,False,Bob McAdoo,1975-03-18,51-20-6-4-2
+1974-75,1975-02-18,Walt Frazier,76750,New York Knicks,NYK vs. GOS,34,6,8,4,1,34-6-8-4-1,False,Lucius Allen,1975-02-26,39-6-8-4-1
+1974-75,1975-02-19,Nate Archibald,76054,Kansas City-Omaha Kings,KCK vs. LAL,27,4,8,3,2,27-4-8-3-2,False,Bill Walton,1976-01-23,27-22-8-3-4
+1974-75,1975-02-23,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL vs. PHX,28,24,4,2,3,28-24-4-2-3,False,Kareem Abdul-Jabbar,1975-12-28,28-24-7-2-6
+1974-75,1975-02-25,Sidney Wicks,78520,Portland Trail Blazers,POR vs. PHL,25,15,4,6,2,25-15-4-6-2,False,Charles Barkley,1986-03-01,27-18-6-6-2
+1974-75,1975-02-26,Bob Lanier,600005,Detroit Pistons,DET vs. MIL,26,8,8,3,2,26-8-8-3-2,False,Bob Lanier,1975-03-27,26-11-9-5-2
+1974-75,1975-02-26,Lucius Allen,76027,Los Angeles Lakers,LAL vs. POR,39,6,8,4,1,39-6-8-4-1,False,Bob Lanier,1976-12-29,40-13-9-4-2
+1974-75,1975-02-26,Elvin Hayes,76979,Washington Bullets,WAS vs. SEA,39,19,5,2,3,39-19-5-2-3,False,Kareem Abdul-Jabbar,1978-01-24,39-20-6-2-4
+1974-75,1975-02-28,Dave Cowens,76462,Boston Celtics,BOS vs. MIL,33,19,8,4,0,33-19-8-4-0,False,DeMarcus Cousins,2018-01-22,44-23-10-4-1
+1974-75,1975-03-06,John Drew,76598,Atlanta Hawks,ATL vs. GOS,38,15,4,3,1,38-15-4-3-1,False,Bob McAdoo,1975-03-18,51-20-6-4-2
+1974-75,1975-03-09,Jim Davis,76525,Detroit Pistons,DET vs. KCK,21,14,7,5,1,21-14-7-5-1,False,Ron Lee,1977-01-27,28-15-8-6-1
+1974-75,1975-03-09,Elmore Smith,78188,Los Angeles Lakers,LAL vs. HOU,14,16,6,2,8,14-16-6-2-8,False,Kareem Abdul-Jabbar,1975-12-14,27-34-6-2-8
+1974-75,1975-03-09,Gail Goodrich,76832,Los Angeles Lakers,LAL vs. HOU,34,3,14,5,0,34-3-14-5-0,False,Ray Williams,1983-01-29,35-5-14-6-0
+1974-75,1975-03-13,Bob McAdoo,77498,Buffalo Braves,BUF @ GOS,39,25,6,2,1,39-25-6-2-1,True,,,
+1974-75,1975-03-13,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL @ ATL,41,19,3,2,5,41-19-3-2-5,False,Patrick Ewing,1990-01-07,44-22-4-2-7
+1974-75,1975-03-16,Bob McAdoo,77498,Buffalo Braves,BUF @ POR,32,15,3,3,2,32-15-3-3-2,False,Bob McAdoo,1975-03-18,51-20-6-4-2
+1974-75,1975-03-16,Elmore Smith,78188,Los Angeles Lakers,LAL vs. GOS,7,22,7,1,10,7-22-7-1-10,True,,,
+1974-75,1975-03-16,Fred Brown,76272,Seattle SuperSonics,SEA vs. NYK,37,14,4,4,0,37-14-4-4-0,False,Bob McAdoo,1975-03-18,51-20-6-4-2
+1974-75,1975-03-18,Bob McAdoo,77498,Buffalo Braves,BUF @ HOU,51,20,6,4,2,51-20-6-4-2,True,,,
+1974-75,1975-03-18,Sam Lacey,77326,Kansas City-Omaha Kings,KCK vs. ATL,10,14,8,2,4,10-14-8-2-4,False,Elmore Smith,1975-03-23,14-17-8-2-4
+1974-75,1975-03-23,Elmore Smith,78188,Los Angeles Lakers,LAL vs. MIL,14,17,8,2,4,14-17-8-2-4,False,Kareem Abdul-Jabbar,1976-01-06,20-22-10-2-5
+1974-75,1975-03-23,Stu Lantz,77338,Los Angeles Lakers,LAL vs. MIL,8,7,10,2,2,8-7-10-2-2,False,Alvan Adams,1975-11-28,17-10-11-4-2
+1974-75,1975-03-25,Rick Barry,600013,Golden State Warriors,GOS vs. LAL,40,3,6,8,0,40-3-6-8-0,False,Michael Jordan,1987-02-22,43-4-6-8-5
+1974-75,1975-03-25,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL @ PHX,34,21,3,3,4,34-21-3-3-4,False,Hakeem Olajuwon,1986-04-01,34-22-5-4-7
+1974-75,1975-03-27,Bob Lanier,600005,Detroit Pistons,DET @ PHX,26,11,9,5,2,26-11-9-5-2,False,Larry Bird,1985-02-18,30-12-10-9-2
+1974-75,1975-03-30,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL @ NYK,32,11,6,4,4,32-11-6-4-4,False,Hakeem Olajuwon,1987-03-10,38-17-6-7-12
+1974-75,1975-04-04,Kareem Abdul-Jabbar,76003,Milwaukee Bucks,MIL vs. NYK,33,19,5,2,4,33-19-5-2-4,False,Kareem Abdul-Jabbar,1978-01-24,39-20-6-2-4
+1975-76,1975-10-23,Elvin Hayes,76979,Washington Bullets,WAS vs. KCK,29,13,3,4,5,29-13-3-4-5,False,Kareem Abdul-Jabbar,1975-12-13,41-18-5-4-6
+1975-76,1975-10-25,Bob McAdoo,77498,Buffalo Braves,BUF vs. GOS,36,15,2,3,7,36-15-2-3-7,False,Hakeem Olajuwon,1987-03-10,38-17-6-7-12
+1975-76,1975-10-27,George McGinnis,77532,Philadelphia 76ers,PHL vs. LAL,19,16,7,4,2,19-16-7-4-2,False,Dave Cowens,1977-02-27,24-16-10-4-4
+1975-76,1975-10-28,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL @ MIL,30,20,5,0,9,30-20-5-0-9,False,Bob Lanier,1977-02-04,40-21-5-0-9
+1975-76,1975-11-05,Kevin Porter,77876,Detroit Pistons,DET vs. SEA,5,1,16,1,1,5-1-16-1-1,False,Rick Barry,1976-11-30,28-5-19-5-1
+1975-76,1975-11-08,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL @ GOS,24,22,7,3,1,24-22-7-3-1,False,Bill Walton,1976-01-23,27-22-8-3-4
+1975-76,1975-11-08,Alvan Adams,76011,Phoenix Suns,PHX @ BUF,18,8,8,2,3,18-8-8-2-3,False,Kareem Abdul-Jabbar,1976-01-06,20-22-10-2-5
+1975-76,1975-11-12,Bob McAdoo,77498,Buffalo Braves,BUF @ HOU,33,21,1,3,9,33-21-1-3-9,True,,,
+1975-76,1975-11-14,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. PHX,35,19,9,1,8,35-19-9-1-8,True,,,
+1975-76,1975-11-14,Alvan Adams,76011,Phoenix Suns,PHX @ LAL,35,12,8,4,1,35-12-8-4-1,False,Bob Lanier,1976-12-29,40-13-9-4-2
+1975-76,1975-11-14,Larry Steele,78245,Portland Trail Blazers,POR vs. CHI,2,8,13,3,0,2-8-13-3-0,False,Norm Van Lier,1976-02-17,18-8-15-3-1
+1975-76,1975-11-15,Bob Lanier,600005,Detroit Pistons,DET vs. MIL,14,26,4,4,2,14-26-4-4-2,True,,,
+1975-76,1975-11-16,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. CHI,18,15,4,2,8,18-15-4-2-8,False,Kareem Abdul-Jabbar,1975-12-14,27-34-6-2-8
+1975-76,1975-11-18,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL @ BUF,35,16,6,3,3,35-16-6-3-3,False,Larry Bird,1981-02-11,36-21-6-5-3
+1975-76,1975-11-19,Calvin Murphy,77669,Houston Rockets,HOU vs. LAL,17,1,12,6,0,17-1-12-6-0,False,Rick Barry,1976-11-28,20-4-13-6-0
+1975-76,1975-11-19,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL @ HOU,26,21,6,0,8,26-21-6-0-8,False,Kareem Abdul-Jabbar,1975-12-14,27-34-6-2-8
+1975-76,1975-11-21,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. MIL,30,19,6,3,3,30-19-6-3-3,False,Larry Bird,1981-02-11,36-21-6-5-3
+1975-76,1975-11-27,Jim Price,77883,Milwaukee Bucks,MIL vs. GOS,18,3,10,4,2,18-3-10-4-2,False,Julius Erving,1976-11-12,28-7-10-8-2
+1975-76,1975-11-28,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. BUF,18,24,6,0,5,18-24-6-0-5,False,Kareem Abdul-Jabbar,1975-12-14,27-34-6-2-8
+1975-76,1975-11-28,Alvan Adams,76011,Phoenix Suns,PHX vs. POR,17,10,11,4,2,17-10-11-4-2,False,Magic Johnson,1984-01-06,19-10-12-5-2
+1975-76,1975-12-03,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL @ DET,29,21,2,2,11,29-21-2-2-11,True,,,
+1975-76,1975-12-05,Dave Cowens,76462,Boston Celtics,BOS vs. NOJ,34,20,5,3,3,34-20-5-3-3,False,Larry Bird,1981-02-11,36-21-6-5-3
+1975-76,1975-12-10,Dave Cowens,76462,Boston Celtics,BOS vs. MIL,19,19,9,3,0,19-19-9-3-0,False,George McGinnis,1976-02-24,23-22-10-5-0
+1975-76,1975-12-12,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. PHL,34,21,8,1,3,34-21-8-1-3,False,Tim Duncan,2003-03-04,35-21-8-2-4
+1975-76,1975-12-13,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL @ PHX,41,18,5,4,6,41-18-5-4-6,True,,,
+1975-76,1975-12-14,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. DET,27,34,6,2,8,27-34-6-2-8,True,,,
+1975-76,1975-12-17,Alvan Adams,76011,Phoenix Suns,PHX vs. MIL,25,14,12,2,0,25-14-12-2-0,False,Kareem Abdul-Jabbar,1976-03-05,35-20-12-3-2
+1975-76,1975-12-21,Rick Barry,600013,Golden State Warriors,GOS @ POR,32,8,6,7,0,32-8-6-7-0,False,Magic Johnson,1980-11-07,32-9-7-8-0
+1975-76,1975-12-23,Walt Frazier,76750,New York Knicks,NYK @ MIL,21,7,9,7,2,21-7-9-7-2,False,Julius Erving,1976-11-12,28-7-10-8-2
+1975-76,1975-12-25,Nate Archibald,76054,Kansas City Kings,KCK @ PHX,39,2,16,5,0,39-2-16-5-0,True,,,
+1975-76,1975-12-26,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. POR,41,20,3,1,9,41-20-3-1-9,True,,,
+1975-76,1975-12-28,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. BOS,28,24,7,2,6,28-24-7-2-6,True,,,
+1975-76,1975-12-30,Bob McAdoo,77498,Buffalo Braves,BUF vs. MIL,40,11,8,2,1,40-11-8-2-1,False,Bob McAdoo,1976-02-17,42-12-9-2-2
+1975-76,1975-12-30,Sam Lacey,77326,Kansas City Kings,KCK @ CLE,17,13,12,2,4,17-13-12-2-4,False,Chris Mullin,1995-04-04,25-13-13-2-4
+1975-76,1976-01-02,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. GOS,25,21,7,0,7,25-21-7-0-7,False,Kareem Abdul-Jabbar,1978-11-17,32-23-9-1-8
+1975-76,1976-01-03,Elvin Hayes,76979,Washington Bullets,WAS vs. PHL,37,10,4,7,2,37-10-4-7-2,False,Hakeem Olajuwon,1987-03-10,38-17-6-7-12
+1975-76,1976-01-04,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. POR,39,15,5,5,1,39-15-5-5-1,False,Charles Barkley,1988-11-30,41-22-5-6-1
+1975-76,1976-01-06,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL @ BUF,20,22,10,2,5,20-22-10-2-5,True,,,
+1975-76,1976-01-11,Nate Archibald,76054,Kansas City Kings,KCK vs. DET,31,3,16,2,0,31-3-16-2-0,False,Magic Johnson,1981-03-29,33-15-17-6-1
+1975-76,1976-01-11,Paul Westphal,78500,Phoenix Suns,PHX vs. NYK,19,10,8,3,3,19-10-8-3-3,False,Bill Walton,1976-01-23,27-22-8-3-4
+1975-76,1976-01-11,Bill Walton,78450,Portland Trail Blazers,POR @ ATL,36,22,6,2,3,36-22-6-2-3,False,Bob McAdoo,1978-02-14,40-22-7-2-3
+1975-76,1976-01-13,Tom Boerwinkle,76192,Chicago Bulls,CHI vs. LAL,21,18,11,2,0,21-18-11-2-0,False,Kareem Abdul-Jabbar,1976-03-05,35-20-12-3-2
+1975-76,1976-01-13,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL @ CHI,35,21,2,3,6,35-21-2-3-6,True,,,
+1975-76,1976-01-15,Bob McAdoo,77498,Buffalo Braves,BUF @ PHX,45,21,6,2,0,45-21-6-2-0,False,Luka Dončić,2022-12-27,60-21-10-2-1
+1975-76,1976-01-21,Alvan Adams,76011,Phoenix Suns,PHX @ BOS,23,12,7,3,2,23-12-7-3-2,False,Bill Walton,1976-01-23,27-22-8-3-4
+1975-76,1976-01-23,Alvan Adams,76011,Phoenix Suns,PHX vs. HOU,23,10,10,2,5,23-10-10-2-5,False,David Robinson,1994-02-17,34-10-10-2-10
+1975-76,1976-01-23,Bill Walton,78450,Portland Trail Blazers,POR vs. LAL,27,22,8,3,4,27-22-8-3-4,True,,,
+1975-76,1976-01-24,Wes Unseld,78392,Washington Bullets,WAS @ PHX,19,16,3,8,1,19-16-3-8-1,False,Hakeem Olajuwon,1990-11-27,34-20-4-8-3
+1975-76,1976-01-28,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. PHX,28,17,6,3,5,28-17-6-3-5,False,Kareem Abdul-Jabbar,1978-03-17,31-17-6-3-5
+1975-76,1976-02-06,Alvan Adams,76011,Phoenix Suns,PHX vs. GOS,33,10,7,2,4,33-10-7-2-4,False,Kareem Abdul-Jabbar,1979-12-18,39-16-9-2-5
+1975-76,1976-02-17,Bob McAdoo,77498,Buffalo Braves,BUF vs. POR,42,12,9,2,2,42-12-9-2-2,False,LeBron James,2006-02-15,43-12-11-2-4
+1975-76,1976-02-17,Norm Van Lier,78406,Chicago Bulls,CHI vs. PHX,18,8,15,3,1,18-8-15-3-1,False,Magic Johnson,1981-03-29,33-15-17-6-1
+1975-76,1976-02-20,Mike Newlin,77710,Houston Rockets,HOU vs. MIL,22,7,15,1,0,22-7-15-1-0,False,John Lucas,1978-02-21,23-8-15-5-0
+1975-76,1976-02-21,Sam Lacey,77326,Kansas City Kings,KCK vs. POR,20,12,7,5,2,20-12-7-5-2,False,Kareem Abdul-Jabbar,1976-03-14,30-12-8-7-3
+1975-76,1976-02-22,George McGinnis,77532,Philadelphia 76ers,PHL @ GOS,21,19,8,4,1,21-19-8-4-1,False,Charles Barkley,1986-04-11,29-19-9-5-4
+1975-76,1976-02-24,George McGinnis,77532,Philadelphia 76ers,PHL @ POR,23,22,10,5,0,23-22-10-5-0,True,,,
+1975-76,1976-02-24,Alvan Adams,76011,Phoenix Suns,PHX vs. KCK,30,15,8,2,1,30-15-8-2-1,False,Kareem Abdul-Jabbar,1976-03-05,35-20-12-3-2
+1975-76,1976-02-29,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. CLE,26,11,7,4,5,26-11-7-4-5,False,Kareem Abdul-Jabbar,1978-03-31,29-18-7-4-6
+1975-76,1976-03-02,Norm Van Lier,78406,Chicago Bulls,CHI @ POR,7,10,14,4,0,7-10-14-4-0,False,Sam Lacey,1977-01-29,9-10-14-4-0
+1975-76,1976-03-05,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. GOS,35,20,12,3,2,35-20-12-3-2,True,,,
+1975-76,1976-03-07,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. CHI,25,17,10,3,3,25-17-10-3-3,False,Larry Bird,1982-01-13,28-19-15-3-3
+1975-76,1976-03-12,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. NYK,29,26,7,0,5,29-26-7-0-5,True,,,
+1975-76,1976-03-13,Calvin Murphy,77669,Houston Rockets,HOU vs. GOS,25,5,16,0,0,25-5-16-0-0,False,Rick Barry,1976-11-30,28-5-19-5-1
+1975-76,1976-03-14,Nate Archibald,76054,Kansas City Kings,KCK vs. ATL,21,4,16,1,0,21-4-16-1-0,False,Rick Barry,1976-11-30,28-5-19-5-1
+1975-76,1976-03-14,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. BUF,30,12,8,7,3,30-12-8-7-3,True,,,
+1975-76,1976-03-14,Elmore Smith,78188,Milwaukee Bucks,MIL vs. PHX,19,12,1,5,6,19-12-1-5-6,False,Darryl Dawkins,1983-11-03,22-15-2-5-6
+1975-76,1976-03-16,Bob McAdoo,77498,Buffalo Braves,BUF @ POR,29,14,8,2,3,29-14-8-2-3,False,Kareem Abdul-Jabbar,1976-04-04,34-17-9-3-3
+1975-76,1976-03-21,Jim Price,77883,Milwaukee Bucks,MIL @ LAL,15,4,13,3,2,15-4-13-3-2,False,Maurice Cheeks,1979-12-01,18-6-15-3-2
+1975-76,1976-03-23,George Johnson,77149,Golden State Warriors,GOS vs. ATL,0,10,4,3,8,0-10-4-3-8,False,Kareem Abdul-Jabbar,1978-11-28,27-16-4-4-11
+1975-76,1976-03-23,Slick Watts,78473,Seattle SuperSonics,SEA @ PHX,9,4,12,6,0,9-4-12-6-0,False,Norm Van Lier,1976-04-09,10-4-14-6-1
+1975-76,1976-03-28,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. PHX,35,21,7,2,3,35-21-7-2-3,False,Bob McAdoo,1978-02-14,40-22-7-2-3
+1975-76,1976-04-04,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. GOS,34,17,9,3,3,34-17-9-3-3,True,,,
+1975-76,1976-04-09,Norm Van Lier,78406,Chicago Bulls,CHI @ POR,10,4,14,6,1,10-4-14-6-1,False,Micheal Ray Richardson,1980-01-11,18-11-14-7-1
+1975-76,1976-04-09,Slick Watts,78473,Seattle SuperSonics,SEA vs. GOS,17,7,13,5,0,17-7-13-5-0,False,John Lucas,1978-02-21,23-8-15-5-0
+1976-77,1976-10-27,Larry Kenon,77246,San Antonio Spurs,SAN vs. PHX,41,12,2,5,2,41-12-2-5-2,False,Michael Jordan,1990-03-30,49-12-4-5-2
+1976-77,1976-10-30,Dave Cowens,76462,Boston Celtics,BOS @ SAN,20,23,4,3,1,20-23-4-3-1,False,Marvin Webster,1977-12-18,21-23-7-3-1
+1976-77,1976-11-07,Lonnie Shelton,78133,New York Knicks,NYK @ POR,15,14,2,4,7,15-14-2-4-7,False,Darnell Hillman,1976-12-23,19-22-5-4-7
+1976-77,1976-11-11,Tom Henderson,76996,Atlanta Hawks,ATL vs. POR,15,4,17,4,0,15-4-17-4-0,False,Rick Barry,1976-11-30,28-5-19-5-1
+1976-77,1976-11-12,Julius Erving,76681,Philadelphia 76ers,PHL vs. WAS,28,7,10,8,2,28-7-10-8-2,False,Larry Bird,1985-02-18,30-12-10-9-2
+1976-77,1976-11-14,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. CLE,20,19,3,4,5,20-19-3-4-5,False,Hakeem Olajuwon,1986-04-01,34-22-5-4-7
+1976-77,1976-11-14,Slick Watts,78473,Seattle SuperSonics,SEA vs. IND,25,6,15,2,0,25-6-15-2-0,False,Phil Ford,1979-03-09,29-6-15-2-0
+1976-77,1976-11-18,Kevin Porter,77876,Detroit Pistons,DET @ IND,2,3,15,2,2,2-3-15-2-2,False,Nate Archibald,1976-12-03,26-3-16-2-2
+1976-77,1976-11-21,Bill Walton,78450,Portland Trail Blazers,POR vs. BUF,16,19,6,4,5,16-19-6-4-5,False,Hakeem Olajuwon,1993-11-05,24-19-6-5-5
+1976-77,1976-11-24,Nate Archibald,76054,New York Nets,NYN vs. SAN,23,0,15,1,2,23-0-15-1-2,False,Nate Archibald,1976-12-03,26-3-16-2-2
+1976-77,1976-11-28,Rick Barry,600013,Golden State Warriors,GOS @ ATL,20,4,13,6,0,20-4-13-6-0,False,Norm Nixon,1978-11-03,27-5-19-6-0
+1976-77,1976-11-30,Rick Barry,600013,Golden State Warriors,GOS @ CHI,28,5,19,5,1,28-5-19-5-1,True,,,
+1976-77,1976-12-03,Nate Archibald,76054,New York Nets,NYN vs. DEN,26,3,16,2,2,26-3-16-2-2,False,Magic Johnson,1984-02-17,33-13-16-2-2
+1976-77,1976-12-17,Bobby Jones,77193,Denver Nuggets,DEN @ POR,14,8,8,4,6,14-8-8-4-6,False,Hakeem Olajuwon,1990-03-03,29-18-9-5-11
+1976-77,1976-12-19,Swen Nater,77689,Milwaukee Bucks,MIL vs. ATL,30,33,2,1,1,30-33-2-1-1,False,Moses Malone,1979-02-09,33-37-2-1-2
+1976-77,1976-12-23,Darnell Hillman,77028,Indiana Pacers,IND vs. NYN,19,22,5,4,7,19-22-5-4-7,False,Hakeem Olajuwon,1986-04-01,34-22-5-4-7
+1976-77,1976-12-26,Larry Kenon,77246,San Antonio Spurs,SAN @ KCK,29,15,4,11,0,29-15-4-11-0,True,,,
+1976-77,1976-12-29,Bob Lanier,600005,Detroit Pistons,DET vs. POR,40,13,9,4,2,40-13-9-4-2,True,,,
+1976-77,1977-01-07,George McGinnis,77532,Philadelphia 76ers,PHL vs. CLE,33,22,7,4,0,33-22-7-4-0,False,DeMarcus Cousins,2018-01-22,44-23-10-4-1
+1976-77,1977-01-14,Rick Barry,600013,Golden State Warriors,GOS @ IND,19,9,14,2,1,19-9-14-2-1,False,Magic Johnson,1981-03-29,33-15-17-6-1
+1976-77,1977-01-14,Don Buse,76317,Indiana Pacers,IND vs. GOS,18,7,12,5,2,18-7-12-5-2,False,Magic Johnson,1984-01-06,19-10-12-5-2
+1976-77,1977-01-21,Elvin Hayes,76979,Washington Bullets,WAS @ NYN,22,21,3,3,6,22-21-3-3-6,False,Hakeem Olajuwon,1986-04-01,34-22-5-4-7
+1976-77,1977-01-26,Bill Walton,78450,Portland Trail Blazers,POR @ DEN,12,11,6,2,9,12-11-6-2-9,False,Kareem Abdul-Jabbar,1978-11-08,25-13-8-2-9
+1976-77,1977-01-27,Ron Lee,77364,Phoenix Suns,PHX vs. PHL,28,15,8,6,1,28-15-8-6-1,False,Magic Johnson,1981-03-29,33-15-17-6-1
+1976-77,1977-01-29,Sam Lacey,77326,Kansas City Kings,KCK @ NYK,9,10,14,4,0,9-10-14-4-0,False,Micheal Ray Richardson,1979-12-29,18-12-15-4-0
+1976-77,1977-01-30,Mike Gale,76771,San Antonio Spurs,SAN @ SEA,18,6,13,1,2,18-6-13-1-2,False,Maurice Cheeks,1979-12-01,18-6-15-3-2
+1976-77,1977-01-30,Slick Watts,78473,Seattle SuperSonics,SEA vs. SAN,30,4,13,3,0,30-4-13-3-0,False,Magic Johnson,1981-03-29,33-15-17-6-1
+1976-77,1977-02-02,Alvan Adams,76011,Phoenix Suns,PHX vs. MIL,27,17,11,0,3,27-17-11-0-3,False,Alvan Adams,1977-02-22,47-18-12-0-5
+1976-77,1977-02-03,Maurice Lucas,77420,Portland Trail Blazers,POR @ IND,35,22,7,2,1,35-22-7-2-1,False,Bob McAdoo,1978-02-14,40-22-7-2-3
+1976-77,1977-02-04,Bob Lanier,600005,Detroit Pistons,DET vs. DEN,40,21,5,0,9,40-21-5-0-9,True,,,
+1976-77,1977-02-15,George Gervin,76804,San Antonio Spurs,SAN vs. SEA,33,13,6,2,4,33-13-6-2-4,False,Kareem Abdul-Jabbar,1978-01-24,39-20-6-2-4
+1976-77,1977-02-22,Alvan Adams,76011,Phoenix Suns,PHX @ BUF,47,18,12,0,5,47-18-12-0-5,True,,,
+1976-77,1977-02-25,Pete Maravich,77459,New Orleans Jazz,NOJ vs. NYK,68,6,6,3,2,68-6-6-3-2,True,,,
+1976-77,1977-02-27,Dave Cowens,76462,Boston Celtics,BOS @ DEN,24,16,10,4,4,24-16-10-4-4,True,,,
+1976-77,1977-02-27,Pete Maravich,77459,New Orleans Jazz,NOJ vs. SAN,40,5,10,6,0,40-5-10-6-0,False,Walt Frazier,1977-03-31,41-7-11-6-1
+1976-77,1977-03-13,Elvin Hayes,76979,Washington Bullets,WAS @ GOS,47,20,3,0,4,47-20-3-0-4,True,,,
+1976-77,1977-03-18,Artis Gilmore,600014,Chicago Bulls,CHI vs. KCK,42,15,9,1,4,42-15-9-1-4,True,,,
+1976-77,1977-03-18,Pete Maravich,77459,New Orleans Jazz,NOJ @ PHX,51,6,1,5,2,51-6-1-5-2,False,Kawhi Leonard,2025-12-28,55-11-2-5-3
+1976-77,1977-03-22,Dave Cowens,76462,Boston Celtics,BOS @ SAN,21,25,2,3,1,21-25-2-3-1,False,Charles Oakley,1986-03-15,35-26-7-3-1
+1976-77,1977-03-31,Walt Frazier,76750,New York Knicks,NYK @ IND,41,7,11,6,1,41-7-11-6-1,False,James Harden,2019-03-15,41-9-11-6-3
+1976-77,1977-04-01,Julius Erving,76681,Philadelphia 76ers,PHL vs. KCK,32,3,7,4,4,32-3-7-4-4,False,Clyde Drexler,1985-02-24,37-10-9-4-4
+1976-77,1977-04-03,Slick Watts,78473,Seattle SuperSonics,SEA vs. POR,13,10,13,3,0,13-10-13-3-0,False,Micheal Ray Richardson,1979-12-29,18-12-15-4-0
+1976-77,1977-04-07,Robert Parish,305,Golden State Warriors,GOS vs. NYN,13,21,6,3,6,13-21-6-3-6,False,DeMarcus Cousins,2015-04-01,24-21-10-3-6
+1977-78,1977-10-28,Joe Meriweather,77582,New Orleans Jazz,NOJ vs. PHX,10,14,4,1,10,10-14-4-1-10,False,Kareem Abdul-Jabbar,1978-11-28,27-16-4-4-11
+1977-78,1977-10-28,Truck Robinson,77993,New Orleans Jazz,NOJ vs. PHX,37,25,2,1,2,37-25-2-1-2,False,Moses Malone,1981-02-03,38-26-3-1-2
+1977-78,1977-11-01,Quinn Buckner,76296,Milwaukee Bucks,MIL vs. KCK,9,4,15,6,1,9-4-15-6-1,False,Magic Johnson,1981-03-29,33-15-17-6-1
+1977-78,1977-11-03,Rick Barry,600013,Golden State Warriors,GOS @ HOU,34,7,13,1,0,34-7-13-1-0,False,Purvis Short,1983-01-14,34-8-14-2-0
+1977-78,1977-11-05,Foots Walker,78436,Cleveland Cavaliers,CLE vs. NJN,9,8,13,7,1,9-8-13-7-1,False,Micheal Ray Richardson,1980-01-11,18-11-14-7-1
+1977-78,1977-11-15,David Thompson,78326,Denver Nuggets,DEN vs. DET,33,4,6,4,4,33-4-6-4-4,False,Clyde Drexler,1985-02-24,37-10-9-4-4
+1977-78,1977-11-16,Kevin Porter,77876,New Jersey Nets,NJN vs. MIL,26,7,14,3,0,26-7-14-3-0,False,Micheal Ray Richardson,1980-02-19,26-9-14-6-0
+1977-78,1977-11-25,Rick Barry,600013,Golden State Warriors,GOS @ PHL,10,9,13,5,0,10-9-13-5-0,False,Micheal Ray Richardson,1980-01-11,18-11-14-7-1
+1977-78,1977-12-02,Artis Gilmore,600014,Chicago Bulls,CHI @ IND,27,17,6,4,4,27-17-6-4-4,False,Kareem Abdul-Jabbar,1978-03-31,29-18-7-4-6
+1977-78,1977-12-07,Kevin Porter,77876,New Jersey Nets,NJN vs. SAN,16,5,20,3,0,16-5-20-3-0,False,Phil Ford,1979-02-21,26-5-22-5-0
+1977-78,1977-12-16,Billy Paultz,77817,San Antonio Spurs,SAN @ ATL,24,9,5,1,9,24-9-5-1-9,False,Kareem Abdul-Jabbar,1978-03-29,34-16-6-1-9
+1977-78,1977-12-16,Elvin Hayes,76979,Washington Bullets,WAS @ DEN,33,20,4,2,4,33-20-4-2-4,False,Kareem Abdul-Jabbar,1978-01-24,39-20-6-2-4
+1977-78,1977-12-18,Marvin Webster,78481,Seattle SuperSonics,SEA vs. WAS,21,23,7,3,1,21-23-7-3-1,False,Charles Oakley,1986-03-15,35-26-7-3-1
+1977-78,1978-01-14,Moses Malone,77449,Houston Rockets,HOU vs. SAN,39,26,1,2,0,39-26-1-2-0,False,Chris Webber,2001-01-05,51-26-5-3-2
+1977-78,1978-01-24,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. PHL,39,20,6,2,4,39-20-6-2-4,False,Joe Barry Carroll,1987-02-01,43-24-6-3-4
+1977-78,1978-01-25,Billy Knight,77290,Buffalo Braves,BUF @ DEN,40,8,4,7,1,40-8-4-7-1,True,,,
+1977-78,1978-01-29,John Drew,76598,Atlanta Hawks,ATL vs. BUF,45,17,4,7,0,45-17-4-7-0,True,,,
+1977-78,1978-02-03,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL @ NJN,37,30,5,0,6,37-30-5-0-6,True,,,
+1977-78,1978-02-11,Artis Gilmore,600014,Chicago Bulls,CHI vs. KCK,34,25,3,1,4,34-25-3-1-4,False,Patrick Ewing,1997-02-23,34-25-4-1-5
+1977-78,1978-02-14,Bob McAdoo,77498,New York Knicks,NYK @ CLE,40,22,7,2,3,40-22-7-2-3,True,,,
+1977-78,1978-02-17,Rick Barry,600013,Golden State Warriors,GOS vs. PHX,41,6,8,4,3,41-6-8-4-3,False,Dwyane Wade,2009-02-28,46-8-10-4-4
+1977-78,1978-02-21,John Lucas,77419,Houston Rockets,HOU vs. BOS,23,8,15,5,0,23-8-15-5-0,False,Magic Johnson,1981-03-29,33-15-17-6-1
+1977-78,1978-02-24,Kevin Porter,77876,New Jersey Nets,NJN vs. HOU,14,5,29,2,0,14-5-29-2-0,False,Scott Skiles,1990-12-30,22-6-30-2-0
+1977-78,1978-02-24,Wes Unseld,78392,Washington Bullets,WAS vs. PHX,19,24,4,4,0,19-24-4-4-0,False,Vlade Divac,1995-02-24,25-24-8-4-3
+1977-78,1978-03-14,Swen Nater,77689,Buffalo Braves,BUF vs. SAN,30,24,7,0,0,30-24-7-0-0,False,Charles Oakley,1986-03-15,35-26-7-3-1
+1977-78,1978-03-17,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. SEA,31,17,6,3,5,31-17-6-3-5,False,Hakeem Olajuwon,1987-03-10,38-17-6-7-12
+1977-78,1978-03-19,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. ATL,26,12,8,2,5,26-12-8-2-5,False,Kareem Abdul-Jabbar,1979-12-18,39-16-9-2-5
+1977-78,1978-03-19,Brian Winters,78600,Milwaukee Bucks,MIL @ WAS,22,6,18,2,0,22-6-18-2-0,False,Micheal Ray Richardson,1980-01-23,22-10-18-3-0
+1977-78,1978-03-19,Paul Westphal,78500,Phoenix Suns,PHX @ CLE,39,2,13,3,1,39-2-13-3-1,False,Isiah Thomas,1983-12-13,47-5-17-4-1
+1977-78,1978-03-26,George Johnson,77149,New Jersey Nets,NJN @ WAS,15,18,5,5,7,15-18-5-5-7,False,Hakeem Olajuwon,1990-03-03,29-18-9-5-11
+1977-78,1978-03-29,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL @ NOJ,34,16,6,1,9,34-16-6-1-9,False,Hakeem Olajuwon,1987-03-10,38-17-6-7-12
+1977-78,1978-03-31,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. POR,29,18,7,4,6,29-18-7-4-6,False,Hakeem Olajuwon,1990-03-03,29-18-9-5-11
+1977-78,1978-04-05,Kevin Porter,77876,New Jersey Nets,NJN @ DEN,14,1,20,4,1,14-1-20-4-1,False,Isiah Thomas,1985-01-13,30-2-20-4-1
+1977-78,1978-04-09,David Thompson,78326,Denver Nuggets,DEN @ DET,73,7,2,0,1,73-7-2-0-1,False,Bam Adebayo,2026-03-10,83-9-3-2-2
+1978-79,1978-10-27,Walter Davis,1453,Phoenix Suns,PHX @ CHI,37,9,5,7,1,37-9-5-7-1,False,Hakeem Olajuwon,1987-03-10,38-17-6-7-12
+1978-79,1978-10-28,Mike Gale,76771,San Antonio Spurs,SAN vs. DET,14,3,14,4,2,14-3-14-4-2,False,Johnny Moore,1985-02-14,16-8-15-7-2
+1978-79,1978-11-03,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. NYK,27,8,10,2,6,27-8-10-2-6,False,David Robinson,1994-02-17,34-10-10-2-10
+1978-79,1978-11-03,Norm Nixon,77721,Los Angeles Lakers,LAL vs. NYK,27,5,19,6,0,27-5-19-6-0,True,,,
+1978-79,1978-11-04,Moses Malone,77449,Houston Rockets,HOU vs. PHX,36,23,1,2,7,36-23-1-2-7,True,,,
+1978-79,1978-11-07,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL @ CHI,18,10,8,0,9,18-10-8-0-9,False,Kareem Abdul-Jabbar,1978-11-08,25-13-8-2-9
+1978-79,1978-11-08,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL @ IND,25,13,8,2,9,25-13-8-2-9,False,Hakeem Olajuwon,1990-03-03,29-18-9-5-11
+1978-79,1978-11-15,Kevin Porter,77876,Detroit Pistons,DET vs. LAL,12,1,20,1,2,12-1-20-1-2,False,John Lucas,1981-02-27,13-5-22-1-2
+1978-79,1978-11-17,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. NOJ,32,23,9,1,8,32-23-9-1-8,True,,,
+1978-79,1978-11-17,Rich Kelley,77235,New Orleans Jazz,NOJ @ LAL,27,25,8,1,2,27-25-8-1-2,True,,,
+1978-79,1978-11-21,John Lucas,77419,Golden State Warriors,GOS @ PHL,35,0,17,5,0,35-0-17-5-0,True,,,
+1978-79,1978-11-28,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. DET,27,16,4,4,11,27-16-4-4-11,False,Hakeem Olajuwon,1987-03-10,38-17-6-7-12
+1978-79,1978-12-12,Paul Westphal,78500,Phoenix Suns,PHX @ MIL,36,3,12,1,0,36-3-12-1-0,False,Paul Westphal,1979-02-20,36-5-12-1-0
+1978-79,1978-12-22,Norm Nixon,77721,Los Angeles Lakers,LAL vs. WAS,20,6,12,7,0,20-6-12-7-0,False,Micheal Ray Richardson,1980-10-14,20-10-13-7-0
+1978-79,1978-12-26,Moses Malone,77449,Houston Rockets,HOU @ KCK,32,26,1,1,2,32-26-1-1-2,False,Moses Malone,1979-02-09,33-37-2-1-2
+1978-79,1979-01-06,Moses Malone,77449,Houston Rockets,HOU vs. LAL,27,23,0,3,0,27-23-0-3-0,False,Moses Malone,1982-02-11,38-32-2-3-0
+1978-79,1979-01-19,Norm Nixon,77721,Los Angeles Lakers,LAL vs. HOU,19,8,16,1,1,19-8-16-1-1,False,Magic Johnson,1981-03-29,33-15-17-6-1
+1978-79,1979-01-21,Quinn Buckner,76296,Milwaukee Bucks,MIL vs. NYK,6,5,14,3,2,6-5-14-3-2,False,Maurice Cheeks,1979-12-01,18-6-15-3-2
+1978-79,1979-01-23,Rich Kelley,77235,New Orleans Jazz,NOJ vs. KCK,23,11,9,3,6,23-11-9-3-6,False,Hakeem Olajuwon,1990-03-03,29-18-9-5-11
+1978-79,1979-02-09,Moses Malone,77449,Houston Rockets,HOU @ NOJ,33,37,2,1,2,33-37-2-1-2,True,,,
+1978-79,1979-02-20,Paul Westphal,78500,Phoenix Suns,PHX @ NYK,36,5,12,1,0,36-5-12-1-0,False,Magic Johnson,1983-04-08,36-13-14-3-3
+1978-79,1979-02-21,Tree Rollins,78014,Atlanta Hawks,ATL vs. POR,11,13,0,1,12,11-13-0-1-12,False,Mark Eaton,1986-11-01,15-20-2-3-12
+1978-79,1979-02-21,Phil Ford,76736,Kansas City Kings,KCK vs. MIL,26,5,22,5,0,26-5-22-5-0,True,,,
+1978-79,1979-03-09,Kevin Porter,77876,Detroit Pistons,DET vs. BOS,30,3,25,0,0,30-3-25-0-0,True,,,
+1978-79,1979-03-09,Phil Ford,76736,Kansas City Kings,KCK vs. WAS,29,6,15,2,0,29-6-15-2-0,False,Magic Johnson,1981-03-29,33-15-17-6-1
+1978-79,1979-03-11,Kevin Porter,77876,Detroit Pistons,DET @ MIL,28,3,19,6,0,28-3-19-6-0,True,,,
+1978-79,1979-03-13,Campy Russell,78047,Cleveland Cavaliers,CLE vs. PHX,41,10,9,4,2,41-10-9-4-2,False,Michael Jordan,1989-04-13,47-11-13-4-2
+1978-79,1979-03-18,Rich Kelley,77235,New Orleans Jazz,NOJ vs. PHX,20,20,7,5,3,20-20-7-5-3,False,Jusuf Nurkić,2019-01-01,24-23-7-5-5
+1978-79,1979-03-30,Robert Parish,305,Golden State Warriors,GOS vs. NYK,30,32,5,1,2,30-32-5-1-2,True,,,
+1978-79,1979-04-07,Moses Malone,77449,Houston Rockets,HOU vs. SAN,29,26,0,2,3,29-26-0-2-3,False,Andre Drummond,2015-11-08,29-27-0-2-3
+1978-79,1979-04-08,George Gervin,76804,San Antonio Spurs,SAN vs. CLE,21,5,6,5,5,21-5-6-5-5,False,Julius Erving,1979-12-05,28-7-10-5-5
+1979-80,1979-10-12,World Free,76753,San Diego Clippers,SDC vs. LAL,46,7,5,7,1,46-7-5-7-1,True,,,
+1979-80,1979-11-06,Julius Erving,76681,Philadelphia 76ers,PHL @ MIL,34,9,5,5,3,34-9-5-5-3,False,Larry Bird,1981-02-11,36-21-6-5-3
+1979-80,1979-11-06,Dennis Johnson,77141,Seattle SuperSonics,SEA @ CHI,30,4,3,3,7,30-4-3-3-7,False,Hakeem Olajuwon,1986-04-01,34-22-5-4-7
+1979-80,1979-11-10,Moses Malone,77449,Houston Rockets,HOU vs. DET,18,28,5,3,1,18-28-5-3-1,True,,,
+1979-80,1979-11-16,Larry Bird,1449,Boston Celtics,BOS vs. UTH,12,15,9,5,1,12-15-9-5-1,False,Magic Johnson,1980-03-07,14-18-9-5-1
+1979-80,1979-11-16,Magic Johnson,77142,Los Angeles Lakers,LAL @ DEN,20,11,11,6,0,20-11-11-6-0,False,Magic Johnson,1980-10-15,20-12-14-7-0
+1979-80,1979-11-24,Micheal Ray Richardson,77952,New York Knicks,NYK vs. CLE,8,7,16,3,0,8-7-16-3-0,False,Micheal Ray Richardson,1980-01-23,22-10-18-3-0
+1979-80,1979-11-24,Ray Williams,78571,New York Knicks,NYK vs. CLE,29,8,13,1,0,29-8-13-1-0,False,Magic Johnson,1981-03-29,33-15-17-6-1
+1979-80,1979-11-27,George McGinnis,77532,Denver Nuggets,DEN @ WAS,12,16,12,4,1,12-16-12-4-1,False,Lafayette Lever,1988-01-07,31-16-12-6-1
+1979-80,1979-12-01,Maurice Cheeks,76385,Philadelphia 76ers,PHL vs. CLE,18,6,15,3,2,18-6-15-3-2,False,Larry Bird,1982-01-13,28-19-15-3-3
+1979-80,1979-12-05,Julius Erving,76681,Philadelphia 76ers,PHL vs. SAN,28,7,10,5,5,28-7-10-5-5,True,,,
+1979-80,1979-12-05,Maurice Cheeks,76385,Philadelphia 76ers,PHL vs. SAN,4,3,11,3,3,4-3-11-3-3,False,Larry Bird,1982-01-13,28-19-15-3-3
+1979-80,1979-12-07,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. SDC,29,8,8,2,6,29-8-8-2-6,False,Hakeem Olajuwon,1990-03-03,29-18-9-5-11
+1979-80,1979-12-18,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL @ CHI,39,16,9,2,5,39-16-9-2-5,True,,,
+1979-80,1979-12-18,Magic Johnson,77142,Los Angeles Lakers,LAL @ CHI,22,6,13,3,1,22-6-13-3-1,False,Magic Johnson,1981-03-29,33-15-17-6-1
+1979-80,1979-12-18,Adrian Dantley,76504,Utah Jazz,UTH vs. CLE,45,11,5,5,0,45-11-5-5-0,False,Larry Bird,1985-02-24,45-12-5-5-0
+1979-80,1979-12-22,John Lucas,77419,Golden State Warriors,GOS vs. NJN,4,6,16,2,1,4-6-16-2-1,False,Foots Walker,1980-01-29,8-7-18-4-1
+1979-80,1979-12-23,Swen Nater,77689,San Diego Clippers,SDC vs. UTH,35,22,2,3,0,35-22-2-3-0,False,Moses Malone,1981-11-11,37-22-4-4-1
+1979-80,1979-12-26,Sam Lacey,77326,Kansas City Kings,KCK vs. LAL,18,21,11,3,1,18-21-11-3-1,True,,,
+1979-80,1979-12-29,Micheal Ray Richardson,77952,New York Knicks,NYK vs. MIL,18,12,15,4,0,18-12-15-4-0,False,Magic Johnson,1981-03-29,33-15-17-6-1
+1979-80,1980-01-11,Micheal Ray Richardson,77952,New York Knicks,NYK @ MIL,18,11,14,7,1,18-11-14-7-1,True,,,
+1979-80,1980-01-12,Mickey Johnson,77168,Indiana Pacers,IND vs. DET,19,9,15,3,0,19-9-15-3-0,False,Micheal Ray Richardson,1980-01-23,22-10-18-3-0
+1979-80,1980-01-18,Micheal Ray Richardson,77952,New York Knicks,NYK vs. SEA,27,8,13,5,0,27-8-13-5-0,False,Magic Johnson,1981-03-29,33-15-17-6-1
+1979-80,1980-01-19,Eric Money,77627,Detroit Pistons,DET vs. HOU,24,4,15,0,2,24-4-15-0-2,False,Larry Bird,1982-01-13,28-19-15-3-3
+1979-80,1980-01-23,Micheal Ray Richardson,77952,New York Knicks,NYK @ PHX,22,10,18,3,0,22-10-18-3-0,False,Magic Johnson,1987-03-22,33-12-19-3-1
+1979-80,1980-01-25,Billy Knight,77290,Indiana Pacers,IND vs. SDC,44,13,7,4,1,44-13-7-4-1,False,Larry Bird,1992-03-15,49-14-12-4-1
+1979-80,1980-01-29,Foots Walker,78436,Cleveland Cavaliers,CLE vs. LAL,8,7,18,4,1,8-7-18-4-1,False,Doc Rivers,1987-02-03,9-7-18-4-1
+1979-80,1980-01-29,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL @ CLE,42,17,7,1,8,42-17-7-1-8,True,,,
+1979-80,1980-02-08,Magic Johnson,77142,Los Angeles Lakers,LAL @ NJN,19,13,13,0,2,19-13-13-0-2,False,Magic Johnson,1980-03-16,21-13-13-3-2
+1979-80,1980-02-08,Eddie Jordan,77205,New Jersey Nets,NJN vs. LAL,16,4,13,8,0,16-4-13-8-0,False,Johnny Moore,1985-01-08,26-11-13-9-1
+1979-80,1980-02-13,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL vs. POR,32,5,11,1,6,32-5-11-1-6,True,,,
+1979-80,1980-02-19,Micheal Ray Richardson,77952,New York Knicks,NYK vs. POR,26,9,14,6,0,26-9-14-6-0,False,Magic Johnson,1981-03-29,33-15-17-6-1
+1979-80,1980-02-23,Micheal Ray Richardson,77952,New York Knicks,NYK vs. CLE,16,13,14,5,0,16-13-14-5-0,False,Magic Johnson,1981-03-29,33-15-17-6-1
+1979-80,1980-02-24,Maurice Lucas,77420,New Jersey Nets,NJN vs. SAN,23,26,10,1,2,23-26-10-1-2,True,,,
+1979-80,1980-02-28,Micheal Ray Richardson,77952,New York Knicks,NYK vs. SAN,26,9,16,4,0,26-9-16-4-0,False,Magic Johnson,1981-03-29,33-15-17-6-1
+1979-80,1980-02-29,Norm Nixon,77721,Los Angeles Lakers,LAL vs. MIL,30,5,13,2,0,30-5-13-2-0,False,Magic Johnson,1981-03-29,33-15-17-6-1
+1979-80,1980-03-04,Eddie Jordan,77205,New Jersey Nets,NJN vs. IND,10,2,12,6,3,10-2-12-6-3,False,Jamaal Tinsley,2001-11-16,12-9-15-6-5
+1979-80,1980-03-07,Magic Johnson,77142,Los Angeles Lakers,LAL vs. CHI,14,18,9,5,1,14-18-9-5-1,False,Charles Barkley,1986-04-11,29-19-9-5-4
+1979-80,1980-03-07,Micheal Ray Richardson,77952,New York Knicks,NYK @ SAN,7,9,10,5,2,7-9-10-5-2,False,Magic Johnson,1980-10-12,30-9-10-5-2
+1979-80,1980-03-12,Magic Johnson,77142,Los Angeles Lakers,LAL vs. POR,14,16,6,7,2,14-16-6-7-2,False,Hakeem Olajuwon,1987-03-10,38-17-6-7-12
+1979-80,1980-03-14,Tree Rollins,78014,Atlanta Hawks,ATL vs. BOS,5,23,2,1,10,5-23-2-1-10,False,Hakeem Olajuwon,1989-12-17,32-25-2-3-10
+1979-80,1980-03-16,Magic Johnson,77142,Los Angeles Lakers,LAL vs. PHX,21,13,13,3,2,21-13-13-3-2,False,Larry Bird,1982-01-13,28-19-15-3-3
+1979-80,1980-03-17,Ron Lee,77364,Detroit Pistons,DET @ PHL,11,1,12,8,2,11-1-12-8-2,False,Micheal Ray Richardson,1984-04-10,13-2-14-8-2
+1979-80,1980-03-26,Nate Archibald,76054,Boston Celtics,BOS vs. NYK,29,3,17,1,0,29-3-17-1-0,False,Magic Johnson,1981-03-29,33-15-17-6-1
+1980-81,1980-10-12,Magic Johnson,77142,Los Angeles Lakers,LAL vs. HOU,30,9,10,5,2,30-9-10-5-2,False,Larry Bird,1985-02-18,30-12-10-9-2
+1980-81,1980-10-14,Micheal Ray Richardson,77952,New York Knicks,NYK vs. PHL,20,10,13,7,0,20-10-13-7-0,False,Magic Johnson,1980-10-15,20-12-14-7-0
+1980-81,1980-10-15,Magic Johnson,77142,Los Angeles Lakers,LAL @ KCK,20,12,14,7,0,20-12-14-7-0,False,Lafayette Lever,1987-11-24,21-13-14-8-0
+1980-81,1980-10-21,Moses Malone,77449,Houston Rockets,HOU @ DEN,41,26,1,1,0,41-26-1-1-0,False,Chris Webber,2001-01-05,51-26-5-3-2
+1980-81,1980-10-26,Magic Johnson,77142,Los Angeles Lakers,LAL vs. SAN,24,13,11,6,1,24-13-11-6-1,False,Magic Johnson,1981-03-29,33-15-17-6-1
+1980-81,1980-10-31,Randy Smith,78200,Cleveland Cavaliers,CLE @ LAL,21,5,14,7,0,21-5-14-7-0,False,Micheal Ray Richardson,1985-04-10,27-8-14-7-1
+1980-81,1980-11-01,Julius Erving,76681,Philadelphia 76ers,PHL vs. BOS,45,9,4,3,4,45-9-4-3-4,False,Anthony Davis,2016-10-26,50-15-5-5-4
+1980-81,1980-11-07,Magic Johnson,77142,Los Angeles Lakers,LAL @ DAL,32,9,7,8,0,32-9-7-8-0,False,Micheal Ray Richardson,1985-10-30,38-11-11-9-0
+1980-81,1980-11-08,Magic Johnson,77142,Los Angeles Lakers,LAL @ SAN,28,10,8,3,5,28-10-8-3-5,False,Michael Jordan,1988-01-05,31-11-9-4-5
+1980-81,1980-12-16,Phil Ford,76736,Kansas City Kings,KCK @ DEN,30,4,16,1,0,30-4-16-1-0,False,Magic Johnson,1981-03-29,33-15-17-6-1
+1980-81,1980-12-30,Larry Bird,1449,Boston Celtics,BOS @ PHX,27,10,10,5,2,27-10-10-5-2,False,Larry Bird,1985-02-18,30-12-10-9-2
+1980-81,1981-01-18,Robert Parish,305,Boston Celtics,BOS vs. LAL,22,11,2,6,4,22-11-2-6-4,False,Hakeem Olajuwon,1986-01-14,23-16-2-7-5
+1980-81,1981-02-03,Moses Malone,77449,Houston Rockets,HOU vs. DEN,38,26,3,1,2,38-26-3-1-2,False,Chris Webber,2001-01-05,51-26-5-3-2
+1980-81,1981-02-06,Adrian Dantley,76504,Utah Jazz,UTH vs. DEN,55,7,3,1,1,55-7-3-1-1,False,Kevin McHale,1985-03-03,56-16-4-1-3
+1980-81,1981-02-11,Larry Bird,1449,Boston Celtics,BOS @ LAL,36,21,6,5,3,36-21-6-5-3,True,,,
+1980-81,1981-02-27,John Lucas,77419,Golden State Warriors,GOS @ DEN,13,5,22,1,2,13-5-22-1-2,False,Magic Johnson,1990-01-09,24-6-24-2-2
+1980-81,1981-03-21,Micheal Ray Richardson,77952,New York Knicks,NYK vs. CLE,27,15,19,2,0,27-15-19-2-0,False,Nikola Jokić,2025-03-07,31-21-22-3-0
+1980-81,1981-03-29,Magic Johnson,77142,Los Angeles Lakers,LAL vs. DEN,33,15,17,6,1,33-15-17-6-1,True,,,
+1981-82,1981-11-06,Magic Johnson,77142,Los Angeles Lakers,LAL vs. PHX,11,7,16,9,0,11-7-16-9-0,True,,,
+1981-82,1981-11-11,Moses Malone,77449,Houston Rockets,HOU vs. LAL,37,22,4,4,1,37-22-4-4-1,False,Charles Barkley,1988-11-30,41-22-5-6-1
+1981-82,1981-11-21,Alex English,76673,Denver Nuggets,DEN vs. KCK,33,7,8,3,4,33-7-8-3-4,False,Clyde Drexler,1985-02-24,37-10-9-4-4
+1981-82,1981-12-23,Phil Smith,78199,San Diego Clippers,SDC vs. SAN,23,4,14,1,2,23-4-14-1-2,False,Larry Bird,1982-01-13,28-19-15-3-3
+1981-82,1982-01-13,Larry Bird,1449,Boston Celtics,BOS vs. ATL,28,19,15,3,3,28-19-15-3-3,True,,,
+1981-82,1982-01-27,Geoff Huston,77087,Cleveland Cavaliers,CLE vs. GOS,24,1,27,0,0,24-1-27-0-0,True,,,
+1981-82,1982-02-02,Moses Malone,77449,Houston Rockets,HOU vs. SDC,53,22,4,0,1,53-22-4-0-1,True,,,
+1981-82,1982-02-11,Moses Malone,77449,Houston Rockets,HOU vs. SEA,38,32,2,3,0,38-32-2-3-0,True,,,
+1981-82,1982-02-26,Moses Malone,77449,Houston Rockets,HOU vs. GOS,43,23,0,0,2,43-23-0-0-2,False,Joe Barry Carroll,1987-02-01,43-24-6-3-4
+1981-82,1982-03-13,Moses Malone,77449,Houston Rockets,HOU vs. POR,49,12,3,1,5,49-12-3-1-5,False,Anthony Davis,2018-02-26,53-18-3-1-5
+1981-82,1982-03-14,Julius Erving,76681,Philadelphia 76ers,PHL @ KCK,30,13,7,5,4,30-13-7-5-4,True,,,
+1981-82,1982-04-08,Michael Brooks,76266,San Diego Clippers,SDC vs. SEA,21,9,11,4,4,21-9-11-4-4,False,Kevin Durant,2013-12-01,32-10-12-4-4
+1981-82,1982-04-09,Magic Johnson,77142,Los Angeles Lakers,LAL vs. DEN,17,6,16,2,2,17-6-16-2-2,False,Magic Johnson,1984-02-17,33-13-16-2-2
+1981-82,1982-04-10,Adrian Dantley,76504,Utah Jazz,UTH vs. DEN,53,12,6,0,0,53-12-6-0-0,False,Michael Jordan,1989-01-21,53-14-8-2-1
+1982-83,1982-11-17,Maurice Cheeks,76385,Philadelphia 76ers,PHL vs. DET,24,5,11,5,2,24-5-11-5-2,False,Latrell Sprewell,2003-02-28,28-11-11-5-2
+1982-83,1982-11-26,Terry Tyler,78390,Detroit Pistons,DET vs. POR,32,6,1,5,6,32-6-1-5-6,False,Hakeem Olajuwon,1987-03-10,38-17-6-7-12
+1982-83,1982-11-27,Rickey Green,76874,Utah Jazz,UTH @ PHL,26,7,12,9,0,26-7-12-9-0,False,Johnny Moore,1985-01-08,26-11-13-9-1
+1982-83,1982-11-30,Larry Bird,1449,Boston Celtics,BOS vs. DET,29,9,12,1,3,29-9-12-1-3,False,Magic Johnson,1983-04-08,36-13-14-3-3
+1982-83,1982-12-12,Larry Bird,1449,Boston Celtics,BOS vs. DEN,36,19,3,6,3,36-19-3-6-3,True,,,
+1982-83,1982-12-28,Alex English,76673,Denver Nuggets,DEN vs. IND,37,9,6,3,6,37-9-6-3-6,False,Michael Jordan,1986-12-02,40-9-6-3-6
+1982-83,1982-12-29,Moses Malone,77449,Philadelphia 76ers,PHL @ DAL,32,24,1,2,5,32-24-1-2-5,False,Hakeem Olajuwon,1989-12-17,32-25-2-3-10
+1982-83,1983-01-04,Larry Bird,1449,Boston Celtics,BOS @ HOU,22,17,8,4,1,22-17-8-4-1,False,Charles Barkley,1986-04-11,29-19-9-5-4
+1982-83,1983-01-05,Magic Johnson,77142,Los Angeles Lakers,LAL @ PHL,23,12,20,2,0,23-12-20-2-0,False,Russell Westbrook,2019-01-10,24-13-24-2-0
+1982-83,1983-01-05,Terry Cummings,187,San Diego Clippers,SDC @ UTH,27,24,2,3,2,27-24-2-3-2,False,Charles Barkley,1986-03-30,32-25-3-4-3
+1982-83,1983-01-14,Purvis Short,78139,Golden State Warriors,GOS @ WAS,34,8,14,2,0,34-8-14-2-0,False,Magic Johnson,1983-04-08,36-13-14-3-3
+1982-83,1983-01-25,Allen Leavell,77353,Houston Rockets,HOU vs. NJN,24,7,22,1,0,24-7-22-1-0,False,Isiah Thomas,1985-02-07,25-10-24-2-1
+1982-83,1983-01-29,Ray Williams,78571,Kansas City Kings,KCK @ IND,35,5,14,6,0,35-5-14-6-0,True,,,
+1982-83,1983-02-02,Allen Leavell,77353,Houston Rockets,HOU vs. DEN,42,6,9,4,1,42-6-9-4-1,False,Michael Jordan,1989-04-13,47-11-13-4-2
+1982-83,1983-02-04,Magic Johnson,77142,Los Angeles Lakers,LAL @ KCK,8,10,15,4,2,8-10-15-4-2,False,Johnny Moore,1984-12-12,13-10-16-4-2
+1982-83,1983-02-08,Isiah Thomas,78318,Detroit Pistons,DET @ SAN,46,10,11,4,0,46-10-11-4-0,False,Michael Jordan,1989-04-13,47-11-13-4-2
+1982-83,1983-02-10,Johnny Moore,77633,San Antonio Spurs,SAN vs. GOS,6,1,16,3,2,6-1-16-3-2,False,Johnny Moore,1983-10-30,9-3-16-4-2
+1982-83,1983-02-18,Mark Eaton,76631,Utah Jazz,UTH vs. POR,16,9,2,1,13,16-9-2-1-13,False,Shaquille O'Neal,1993-11-20,24-28-3-1-15
+1982-83,1983-02-23,Larry Bird,1449,Boston Celtics,BOS @ LAL,32,17,9,4,0,32-17-9-4-0,False,Kevin Garnett,2004-12-10,35-18-9-4-1
+1982-83,1983-02-25,Lorenzo Romar,78015,Golden State Warriors,GOS @ NJN,22,3,13,8,0,22-3-13-8-0,False,Johnny Moore,1985-01-08,26-11-13-9-1
+1982-83,1983-02-25,Darryl Dawkins,76539,New Jersey Nets,NJN vs. GOS,14,11,5,3,8,14-11-5-3-8,False,Hakeem Olajuwon,1987-03-10,38-17-6-7-12
+1982-83,1983-03-02,Magic Johnson,77142,Los Angeles Lakers,LAL @ MIL,34,7,15,5,0,34-7-15-5-0,False,Michael Jordan,1989-03-24,34-7-17-6-0
+1982-83,1983-03-05,Joe Barry Carroll,76353,Golden State Warriors,GOS vs. UTH,52,14,1,1,5,52-14-1-1-5,False,Anthony Davis,2018-02-26,53-18-3-1-5
+1982-83,1983-03-19,Tree Rollins,78014,Atlanta Hawks,ATL vs. UTH,8,14,1,5,8,8-14-1-5-8,False,Hakeem Olajuwon,1987-03-10,38-17-6-7-12
+1982-83,1983-03-30,Larry Bird,1449,Boston Celtics,BOS vs. IND,53,8,3,1,2,53-8-3-1-2,False,Kevin McHale,1985-03-03,56-16-4-1-3
+1982-83,1983-04-08,Magic Johnson,77142,Los Angeles Lakers,LAL vs. GOS,36,13,14,3,3,36-13-14-3-3,True,,,
+1982-83,1983-04-12,Rickey Green,76874,Utah Jazz,UTH vs. DEN,28,5,12,8,1,28-5-12-8-1,True,,,
+1982-83,1983-04-13,Isiah Thomas,78318,Detroit Pistons,DET vs. BOS,20,6,14,1,4,20-6-14-1-4,False,Charles Barkley,1986-11-04,34-10-14-2-4
+1983-84,1983-10-30,Johnny Moore,77633,San Antonio Spurs,SAN vs. DAL,9,3,16,4,2,9-3-16-4-2,False,Johnny Moore,1984-12-12,13-10-16-4-2
+1983-84,1983-11-03,Darryl Dawkins,76539,New Jersey Nets,NJN vs. CHI,22,15,2,5,6,22-15-2-5-6,False,Hakeem Olajuwon,1987-03-10,38-17-6-7-12
+1983-84,1983-11-05,Darryl Dawkins,76539,New Jersey Nets,NJN vs. PHL,17,8,2,2,13,17-8-2-2-13,True,,,
+1983-84,1983-11-09,Gus Williams,78549,Seattle SuperSonics,SEA vs. CLE,14,0,18,0,2,14-0-18-0-2,False,Isiah Thomas,1983-11-18,20-4-18-3-3
+1983-84,1983-11-13,Moses Malone,77449,Philadelphia 76ers,PHL vs. SDC,28,16,2,3,9,28-16-2-3-9,False,Hakeem Olajuwon,1987-03-10,38-17-6-7-12
+1983-84,1983-11-17,Magic Johnson,77142,Los Angeles Lakers,LAL vs. CLE,23,9,22,3,1,23-9-22-3-1,True,,,
+1983-84,1983-11-18,Isiah Thomas,78318,Detroit Pistons,DET vs. UTH,20,4,18,3,3,20-4-18-3-3,True,,,
+1983-84,1983-11-22,Rickey Green,76874,Utah Jazz,UTH @ LAL,15,3,15,7,0,15-3-15-7-0,False,Johnny Moore,1985-02-14,16-8-15-7-2
+1983-84,1983-12-04,Michael Cooper,76444,Los Angeles Lakers,LAL vs. SDC,11,6,17,3,2,11-6-17-3-2,False,Russell Westbrook,2015-03-22,12-9-17-4-2
+1983-84,1983-12-09,Ralph Sampson,78055,Houston Rockets,HOU @ CHI,28,18,5,0,13,28-18-5-0-13,True,,,
+1983-84,1983-12-10,Johnny Moore,77633,San Antonio Spurs,SAN vs. WAS,22,8,20,5,0,22-8-20-5-0,False,Magic Johnson,1989-11-17,24-8-24-6-1
+1983-84,1983-12-11,Norm Nixon,77721,San Diego Clippers,SDC vs. DAL,35,5,17,1,0,35-5-17-1-0,False,Isiah Thomas,1983-12-13,47-5-17-4-1
+1983-84,1983-12-13,Kiki Vandeweghe,78404,Denver Nuggets,DEN vs. DET,51,9,8,2,1,51-9-8-2-1,False,Michael Jordan,1989-01-21,53-14-8-2-1
+1983-84,1983-12-13,Isiah Thomas,78318,Detroit Pistons,DET @ DEN,47,5,17,4,1,47-5-17-4-1,True,,,
+1983-84,1984-01-06,Magic Johnson,77142,Los Angeles Lakers,LAL vs. SAN,19,10,12,5,2,19-10-12-5-2,False,Jason Kidd,1998-03-15,20-13-12-5-2
+1983-84,1984-01-07,Purvis Short,78139,Golden State Warriors,GOS vs. SAN,57,15,1,1,0,57-15-1-1-0,False,Karl Malone,1990-01-27,61-18-2-3-0
+1983-84,1984-01-15,Magic Johnson,77142,Los Angeles Lakers,LAL vs. SEA,4,8,17,2,2,4-8-17-2-2,False,Magic Johnson,1987-03-04,31-9-19-2-2
+1983-84,1984-01-17,Larry Bird,1449,Boston Celtics,BOS @ KCK,38,9,13,4,1,38-9-13-4-1,False,Michael Jordan,1989-04-13,47-11-13-4-2
+1983-84,1984-01-20,Ralph Sampson,78055,Houston Rockets,HOU vs. SAN,24,23,4,4,4,24-23-4-4-4,False,Jusuf Nurkić,2019-01-01,24-23-7-5-5
+1983-84,1984-02-01,Magic Johnson,77142,Los Angeles Lakers,LAL @ DEN,10,10,17,1,2,10-10-17-1-2,False,Nikola Jokić,2018-02-15,30-15-17-1-2
+1983-84,1984-02-07,Jeff Ruland,78041,Washington Bullets,WAS vs. HOU,25,24,4,3,1,25-24-4-3-1,False,Charles Oakley,1986-03-15,35-26-7-3-1
+1983-84,1984-02-08,Julius Erving,76681,Philadelphia 76ers,PHL vs. HOU,42,7,6,2,4,42-7-6-2-4,False,Joe Barry Carroll,1987-02-01,43-24-6-3-4
+1983-84,1984-02-17,Magic Johnson,77142,Los Angeles Lakers,LAL vs. DEN,33,13,16,2,2,33-13-16-2-2,False,Luka Dončić,2023-12-02,36-15-18-2-2
+1983-84,1984-03-03,John Lucas,77419,San Antonio Spurs,SAN @ PHX,23,1,12,5,2,23-1-12-5-2,False,Gus Williams,1985-01-16,31-2-12-6-2
+1983-84,1984-03-17,Magic Johnson,77142,Los Angeles Lakers,LAL @ HOU,13,7,13,1,4,13-7-13-1-4,False,Charles Barkley,1986-11-04,34-10-14-2-4
+1983-84,1984-03-20,Mike Mitchell,77615,San Antonio Spurs,SAN vs. ATL,43,11,2,2,5,43-11-2-2-5,False,Larry Nance,1984-11-01,44-17-2-3-6
+1983-84,1984-03-21,Magic Johnson,77142,Los Angeles Lakers,LAL @ KCK,24,12,19,2,1,24-12-19-2-1,False,Magic Johnson,1987-03-22,33-12-19-3-1
+1983-84,1984-04-10,Micheal Ray Richardson,77952,New Jersey Nets,NJN vs. PHL,13,2,14,8,2,13-2-14-8-2,True,,,
+1984-85,1984-11-01,Larry Nance,77685,Phoenix Suns,PHX vs. POR,44,17,2,3,6,44-17-2-3-6,True,,,
+1984-85,1984-11-03,Alvan Adams,76011,Phoenix Suns,PHX @ DAL,18,12,6,8,1,18-12-6-8-1,False,Larry Bird,1985-02-18,30-12-10-9-2
+1984-85,1984-11-06,Lafayette Lever,77376,Denver Nuggets,DEN @ LAL,24,6,18,4,0,24-6-18-4-0,False,Magic Johnson,1984-12-19,26-6-20-4-0
+1984-85,1984-12-07,Magic Johnson,77142,Los Angeles Lakers,LAL @ PHL,21,5,17,1,2,21-5-17-1-2,False,Magic Johnson,1987-03-04,31-9-19-2-2
+1984-85,1984-12-12,Johnny Moore,77633,San Antonio Spurs,SAN vs. DEN,13,10,16,4,2,13-10-16-4-2,True,,,
+1984-85,1984-12-16,Jack Sikma,78149,Seattle SuperSonics,SEA @ DEN,17,14,10,0,6,17-14-10-0-6,False,Hakeem Olajuwon,1990-03-29,18-16-10-1-11
+1984-85,1984-12-18,Magic Johnson,77142,Los Angeles Lakers,LAL @ ATL,25,14,20,0,0,25-14-20-0-0,False,Russell Westbrook,2021-03-29,35-14-21-2-1
+1984-85,1984-12-19,Magic Johnson,77142,Los Angeles Lakers,LAL @ HOU,26,6,20,4,0,26-6-20-4-0,True,,,
+1984-85,1984-12-20,Michael Jordan,893,Chicago Bulls,CHI @ ATL,34,8,7,5,1,34-8-7-5-1,False,Alvin Robertson,1986-11-19,34-10-10-7-2
+1984-85,1984-12-20,Isiah Thomas,78318,Detroit Pistons,DET @ UTH,38,6,11,4,2,38-6-11-4-2,False,Michael Jordan,1989-04-13,47-11-13-4-2
+1984-85,1985-01-02,Isiah Thomas,78318,Detroit Pistons,DET vs. CLE,22,8,13,4,2,22-8-13-4-2,False,Michael Jordan,1989-04-13,47-11-13-4-2
+1984-85,1985-01-08,Johnny Moore,77633,San Antonio Spurs,SAN vs. GOS,26,11,13,9,1,26-11-13-9-1,True,,,
+1984-85,1985-01-13,Isiah Thomas,78318,Detroit Pistons,DET vs. LAL,30,2,20,4,1,30-2-20-4-1,False,Kevin Johnson,1989-02-26,30-2-21-4-1
+1984-85,1985-01-14,Michael Jordan,893,Chicago Bulls,CHI vs. DEN,35,14,15,3,1,35-14-15-3-1,True,,,
+1984-85,1985-01-16,Gus Williams,78549,Washington Bullets,WAS @ UTH,31,2,12,6,2,31-2-12-6-2,False,Nikola Jokić,2024-03-11,35-17-12-6-2
+1984-85,1985-01-18,Mark Eaton,76631,Utah Jazz,UTH vs. POR,12,20,3,0,14,12-20-3-0-14,False,Shaquille O'Neal,1993-11-20,24-28-3-1-15
+1984-85,1985-01-27,Larry Bird,1449,Boston Celtics,BOS vs. POR,48,10,7,3,1,48-10-7-3-1,False,Larry Bird,1992-03-15,49-14-12-4-1
+1984-85,1985-01-29,Isiah Thomas,78318,Detroit Pistons,DET @ BOS,33,4,19,1,0,33-4-19-1-0,False,Isiah Thomas,1987-01-07,33-4-19-2-0
+1984-85,1985-01-29,George Gervin,76804,San Antonio Spurs,SAN vs. NJN,47,5,6,3,3,47-5-6-3-3,False,Michael Jordan,1990-04-01,47-6-7-3-3
+1984-85,1985-02-07,Isiah Thomas,78318,Detroit Pistons,DET @ WAS,25,10,24,2,1,25-10-24-2-1,True,,,
+1984-85,1985-02-13,Isiah Thomas,78318,Detroit Pistons,DET vs. DAL,23,5,25,2,0,23-5-25-2-0,True,,,
+1984-85,1985-02-14,Hakeem Olajuwon,165,Houston Rockets,HOU @ NYK,30,25,0,3,3,30-25-0-3-3,False,Charles Barkley,1986-03-30,32-25-3-4-3
+1984-85,1985-02-14,Johnny Moore,77633,San Antonio Spurs,SAN vs. PHX,16,8,15,7,2,16-8-15-7-2,True,,,
+1984-85,1985-02-16,Ralph Sampson,78055,Houston Rockets,HOU @ CLE,41,21,1,1,1,41-21-1-1-1,False,Joe Barry Carroll,1987-02-01,43-24-6-3-4
+1984-85,1985-02-16,Bernard King,77264,New York Knicks,NYK vs. NJN,55,11,3,1,0,55-11-3-1-0,False,Kevin McHale,1985-03-03,56-16-4-1-3
+1984-85,1985-02-18,Larry Bird,1449,Boston Celtics,BOS @ UTH,30,12,10,9,2,30-12-10-9-2,True,,,
+1984-85,1985-02-24,Larry Bird,1449,Boston Celtics,BOS @ IND,45,12,5,5,0,45-12-5-5-0,False,Anthony Davis,2016-10-26,50-15-5-5-4
+1984-85,1985-02-24,Clyde Drexler,17,Portland Trail Blazers,POR @ SAN,37,10,9,4,4,37-10-9-4-4,True,,,
+1984-85,1985-03-03,Kevin McHale,1450,Boston Celtics,BOS vs. DET,56,16,4,1,3,56-16-4-1-3,True,,,
+1984-85,1985-03-05,Ralph Sampson,78055,Houston Rockets,HOU @ DEN,30,15,8,5,2,30-15-8-5-2,False,Nikola Jokić,2024-03-11,35-17-12-6-2
+1984-85,1985-03-06,Johnny Moore,77633,San Antonio Spurs,SAN vs. IND,16,7,8,10,0,16-7-8-10-0,False,Clyde Drexler,1986-01-10,26-9-11-10-1
+1984-85,1985-03-09,Lafayette Lever,77376,Denver Nuggets,DEN vs. IND,13,4,15,10,0,13-4-15-10-0,True,,,
+1984-85,1985-03-09,Bernard King,77264,New York Knicks,NYK vs. PHL,42,10,13,4,0,42-10-13-4-0,False,Michael Jordan,1989-04-13,47-11-13-4-2
+1984-85,1985-03-17,Larry Bird,1449,Boston Celtics,BOS vs. HOU,48,15,7,2,0,48-15-7-2-0,False,Russell Westbrook,2015-03-04,49-15-10-3-1
+1984-85,1985-03-19,Isiah Thomas,78318,Detroit Pistons,DET @ POR,29,5,18,2,0,29-5-18-2-0,False,Isiah Thomas,1987-03-04,31-5-18-2-0
+1984-85,1985-03-22,Larry Bird,1449,Boston Celtics,BOS vs. CLE,36,8,15,0,1,36-8-15-0-1,False,Clyde Drexler,1986-03-14,41-8-15-3-1
+1984-85,1985-03-27,Hakeem Olajuwon,165,Houston Rockets,HOU @ DET,33,11,2,2,8,33-11-2-2-8,False,Hakeem Olajuwon,1987-03-10,38-17-6-7-12
+1984-85,1985-03-30,Lafayette Lever,77376,Denver Nuggets,DEN vs. POR,18,4,16,6,2,18-4-16-6-2,True,,,
+1984-85,1985-04-07,Lafayette Lever,77376,Denver Nuggets,DEN vs. GOS,22,9,11,4,2,22-9-11-4-2,False,Michael Jordan,1989-04-13,47-11-13-4-2
+1984-85,1985-04-10,Lafayette Lever,77376,Denver Nuggets,DEN @ LAC,26,7,18,4,0,26-7-18-4-0,True,,,
+1984-85,1985-04-10,Norm Nixon,77721,Los Angeles Clippers,LAC vs. DEN,29,6,20,0,0,29-6-20-0-0,False,Magic Johnson,1988-11-28,32-11-20-2-0
+1984-85,1985-04-10,Micheal Ray Richardson,77952,New Jersey Nets,NJN vs. PHL,27,8,14,7,1,27-8-14-7-1,False,Chris Paul,2009-01-26,27-10-15-7-1
+1985-86,1985-10-30,Micheal Ray Richardson,77952,New Jersey Nets,NJN vs. IND,38,11,11,9,0,38-11-11-9-0,True,,,
+1985-86,1985-11-21,Magic Johnson,77142,Los Angeles Lakers,LAL @ DEN,10,8,18,1,2,10-8-18-1-2,False,Magic Johnson,1987-03-04,31-9-19-2-2
+1985-86,1985-11-29,Magic Johnson,77142,Los Angeles Lakers,LAL vs. SEA,14,16,17,4,0,14-16-17-4-0,True,,,
+1985-86,1985-12-14,Hakeem Olajuwon,165,Houston Rockets,HOU @ UTH,26,19,2,5,5,26-19-2-5-5,False,Anthony Davis,2022-11-22,37-21-2-5-5
+1985-86,1986-01-07,Isiah Thomas,78318,Detroit Pistons,DET vs. BOS,39,6,13,1,1,39-6-13-1-1,False,Clyde Drexler,1986-03-14,41-8-15-3-1
+1985-86,1986-01-07,Hakeem Olajuwon,165,Houston Rockets,HOU vs. GOS,26,12,7,2,11,26-12-7-2-11,False,Hakeem Olajuwon,1990-03-03,29-18-9-5-11
+1985-86,1986-01-10,Charles Barkley,787,Philadelphia 76ers,PHL vs. SAC,21,15,3,6,4,21-15-3-6-4,False,Hakeem Olajuwon,1987-03-10,38-17-6-7-12
+1985-86,1986-01-10,Clyde Drexler,17,Portland Trail Blazers,POR @ MIL,26,9,11,10,1,26-9-11-10-1,True,,,
+1985-86,1986-01-14,Hakeem Olajuwon,165,Houston Rockets,HOU vs. UTH,23,16,2,7,5,23-16-2-7-5,False,Hakeem Olajuwon,1987-03-10,38-17-6-7-12
+1985-86,1986-01-22,Charles Barkley,787,Philadelphia 76ers,PHL vs. PHX,29,14,7,5,4,29-14-7-5-4,False,Charles Barkley,1986-04-11,29-19-9-5-4
+1985-86,1986-02-15,Isiah Thomas,78318,Detroit Pistons,DET vs. PHL,34,3,16,6,0,34-3-16-6-0,False,Michael Jordan,1989-03-24,34-7-17-6-0
+1985-86,1986-02-18,Alvin Robertson,926,San Antonio Spurs,SAN vs. PHX,20,11,10,10,0,20-11-10-10-0,True,,,
+1985-86,1986-02-23,Kareem Abdul-Jabbar,76003,Los Angeles Lakers,LAL @ PHL,28,5,3,3,7,28-5-3-3-7,False,Hakeem Olajuwon,1986-04-01,34-22-5-4-7
+1985-86,1986-03-01,Charles Barkley,787,Philadelphia 76ers,PHL @ DEN,27,18,6,6,2,27-18-6-6-2,False,Karl Malone,1988-03-22,28-21-6-6-3
+1985-86,1986-03-10,Larry Nance,77685,Phoenix Suns,PHX @ DET,44,6,4,2,5,44-6-4-2-5,False,Patrick Ewing,1990-01-07,44-22-4-2-7
+1985-86,1986-03-11,Reggie Theus,78310,Sacramento Kings,SAC vs. SAN,33,6,18,0,0,33-6-18-0-0,False,Magic Johnson,1987-03-22,33-12-19-3-1
+1985-86,1986-03-14,Clyde Drexler,17,Portland Trail Blazers,POR @ DAL,41,8,15,3,1,41-8-15-3-1,False,Bradley Beal,2019-01-13,43-10-15-3-2
+1985-86,1986-03-15,Charles Oakley,891,Chicago Bulls,CHI vs. MIL,35,26,7,3,1,35-26-7-3-1,True,,,
+1985-86,1986-03-22,Hakeem Olajuwon,165,Houston Rockets,HOU @ NYK,33,23,2,7,4,33-23-2-7-4,True,,,
+1985-86,1986-03-28,Paul Pressey,77879,Milwaukee Bucks,MIL @ PHL,18,9,12,4,4,18-9-12-4-4,False,Kevin Durant,2013-12-01,32-10-12-4-4
+1985-86,1986-03-30,Charles Barkley,787,Philadelphia 76ers,PHL vs. DAL,32,25,3,4,3,32-25-3-4-3,True,,,
+1985-86,1986-04-01,Hakeem Olajuwon,165,Houston Rockets,HOU vs. GOS,34,22,5,4,7,34-22-5-4-7,True,,,
+1985-86,1986-04-04,Charles Barkley,787,Philadelphia 76ers,PHL vs. CLE,27,22,10,0,2,27-22-10-0-2,False,Nikola Jokić,2024-02-02,27-22-12-1-2
+1985-86,1986-04-11,Charles Barkley,787,Philadelphia 76ers,PHL vs. IND,29,19,9,5,4,29-19-9-5-4,True,,,
+1985-86,1986-04-13,Charles Barkley,787,Philadelphia 76ers,PHL @ WAS,25,18,9,2,6,25-18-9-2-6,False,Hakeem Olajuwon,1990-03-03,29-18-9-5-11
+1986-87,1986-11-01,Michael Jordan,893,Chicago Bulls,CHI @ NYK,50,6,3,4,3,50-6-3-4-3,False,Michael Jordan,1987-04-13,50-9-4-4-3
+1986-87,1986-11-01,Mark Eaton,76631,Utah Jazz,UTH vs. POR,15,20,2,3,12,15-20-2-3-12,False,Hakeem Olajuwon,1989-11-11,24-21-2-5-12
+1986-87,1986-11-04,Charles Barkley,787,Philadelphia 76ers,PHL @ IND,34,10,14,2,4,34-10-14-2-4,False,LeBron James,2010-02-18,43-13-15-2-4
+1986-87,1986-11-07,Maurice Cheeks,76385,Philadelphia 76ers,PHL vs. SAN,17,3,18,8,0,17-3-18-8-0,False,John Stockton,1989-11-17,18-3-18-8-0
+1986-87,1986-11-08,Hakeem Olajuwon,165,Houston Rockets,HOU vs. SAC,25,21,6,4,4,25-21-6-4-4,True,,,
+1986-87,1986-11-15,Robert Parish,305,Boston Celtics,BOS @ DET,34,19,9,2,5,34-19-9-2-5,True,,,
+1986-87,1986-11-19,Sleepy Floyd,76726,Golden State Warriors,GOS @ CLE,6,6,17,3,4,6-6-17-3-4,True,,,
+1986-87,1986-11-19,Alvin Robertson,926,San Antonio Spurs,SAN vs. LAL,34,10,10,7,2,34-10-10-7-2,True,,,
+1986-87,1986-11-22,Alvin Robertson,926,San Antonio Spurs,SAN @ LAC,30,5,6,10,1,30-5-6-10-1,True,,,
+1986-87,1986-11-30,Clyde Drexler,17,Portland Trail Blazers,POR @ IND,26,3,14,8,0,26-3-14-8-0,True,,,
+1986-87,1986-12-02,Michael Jordan,893,Chicago Bulls,CHI @ SEA,40,9,6,3,6,40-9-6-3-6,True,,,
+1986-87,1986-12-10,Dominique Wilkins,1122,Atlanta Hawks,ATL vs. CHI,57,9,4,2,1,57-9-4-2-1,False,Michael Jordan,1990-03-28,69-18-6-4-1
+1986-87,1986-12-11,Sleepy Floyd,76726,Golden State Warriors,GOS @ HOU,26,4,13,4,2,26-4-13-4-2,False,Michael Jordan,1988-01-22,42-4-13-4-4
+1986-87,1986-12-21,Magic Johnson,77142,Los Angeles Lakers,LAL @ HOU,38,8,16,3,1,38-8-16-3-1,False,LeBron James,2019-11-01,39-12-16-4-1
+1986-87,1987-01-05,Charles Barkley,787,Philadelphia 76ers,PHL vs. LAC,38,12,4,5,2,38-12-4-5-2,False,Hakeem Olajuwon,1987-03-10,38-17-6-7-12
+1986-87,1987-01-07,Isiah Thomas,78318,Detroit Pistons,DET vs. NYK,33,4,19,2,0,33-4-19-2-0,False,Magic Johnson,1987-03-22,33-12-19-3-1
+1986-87,1987-01-09,Terry Cummings,187,Milwaukee Bucks,MIL vs. WAS,28,24,7,3,2,28-24-7-3-2,True,,,
+1986-87,1987-01-12,Dominique Wilkins,1122,Atlanta Hawks,ATL vs. LAC,53,6,2,2,3,53-6-2-2-3,False,Michael Jordan,1987-03-04,61-7-3-3-3
+1986-87,1987-01-16,Terry Cummings,187,Milwaukee Bucks,MIL vs. DAL,39,15,10,6,0,39-15-10-6-0,True,,,
+1986-87,1987-01-27,Charles Barkley,787,Philadelphia 76ers,PHL @ NYK,25,23,7,7,0,25-23-7-7-0,True,,,
+1986-87,1987-02-01,Joe Barry Carroll,76353,Golden State Warriors,GOS vs. NJN,43,24,6,3,4,43-24-6-3-4,True,,,
+1986-87,1987-02-03,Doc Rivers,470,Atlanta Hawks,ATL vs. BOS,9,7,18,4,1,9-7-18-4-1,False,Magic Johnson,1989-11-17,24-8-24-6-1
+1986-87,1987-02-16,Michael Jordan,893,Chicago Bulls,CHI vs. SAC,43,7,6,5,4,43-7-6-5-4,True,,,
+1986-87,1987-02-16,Clyde Drexler,17,Portland Trail Blazers,POR @ LAC,36,9,6,6,4,36-9-6-6-4,False,Hakeem Olajuwon,1987-03-10,38-17-6-7-12
+1986-87,1987-02-18,Magic Johnson,77142,Los Angeles Lakers,LAL @ DEN,37,9,16,0,2,37-9-16-0-2,True,,,
+1986-87,1987-02-22,Michael Jordan,893,Chicago Bulls,CHI vs. CLE,43,4,6,8,5,43-4-6-8-5,True,,,
+1986-87,1987-02-23,Dominique Wilkins,1122,Atlanta Hawks,ATL vs. PHL,42,5,5,6,2,42-5-5-6-2,False,James Harden,2019-02-02,43-12-5-6-4
+1986-87,1987-02-23,Nate McMillan,203,Seattle SuperSonics,SEA vs. LAC,8,8,25,1,4,8-8-25-1-4,True,,,
+1986-87,1987-02-24,Michael Jordan,893,Chicago Bulls,CHI vs. ATL,34,12,2,5,5,34-12-2-5-5,False,Hakeem Olajuwon,1987-03-10,38-17-6-7-12
+1986-87,1987-02-25,Larry Bird,1449,Boston Celtics,BOS vs. POR,43,10,8,2,1,43-10-8-2-1,False,Michael Jordan,1989-01-21,53-14-8-2-1
+1986-87,1987-02-26,Michael Jordan,893,Chicago Bulls,CHI vs. NJN,58,8,3,3,2,58-8-3-3-2,True,,,
+1986-87,1987-02-26,Manute Bol,76195,Washington Bullets,WAS vs. IND,10,19,1,0,15,10-19-1-0-15,False,Shaquille O'Neal,1993-11-20,24-28-3-1-15
+1986-87,1987-03-04,Michael Jordan,893,Chicago Bulls,CHI @ DET,61,7,3,3,3,61-7-3-3-3,True,,,
+1986-87,1987-03-04,Isiah Thomas,78318,Detroit Pistons,DET vs. CHI,31,5,18,2,0,31-5-18-2-0,False,Magic Johnson,1987-03-04,31-9-19-2-2
+1986-87,1987-03-04,Magic Johnson,77142,Los Angeles Lakers,LAL vs. SEA,31,9,19,2,2,31-9-19-2-2,True,,,
+1986-87,1987-03-06,Michael Jordan,893,Chicago Bulls,CHI vs. NYK,27,8,5,8,3,27-8-5-8-3,True,,,
+1986-87,1987-03-10,Ron Harper,166,Cleveland Cavaliers,CLE vs. PHL,28,5,7,10,0,28-5-7-10-0,True,,,
+1986-87,1987-03-10,Hakeem Olajuwon,165,Houston Rockets,HOU vs. SEA,38,17,6,7,12,38-17-6-7-12,True,,,
+1986-87,1987-03-11,Michael Jordan,893,Chicago Bulls,CHI @ PHL,49,8,7,2,4,49-8-7-2-4,True,,,
+1986-87,1987-03-20,Charles Barkley,787,Philadelphia 76ers,PHL vs. DEN,26,25,9,3,2,26-25-9-3-2,True,,,
+1986-87,1987-03-22,Magic Johnson,77142,Los Angeles Lakers,LAL vs. SAC,33,12,19,3,1,33-12-19-3-1,True,,,
+1986-87,1987-03-24,Michael Jordan,893,Chicago Bulls,CHI vs. PHL,56,7,3,8,0,56-7-3-8-0,True,,,
+1986-87,1987-04-01,Larry Bird,1449,Boston Celtics,BOS vs. WAS,30,17,15,1,3,30-17-15-1-3,True,,,
+1986-87,1987-04-12,Michael Jordan,893,Chicago Bulls,CHI vs. IND,53,4,8,4,2,53-4-8-4-2,True,,,
+1986-87,1987-04-12,Magic Johnson,77142,Los Angeles Lakers,LAL vs. PHX,19,3,19,4,2,19-3-19-4-2,True,,,
+1986-87,1987-04-13,Michael Jordan,893,Chicago Bulls,CHI @ MIL,50,9,4,4,3,50-9-4-4-3,False,Anthony Davis,2016-10-26,50-15-5-5-4
+1986-87,1987-04-16,Michael Jordan,893,Chicago Bulls,CHI vs. ATL,61,10,1,4,1,61-10-1-4-1,False,Michael Jordan,1990-03-28,69-18-6-4-1
+1987-88,1987-11-07,Alvin Robertson,926,San Antonio Spurs,SAN vs. DAL,30,5,12,4,3,30-5-12-4-3,False,Dwyane Wade,2009-03-09,48-6-12-4-3
+1987-88,1987-11-19,Hakeem Olajuwon,165,Houston Rockets,HOU @ CLE,27,11,1,8,5,27-11-1-8-5,False,Hakeem Olajuwon,1989-04-08,43-13-1-8-5
+1987-88,1987-11-21,Michael Jordan,893,Chicago Bulls,CHI vs. DET,49,6,8,6,1,49-6-8-6-1,True,,,
+1987-88,1987-11-24,Lafayette Lever,77376,Denver Nuggets,DEN vs. NJN,21,13,14,8,0,21-13-14-8-0,True,,,
+1987-88,1987-12-02,Michael Jordan,893,Chicago Bulls,CHI @ UTH,47,4,9,3,3,47-4-9-3-3,False,Dwyane Wade,2007-12-28,48-7-11-3-3
+1987-88,1987-12-11,Larry Bird,1449,Boston Celtics,BOS vs. LAL,35,9,8,5,2,35-9-8-5-2,False,James Harden,2019-03-15,41-9-11-6-3
+1987-88,1987-12-12,Michael Jordan,893,Chicago Bulls,CHI vs. HOU,44,3,9,5,5,44-3-9-5-5,True,,,
+1987-88,1987-12-20,Larry Nance,77685,Phoenix Suns,PHX @ SAC,45,15,3,3,7,45-15-3-3-7,True,,,
+1987-88,1988-01-02,Michael Jordan,893,Chicago Bulls,CHI vs. NJN,25,10,10,6,3,25-10-10-6-3,True,,,
+1987-88,1988-01-05,Michael Jordan,893,Chicago Bulls,CHI vs. IND,31,11,9,4,5,31-11-9-4-5,True,,,
+1987-88,1988-01-07,Lafayette Lever,77376,Denver Nuggets,DEN @ CHI,31,16,12,6,1,31-16-12-6-1,False,Nikola Jokić,2024-03-11,35-17-12-6-2
+1987-88,1988-01-16,Michael Jordan,893,Chicago Bulls,CHI vs. DET,36,10,10,4,4,36-10-10-4-4,True,,,
+1987-88,1988-01-20,Xavier McDaniel,1365,Seattle SuperSonics,SEA vs. NYK,41,19,4,6,1,41-19-4-6-1,False,Charles Barkley,1988-11-30,41-22-5-6-1
+1987-88,1988-01-22,Michael Jordan,893,Chicago Bulls,CHI vs. PHX,42,4,13,4,4,42-4-13-4-4,True,,,
+1987-88,1988-01-29,Michael Jordan,893,Chicago Bulls,CHI vs. NJN,32,1,4,10,2,32-1-4-10-2,True,,,
+1987-88,1988-02-04,Ron Harper,166,Cleveland Cavaliers,CLE vs. GOS,22,3,7,7,4,22-3-7-7-4,True,,,
+1987-88,1988-02-04,Karl Malone,252,Utah Jazz,UTH @ POR,41,19,7,0,1,41-19-7-0-1,False,Hakeem Olajuwon,1996-03-23,46-19-8-3-3
+1987-88,1988-02-10,Larry Bird,1449,Boston Celtics,BOS @ SAN,39,17,10,1,3,39-17-10-1-3,True,,,
+1987-88,1988-02-13,Doc Rivers,470,Atlanta Hawks,ATL vs. WAS,20,6,15,5,2,20-6-15-5-2,True,,,
+1987-88,1988-02-15,Michael Jordan,893,Chicago Bulls,CHI vs. ATL,32,13,8,5,2,32-13-8-5-2,False,Nikola Jokić,2024-03-11,35-17-12-6-2
+1987-88,1988-02-17,Maurice Cheeks,76385,Philadelphia 76ers,PHL vs. CLE,24,3,13,5,2,24-3-13-5-2,False,John Stockton,1989-02-27,25-3-15-5-2
+1987-88,1988-02-19,John Stockton,304,Utah Jazz,UTH @ LAC,19,2,21,8,0,19-2-21-8-0,False,John Stockton,1991-01-15,20-3-28-8-0
+1987-88,1988-02-26,Michael Jordan,893,Chicago Bulls,CHI vs. POR,52,8,3,2,3,52-8-3-2-3,False,Hakeem Olajuwon,1990-04-19,52-18-4-3-3
+1987-88,1988-02-26,Clyde Drexler,17,Portland Trail Blazers,POR @ CHI,42,5,9,8,1,42-5-9-8-1,True,,,
+1987-88,1988-03-02,Lafayette Lever,77376,Denver Nuggets,DEN vs. CLE,20,20,12,6,0,20-20-12-6-0,True,,,
+1987-88,1988-03-05,John Stockton,304,Utah Jazz,UTH vs. SAN,12,4,16,8,0,12-4-16-8-0,False,Andre Miller,2001-12-15,14-4-22-9-0
+1987-88,1988-03-10,Hakeem Olajuwon,165,Houston Rockets,HOU vs. POR,28,20,3,6,1,28-20-3-6-1,False,Karl Malone,1988-03-22,28-21-6-6-3
+1987-88,1988-03-18,Michael Jordan,893,Chicago Bulls,CHI vs. BOS,50,5,9,5,1,50-5-9-5-1,True,,,
+1987-88,1988-03-22,John Stockton,304,Utah Jazz,UTH vs. PHX,16,5,21,2,2,16-5-21-2-2,False,Magic Johnson,1990-01-09,24-6-24-2-2
+1987-88,1988-03-22,Karl Malone,252,Utah Jazz,UTH vs. PHX,28,21,6,6,3,28-21-6-6-3,True,,,
+1987-88,1988-04-08,Michael Jordan,893,Chicago Bulls,CHI vs. NYK,40,6,3,8,1,40-6-3-8-1,False,Michael Jordan,1993-04-02,40-7-7-9-1
+1987-88,1988-04-14,John Stockton,304,Utah Jazz,UTH vs. POR,17,3,26,2,0,17-3-26-2-0,False,John Stockton,1989-12-19,18-3-27-2-0
+1987-88,1988-04-22,Charles Oakley,891,Chicago Bulls,CHI vs. CLE,26,35,3,1,0,26-35-3-1-0,True,,,
+1988-89,1988-11-09,Michael Jordan,893,Chicago Bulls,CHI @ BOS,52,3,2,9,2,52-3-2-9-2,True,,,
+1988-89,1988-11-16,Michael Jordan,893,Chicago Bulls,CHI @ PHL,52,9,1,4,2,52-9-1-4-2,False,Kawhi Leonard,2025-12-28,55-11-2-5-3
+1988-89,1988-11-26,Michael Jordan,893,Chicago Bulls,CHI @ DEN,52,11,7,1,0,52-11-7-1-0,False,Michael Jordan,1989-01-21,53-14-8-2-1
+1988-89,1988-11-28,Magic Johnson,77142,Los Angeles Lakers,LAL @ PHL,32,11,20,2,0,32-11-20-2-0,False,Russell Westbrook,2021-03-29,35-14-21-2-1
+1988-89,1988-11-30,Magic Johnson,77142,Los Angeles Lakers,LAL vs. SEA,40,9,10,2,1,40-9-10-2-1,False,Michael Jordan,1989-04-13,47-11-13-4-2
+1988-89,1988-11-30,Charles Barkley,787,Philadelphia 76ers,PHL vs. POR,41,22,5,6,1,41-22-5-6-1,True,,,
+1988-89,1988-12-22,Hakeem Olajuwon,165,Houston Rockets,HOU vs. LAC,20,18,3,6,5,20-18-3-6-5,True,,,
+1988-89,1988-12-30,Magic Johnson,77142,Los Angeles Lakers,LAL vs. LAC,34,8,14,4,0,34-8-14-4-0,False,Kenny Anderson,1994-04-15,45-8-14-4-0
+1988-89,1989-01-03,Michael Jordan,893,Chicago Bulls,CHI vs. LAC,41,10,11,6,0,41-10-11-6-0,True,,,
+1988-89,1989-01-03,John Stockton,304,Utah Jazz,UTH @ HOU,26,1,24,6,0,26-1-24-6-0,True,,,
+1988-89,1989-01-06,Terry Porter,345,Portland Trail Blazers,POR vs. SAC,22,6,17,7,0,22-6-17-7-0,True,,,
+1988-89,1989-01-09,Chris Mullin,904,Golden State Warriors,GOS vs. PHX,39,11,11,2,0,39-11-11-2-0,False,Michael Jordan,1989-04-13,47-11-13-4-2
+1988-89,1989-01-13,Michael Jordan,893,Chicago Bulls,CHI vs. DEN,38,12,11,3,0,38-12-11-3-0,False,Larry Bird,1992-03-15,49-14-12-4-1
+1988-89,1989-01-15,Michael Jordan,893,Chicago Bulls,CHI vs. BOS,42,9,11,8,0,42-9-11-8-0,True,,,
+1988-89,1989-01-21,Michael Jordan,893,Chicago Bulls,CHI vs. PHX,53,14,8,2,1,53-14-8-2-1,False,Luka Dončić,2022-12-27,60-21-10-2-1
+1988-89,1989-01-31,Darrell Walker,78437,Washington Bullets,WAS vs. BOS,15,11,11,5,2,15-11-11-5-2,False,Mookie Blaylock,1994-03-26,17-11-14-5-2
+1988-89,1989-02-09,Kevin Johnson,134,Phoenix Suns,PHX vs. LAC,34,3,18,3,1,34-3-18-3-1,True,,,
+1988-89,1989-02-18,Mark Eaton,76631,Utah Jazz,UTH vs. SAN,8,9,1,2,14,8-9-1-2-14,True,,,
+1988-89,1989-02-26,Kevin Johnson,134,Phoenix Suns,PHX @ LAL,30,2,21,4,1,30-2-21-4-1,True,,,
+1988-89,1989-02-27,Lafayette Lever,77376,Denver Nuggets,DEN @ GOS,18,16,8,7,0,18-16-8-7-0,False,Jalen Johnson,2025-11-13,31-18-14-7-0
+1988-89,1989-02-27,John Stockton,304,Utah Jazz,UTH @ NJN,25,3,15,5,2,25-3-15-5-2,True,,,
+1988-89,1989-03-17,Benoit Benjamin,104,Los Angeles Clippers,LAC vs. CHH,34,23,1,0,8,34-23-1-0-8,True,,,
+1988-89,1989-03-24,Michael Jordan,893,Chicago Bulls,CHI @ POR,34,7,17,6,0,34-7-17-6-0,True,,,
+1988-89,1989-03-26,Magic Johnson,77142,Los Angeles Lakers,LAL vs. PHX,34,10,18,1,0,34-10-18-1-0,False,Luka Dončić,2020-08-08,36-14-19-1-0
+1988-89,1989-03-31,Michael Jordan,893,Chicago Bulls,CHI vs. CLE,37,10,10,3,1,37-10-10-3-1,False,Michael Jordan,1989-04-13,47-11-13-4-2
+1988-89,1989-04-08,Hakeem Olajuwon,165,Houston Rockets,HOU @ MIA,43,13,1,8,5,43-13-1-8-5,True,,,
+1988-89,1989-04-12,Karl Malone,252,Utah Jazz,UTH vs. DEN,40,13,5,5,2,40-13-5-5-2,False,Hakeem Olajuwon,1993-04-06,42-13-6-5-4
+1988-89,1989-04-13,Michael Jordan,893,Chicago Bulls,CHI @ IND,47,11,13,4,2,47-11-13-4-2,True,,,
+1988-89,1989-04-15,Kevin Johnson,134,Phoenix Suns,PHX vs. SAN,21,4,20,4,1,21-4-20-4-1,False,Magic Johnson,1989-11-17,24-8-24-6-1
+1988-89,1989-04-16,Hakeem Olajuwon,165,Houston Rockets,HOU @ DAL,34,19,7,3,4,34-19-7-3-4,True,,,
+1988-89,1989-04-18,Magic Johnson,77142,Los Angeles Lakers,LAL vs. DEN,24,17,17,3,1,24-17-17-3-1,True,,,
+1988-89,1989-04-21,Lafayette Lever,77376,Denver Nuggets,DEN @ GOS,15,13,23,5,0,15-13-23-5-0,True,,,
+1988-89,1989-04-21,Clyde Drexler,17,Portland Trail Blazers,POR vs. LAL,43,11,7,5,0,43-11-7-5-0,False,Nikola Jokić,2022-12-14,43-14-8-5-1
+1988-89,1989-04-23,Magic Johnson,77142,Los Angeles Lakers,LAL vs. SEA,29,9,21,1,0,29-9-21-1-0,False,Russell Westbrook,2021-03-29,35-14-21-2-1
+1988-89,1989-04-23,Charles Barkley,787,Philadelphia 76ers,PHL vs. WAS,31,16,11,4,2,31-16-11-4-2,False,Nikola Jokić,2024-03-11,35-17-12-6-2
+1989-90,1989-11-03,Michael Jordan,893,Chicago Bulls,CHI vs. CLE,54,14,6,3,1,54-14-6-3-1,False,Michael Jordan,1990-03-28,69-18-6-4-1
+1989-90,1989-11-08,David Robinson,764,San Antonio Spurs,SAN vs. POR,19,18,2,4,8,19-18-2-4-8,False,Hakeem Olajuwon,1989-11-11,24-21-2-5-12
+1989-90,1989-11-11,Hakeem Olajuwon,165,Houston Rockets,HOU vs. UTH,24,21,2,5,12,24-21-2-5-12,True,,,
+1989-90,1989-11-17,Magic Johnson,77142,Los Angeles Lakers,LAL vs. DEN,24,8,24,6,1,24-8-24-6-1,True,,,
+1989-90,1989-11-17,John Stockton,304,Utah Jazz,UTH vs. IND,18,3,18,8,0,18-3-18-8-0,False,John Stockton,1991-01-15,20-3-28-8-0
+1989-90,1989-11-29,Patrick Ewing,121,New York Knicks,NYK @ GOS,44,24,4,1,3,44-24-4-1-3,True,,,
+1989-90,1989-12-12,Hakeem Olajuwon,165,Houston Rockets,HOU vs. PHX,25,20,5,3,9,25-20-5-3-9,True,,,
+1989-90,1989-12-14,Scottie Pippen,937,Chicago Bulls,CHI vs. ORL,20,3,7,8,3,20-3-7-8-3,True,,,
+1989-90,1989-12-17,Hakeem Olajuwon,165,Houston Rockets,HOU vs. ORL,32,25,2,3,10,32-25-2-3-10,True,,,
+1989-90,1989-12-19,John Stockton,304,Utah Jazz,UTH @ NYK,18,3,27,2,0,18-3-27-2-0,False,Scott Skiles,1990-12-30,22-6-30-2-0
+1989-90,1989-12-22,Karl Malone,252,Utah Jazz,UTH @ CHH,52,17,3,2,0,52-17-3-2-0,False,Michael Jordan,1990-03-28,69-18-6-4-1
+1989-90,1990-01-07,Patrick Ewing,121,New York Knicks,NYK vs. LAC,44,22,4,2,7,44-22-4-2-7,True,,,
+1989-90,1990-01-09,Magic Johnson,77142,Los Angeles Lakers,LAL @ PHX,24,6,24,2,2,24-6-24-2-2,True,,,
+1989-90,1990-01-10,Derek Harper,157,Dallas Mavericks,DAL @ GOS,17,3,10,7,3,17-3-10-7-3,True,,,
+1989-90,1990-01-16,Alvin Robertson,926,Milwaukee Bucks,MIL vs. GOS,37,16,8,4,2,37-16-8-4-2,True,,,
+1989-90,1990-01-23,Charles Barkley,787,Philadelphia 76ers,PHL @ CLE,32,15,7,5,3,32-15-7-5-3,True,,,
+1989-90,1990-01-27,Karl Malone,252,Utah Jazz,UTH vs. MIL,61,18,2,3,0,61-18-2-3-0,False,Michael Jordan,1990-03-28,69-18-6-4-1
+1989-90,1990-02-03,David Robinson,764,San Antonio Spurs,SAN vs. CHI,33,21,6,1,5,33-21-6-1-5,False,Kevin Garnett,2003-02-16,37-22-6-1-5
+1989-90,1990-02-19,Lafayette Lever,77376,Denver Nuggets,DEN vs. GOS,29,20,7,5,0,29-20-7-5-0,True,,,
+1989-90,1990-03-03,Hakeem Olajuwon,165,Houston Rockets,HOU vs. GOS,29,18,9,5,11,29-18-9-5-11,True,,,
+1989-90,1990-03-15,Hakeem Olajuwon,165,Houston Rockets,HOU @ SAC,17,22,1,4,8,17-22-1-4-8,True,,,
+1989-90,1990-03-15,John Stockton,304,Utah Jazz,UTH vs. SEA,13,0,20,4,2,13-0-20-4-2,True,,,
+1989-90,1990-03-19,Charles Barkley,787,Philadelphia 76ers,PHL @ NJN,29,15,10,5,2,29-15-10-5-2,False,Nikola Jokić,2024-03-11,35-17-12-6-2
+1989-90,1990-03-28,Michael Jordan,893,Chicago Bulls,CHI @ CLE,69,18,6,4,1,69-18-6-4-1,True,,,
+1989-90,1990-03-29,Hakeem Olajuwon,165,Houston Rockets,HOU vs. MIL,18,16,10,1,11,18-16-10-1-11,True,,,
+1989-90,1990-03-30,Michael Jordan,893,Chicago Bulls,CHI vs. NYK,49,12,4,5,2,49-12-4-5-2,False,Anthony Davis,2016-10-26,50-15-5-5-4
+1989-90,1990-04-01,Michael Jordan,893,Chicago Bulls,CHI vs. MIA,47,6,7,3,3,47-6-7-3-3,False,Dwyane Wade,2007-12-28,48-7-11-3-3
+1989-90,1990-04-01,Roy Tarpley,78293,Dallas Mavericks,DAL vs. MIL,24,25,2,5,3,24-25-2-5-3,False,Anthony Davis,2024-03-10,27-25-5-7-3
+1989-90,1990-04-19,Hakeem Olajuwon,165,Houston Rockets,HOU vs. DEN,52,18,4,3,3,52-18-4-3-3,True,,,
+1989-90,1990-04-20,Lafayette Lever,77376,Denver Nuggets,DEN vs. SAN,20,22,11,2,0,20-22-11-2-0,False,Domantas Sabonis,2024-01-03,22-23-12-2-1
+1990-91,1990-11-14,Larry Bird,1449,Boston Celtics,BOS vs. CHH,45,8,8,2,5,45-8-8-2-5,True,,,
+1990-91,1990-11-27,Hakeem Olajuwon,165,Houston Rockets,HOU vs. LAC,34,20,4,8,3,34-20-4-8-3,True,,,
+1990-91,1990-12-06,Hakeem Olajuwon,165,Houston Rockets,HOU vs. CHH,39,20,2,3,6,39-20-2-3-6,True,,,
+1990-91,1990-12-07,Michael Jordan,893,Chicago Bulls,CHI vs. NYK,33,7,9,8,1,33-7-9-8-1,True,,,
+1990-91,1990-12-08,John Stockton,304,Utah Jazz,UTH @ LAC,27,3,23,4,0,27-3-23-4-0,True,,,
+1990-91,1990-12-18,Michael Jordan,893,Chicago Bulls,CHI vs. MIA,39,9,6,6,2,39-9-6-6-2,False,James Harden,2019-03-15,41-9-11-6-3
+1990-91,1990-12-26,Michael Adams,149,Denver Nuggets,DEN @ SAC,44,4,10,5,0,44-4-10-5-0,False,Latrell Sprewell,1997-01-21,46-6-10-5-1
+1990-91,1990-12-27,Michael Jordan,893,Chicago Bulls,CHI vs. GOS,42,14,7,3,1,42-14-7-3-1,False,Larry Bird,1992-03-15,49-14-12-4-1
+1990-91,1990-12-30,Scott Skiles,101,Orlando Magic,ORL vs. DEN,22,6,30,2,0,22-6-30-2-0,True,,,
+1990-91,1991-01-10,David Robinson,764,San Antonio Spurs,SAN vs. ORL,43,12,3,4,10,43-12-3-4-10,True,,,
+1990-91,1991-01-12,Micheal Williams,52,Indiana Pacers,IND vs. MIL,19,3,14,8,1,19-3-14-8-1,True,,,
+1990-91,1991-01-15,John Stockton,304,Utah Jazz,UTH vs. SAN,20,3,28,8,0,20-3-28-8-0,True,,,
+1990-91,1991-01-25,Hersey Hawkins,765,Philadelphia 76ers,PHL vs. BOS,38,8,6,9,1,38-8-6-9-1,True,,,
+1990-91,1991-02-26,Michael Jordan,893,Chicago Bulls,CHI vs. BOS,39,8,4,5,3,39-8-4-5-3,False,Hakeem Olajuwon,1993-04-06,42-13-6-5-4
+1990-91,1991-04-02,Michael Jordan,893,Chicago Bulls,CHI vs. ORL,44,4,6,5,2,44-4-6-5-2,False,Amar'e Stoudemire,2008-11-05,49-11-6-5-2
+1990-91,1991-04-02,Kevin Johnson,134,Phoenix Suns,PHX vs. UTH,37,3,20,2,0,37-3-20-2-0,True,,,
+1990-91,1991-04-05,Michael Jordan,893,Chicago Bulls,CHI vs. SAN,39,5,9,5,2,39-5-9-5-2,False,James Harden,2019-03-15,41-9-11-6-3
+1990-91,1991-04-07,Scottie Pippen,937,Chicago Bulls,CHI vs. PHL,32,5,9,7,3,32-5-9-7-3,True,,,
+1991-92,1991-11-24,Clyde Drexler,17,Portland Trail Blazers,POR vs. SAN,48,6,3,6,3,48-6-3-6-3,True,,,
+1991-92,1991-11-26,Lionel Simmons,1489,Sacramento Kings,SAC vs. PHX,10,14,10,2,7,10-14-10-2-7,True,,,
+1991-92,1991-11-30,Patrick Ewing,121,New York Knicks,NYK vs. DET,45,10,4,1,4,45-10-4-1-4,False,Shaquille O'Neal,1995-03-08,46-11-4-1-5
+1991-92,1991-12-03,Kevin Willis,788,Atlanta Hawks,ATL @ DAL,29,31,3,3,0,29-31-3-3-0,True,,,
+1991-92,1991-12-06,David Robinson,764,San Antonio Spurs,SAN vs. UTH,31,17,7,3,6,31-17-7-3-6,False,Karl-Anthony Towns,2018-12-30,34-18-7-3-6
+1991-92,1992-02-05,Charles Barkley,787,Philadelphia 76ers,PHL vs. CLE,30,18,9,3,3,30-18-9-3-3,True,,,
+1991-92,1992-02-11,John Stockton,304,Utah Jazz,UTH vs. CLE,24,1,19,7,0,24-1-19-7-0,True,,,
+1991-92,1992-02-26,Hakeem Olajuwon,165,Houston Rockets,HOU vs. GOS,33,12,9,5,4,33-12-9-5-4,True,,,
+1991-92,1992-02-27,David Robinson,764,San Antonio Spurs,SAN vs. GOS,37,24,2,3,5,37-24-2-3-5,True,,,
+1991-92,1992-03-06,Clyde Drexler,17,Portland Trail Blazers,POR vs. SAC,34,8,12,5,0,34-8-12-5-0,False,James Harden,2017-11-09,35-11-13-5-1
+1991-92,1992-03-14,Dennis Rodman,23,Detroit Pistons,DET @ SAC,7,31,0,3,1,7-31-0-3-1,True,,,
+1991-92,1992-03-15,Larry Bird,1449,Boston Celtics,BOS vs. POR,49,14,12,4,1,49-14-12-4-1,True,,,
+1991-92,1992-03-31,Kevin Johnson,134,Phoenix Suns,PHX vs. POR,27,4,20,1,1,27-4-20-1-1,False,Russell Westbrook,2021-03-29,35-14-21-2-1
+1992-93,1992-11-07,Charles Barkley,787,Phoenix Suns,PHX vs. LAC,37,21,8,1,1,37-21-8-1-1,False,DeMarcus Cousins,2018-01-22,44-23-10-4-1
+1992-93,1992-11-12,Tim Hardaway,896,Golden State Warriors,GOS vs. CLE,35,3,15,5,0,35-3-15-5-0,False,Gary Payton,2000-03-31,35-4-15-6-0
+1992-93,1992-11-20,Michael Jordan,893,Chicago Bulls,CHI @ LAL,54,13,7,1,3,54-13-7-1-3,False,Giannis Antetokounmpo,2024-11-13,59-14-7-2-3
+1992-93,1992-12-05,Kenny Anderson,72,New Jersey Nets,NJN @ MIA,19,5,16,3,2,19-5-16-3-2,False,Chris Paul,2021-05-04,23-6-16-4-2
+1992-93,1992-12-23,Michael Jordan,893,Chicago Bulls,CHI vs. WAS,57,2,10,3,1,57-2-10-3-1,False,James Harden,2018-01-30,60-10-11-4-1
+1992-93,1993-01-16,David Robinson,764,San Antonio Spurs,SAN vs. CHH,52,14,3,0,7,52-14-3-0-7,True,,,
+1992-93,1993-02-03,Scottie Pippen,937,Chicago Bulls,CHI @ SAC,14,8,9,7,3,14-8-9-7-3,True,,,
+1992-93,1993-02-16,Shaquille O'Neal,406,Orlando Magic,ORL @ DET,46,21,3,0,5,46-21-3-0-5,True,,,
+1992-93,1993-03-03,Charles Barkley,787,Phoenix Suns,PHX vs. PHL,36,17,9,2,0,36-17-9-2-0,False,Russell Westbrook,2017-03-03,48-17-9-3-0
+1992-93,1993-04-02,Michael Jordan,893,Chicago Bulls,CHI vs. NJN,40,7,7,9,1,40-7-7-9-1,True,,,
+1992-93,1993-04-06,Hakeem Olajuwon,165,Houston Rockets,HOU vs. LAC,42,13,6,5,4,42-13-6-5-4,True,,,
+1992-93,1993-04-09,Isiah Thomas,78318,Detroit Pistons,DET @ BOS,43,8,10,5,0,43-8-10-5-0,False,James Harden,2015-11-18,45-8-11-5-1
+1992-93,1993-04-25,Tim Hardaway,896,Golden State Warriors,GOS vs. SEA,41,7,18,2,1,41-7-18-2-1,True,,,
+1993-94,1993-11-05,Hakeem Olajuwon,165,Houston Rockets,HOU vs. NJN,24,19,6,5,5,24-19-6-5-5,False,Jusuf Nurkić,2019-01-01,24-23-7-5-5
+1993-94,1993-11-20,Shaquille O'Neal,406,Orlando Magic,ORL @ NJN,24,28,3,1,15,24-28-3-1-15,True,,,
+1993-94,1993-12-09,Kevin Johnson,134,Phoenix Suns,PHX vs. WAS,17,3,13,10,0,17-3-13-10-0,True,,,
+1993-94,1994-01-11,David Robinson,764,San Antonio Spurs,SAN vs. MIN,27,12,10,0,8,27-12-10-0-8,True,,,
+1993-94,1994-01-19,Mookie Blaylock,302,Atlanta Hawks,ATL vs. GOS,12,7,16,1,3,12-7-16-1-3,False,Nikola Jokić,2026-02-07,22-14-17-1-4
+1993-94,1994-01-25,Hakeem Olajuwon,165,Houston Rockets,HOU vs. CLE,13,10,9,6,4,13-10-9-6-4,False,Andrei Kirilenko,2007-11-30,20-11-11-6-4
+1993-94,1994-02-08,David Robinson,764,San Antonio Spurs,SAN vs. WAS,31,14,10,1,7,31-14-10-1-7,True,,,
+1993-94,1994-02-09,Oliver Miller,932,Phoenix Suns,PHX vs. MIN,14,15,11,2,4,14-15-11-2-4,False,Vlade Divac,1994-02-15,14-16-12-3-4
+1993-94,1994-02-15,Vlade Divac,124,Los Angeles Lakers,LAL vs. LAC,14,16,12,3,4,14-16-12-3-4,True,,,
+1993-94,1994-02-17,David Robinson,764,San Antonio Spurs,SAN vs. DET,34,10,10,2,10,34-10-10-2-10,True,,,
+1993-94,1994-02-21,David Robinson,764,San Antonio Spurs,SAN @ MIN,50,9,2,2,6,50-9-2-2-6,True,,,
+1993-94,1994-03-04,David Robinson,764,San Antonio Spurs,SAN vs. LAC,41,16,8,3,3,41-16-8-3-3,False,Hakeem Olajuwon,1996-03-23,46-19-8-3-3
+1993-94,1994-03-06,David Robinson,764,San Antonio Spurs,SAN vs. ORL,36,13,7,3,6,36-13-7-3-6,True,,,
+1993-94,1994-03-08,Scottie Pippen,937,Chicago Bulls,CHI vs. ATL,39,6,10,9,1,39-6-10-9-1,True,,,
+1993-94,1994-03-12,David Robinson,764,San Antonio Spurs,SAN @ HOU,40,16,7,2,4,40-16-7-2-4,False,Shaquille O'Neal,2001-03-23,40-17-8-3-5
+1993-94,1994-03-19,David Robinson,764,San Antonio Spurs,SAN vs. SAC,48,16,6,4,3,48-16-6-4-3,True,,,
+1993-94,1994-03-23,Mookie Blaylock,302,Atlanta Hawks,ATL vs. CHH,18,9,14,5,2,18-9-14-5-2,True,,,
+1993-94,1994-03-26,Mookie Blaylock,302,Atlanta Hawks,ATL vs. MIA,17,11,14,5,2,17-11-14-5-2,True,,,
+1993-94,1994-04-03,Sherman Douglas,428,Boston Celtics,BOS @ PHL,27,8,22,3,0,27-8-22-3-0,False,Nikola Jokić,2025-03-07,31-21-22-3-0
+1993-94,1994-04-07,Hakeem Olajuwon,165,Houston Rockets,HOU vs. GOS,26,13,10,5,4,26-13-10-5-4,True,,,
+1993-94,1994-04-15,Kenny Anderson,72,New Jersey Nets,NJN vs. DET,45,8,14,4,0,45-8-14-4-0,False,Luka Dončić,2025-12-18,45-11-14-5-0
+1993-94,1994-04-16,David Robinson,764,San Antonio Spurs,SAN vs. PHX,39,15,7,4,2,39-15-7-4-2,True,,,
+1993-94,1994-04-20,Shaquille O'Neal,406,Orlando Magic,ORL vs. MIN,53,18,4,2,2,53-18-4-2-2,True,,,
+1993-94,1994-04-24,David Robinson,764,San Antonio Spurs,SAN @ LAC,71,14,5,0,2,71-14-5-0-2,True,,,
+1994-95,1994-11-09,Hakeem Olajuwon,165,Houston Rockets,HOU @ IND,43,16,3,1,8,43-16-3-1-8,True,,,
+1994-95,1994-11-09,Shaquille O'Neal,406,Orlando Magic,ORL @ CHH,46,20,3,1,3,46-20-3-1-3,True,,,
+1994-95,1994-11-15,David Robinson,764,San Antonio Spurs,SAN @ DEN,33,20,6,2,6,33-20-6-2-6,True,,,
+1994-95,1994-12-01,Hakeem Olajuwon,165,Houston Rockets,HOU @ GOS,37,13,12,3,2,37-13-12-3-2,True,,,
+1994-95,1995-02-24,Vlade Divac,124,Los Angeles Lakers,LAL vs. CHH,25,24,8,4,3,25-24-8-4-3,True,,,
+1994-95,1995-03-07,Patrick Ewing,121,New York Knicks,NYK vs. BOS,46,12,4,0,6,46-12-4-0-6,False,Joel Embiid,2017-11-15,46-15-7-0-7
+1994-95,1995-03-08,Shaquille O'Neal,406,Orlando Magic,ORL vs. LAL,46,11,4,1,5,46-11-4-1-5,False,Joel Embiid,2022-11-13,59-11-8-1-7
+1994-95,1995-03-24,Chris Webber,185,Washington Bullets,WAS @ LAL,31,13,11,4,3,31-13-11-4-3,True,,,
+1994-95,1995-04-04,Chris Mullin,904,Golden State Warriors,GOS vs. PHX,25,13,13,2,4,25-13-13-2-4,False,LeBron James,2010-02-18,43-13-15-2-4
+1995-96,1995-11-08,Anfernee Hardaway,358,Orlando Magic,ORL vs. NJN,42,8,8,5,2,42-8-8-5-2,False,Cade Cunningham,2025-11-10,46-12-11-5-2
+1995-96,1995-12-12,Jason Kidd,467,Dallas Mavericks,DAL vs. SEA,7,11,18,2,2,7-11-18-2-2,False,Luka Dončić,2023-12-02,36-15-18-2-2
+1995-96,1996-02-06,Clyde Drexler,17,Houston Rockets,HOU @ SEA,24,13,7,7,1,24-13-7-7-1,False,Doug Christie,1997-04-02,29-15-7-8-1
+1995-96,1996-02-08,Jason Kidd,467,Dallas Mavericks,DAL vs. UTH,20,4,25,4,0,20-4-25-4-0,True,,,
+1995-96,1996-02-18,Jalen Rose,147,Denver Nuggets,DEN vs. BOS,10,4,16,3,6,10-4-16-3-6,True,,,
+1995-96,1996-03-07,Michael Jordan,893,Chicago Bulls,CHI vs. DET,53,11,2,6,0,53-11-2-6-0,True,,,
+1995-96,1996-03-08,David Robinson,764,San Antonio Spurs,SAN vs. NJN,44,9,4,4,5,44-9-4-4-5,True,,,
+1995-96,1996-03-23,Hakeem Olajuwon,165,Houston Rockets,HOU vs. MIN,46,19,8,3,3,46-19-8-3-3,True,,,
+1995-96,1996-04-19,Kevin Johnson,134,Phoenix Suns,PHX vs. DAL,21,6,19,7,0,21-6-19-7-0,True,,,
+1995-96,1996-04-21,Oliver Miller,932,Toronto Raptors,TOR vs. PHL,35,12,9,4,3,35-12-9-4-3,True,,,
+1996-97,1996-11-01,Clyde Drexler,17,Houston Rockets,HOU vs. SAC,25,10,9,10,0,25-10-9-10-0,True,,,
+1996-97,1996-12-04,Charles Barkley,787,Houston Rockets,HOU vs. BOS,19,27,7,3,1,19-27-7-3-1,True,,,
+1996-97,1996-12-15,Chris Webber,185,Washington Bullets,WAS @ GSW,19,12,10,6,3,19-12-10-6-3,True,,,
+1996-97,1997-01-18,Grant Hill,255,Detroit Pistons,DET @ LAL,34,15,14,1,0,34-15-14-1-0,False,Luka Dončić,2021-01-17,36-16-15-2-0
+1996-97,1997-01-21,Latrell Sprewell,84,Golden State Warriors,GSW vs. DAL,46,6,10,5,1,46-6-10-5-1,False,Giannis Antetokounmpo,2024-02-03,48-6-10-5-1
+1996-97,1997-02-23,Patrick Ewing,121,New York Knicks,NYK @ LAL,34,25,4,1,5,34-25-4-1-5,True,,,
+1996-97,1997-03-28,Kevin Johnson,134,Phoenix Suns,PHX vs. GSW,38,3,13,6,0,38-3-13-6-0,True,,,
+1996-97,1997-04-02,Doug Christie,57,Toronto Raptors,TOR @ PHI,29,15,7,8,1,29-15-7-8-1,True,,,
+1996-97,1997-04-14,Chris Webber,185,Washington Bullets,WAS @ PHI,27,21,7,4,2,27-21-7-4-2,True,,,
+1997-98,1998-03-15,Jason Kidd,467,Phoenix Suns,PHX vs. DAL,20,13,12,5,2,20-13-12-5-2,False,Nikola Jokić,2024-03-11,35-17-12-6-2
+1997-98,1998-04-07,Karl Malone,252,Utah Jazz,UTA @ GSW,56,9,2,1,4,56-9-2-1-4,False,Joel Embiid,2022-11-13,59-11-8-1-7
+1997-98,1998-04-17,Jason Kidd,467,Phoenix Suns,PHX vs. UTA,12,5,16,5,4,12-5-16-5-4,True,,,
+1998-99,1999-02-26,Jason Kidd,467,Phoenix Suns,PHX @ GSW,10,9,18,6,0,10-9-18-6-0,False,Rajon Rondo,2011-01-05,12-10-23-6-1
+1998-99,1999-02-28,Antonio McDyess,686,Denver Nuggets,DEN vs. VAN,46,19,1,1,4,46-19-1-1-4,True,,,
+1998-99,1999-03-06,Jason Kidd,467,Phoenix Suns,PHX vs. SAC,21,9,11,5,2,21-9-11-5-2,False,Latrell Sprewell,2003-02-28,28-11-11-5-2
+1998-99,1999-04-03,Kendall Gill,383,New Jersey Nets,NJN vs. MIA,15,10,3,11,2,15-10-3-11-2,True,,,
+1999-00,1999-11-23,Chris Webber,185,Sacramento Kings,SAC vs. NJN,26,22,10,3,4,26-22-10-3-4,True,,,
+1999-00,1999-12-14,Kevin Garnett,708,Minnesota Timberwolves,MIN @ ATL,22,15,10,7,1,22-15-10-7-1,True,,,
+1999-00,2000-03-06,Shaquille O'Neal,406,Los Angeles Lakers,LAL @ LAC,61,23,3,0,0,61-23-3-0-0,True,,,
+1999-00,2000-03-08,Antoine Walker,952,Boston Celtics,BOS vs. MIL,30,19,10,4,0,30-19-10-4-0,False,DeMarcus Cousins,2018-01-22,44-23-10-4-1
+1999-00,2000-03-25,Tim Duncan,1495,San Antonio Spurs,SAS vs. CLE,17,17,11,1,4,17-17-11-1-4,True,,,
+1999-00,2000-03-31,Gary Payton,56,Seattle SuperSonics,SEA vs. SAC,35,4,15,6,0,35-4-15-6-0,True,,,
+2000-01,2001-01-05,Chris Webber,185,Sacramento Kings,SAC vs. IND,51,26,5,3,2,51-26-5-3-2,True,,,
+2000-01,2001-01-23,Michael Finley,714,Dallas Mavericks,DAL vs. PHI,27,6,7,10,0,27-6-7-10-0,True,,,
+2000-01,2001-02-13,Stephon Marbury,950,New Jersey Nets,NJN vs. LAL,50,3,12,0,0,50-3-12-0-0,False,James Harden,2016-12-31,53-16-17-0-0
+2000-01,2001-02-25,Shaquille O'Neal,406,Los Angeles Lakers,LAL vs. ORL,37,19,6,3,5,37-19-6-3-5,True,,,
+2000-01,2001-03-23,Shaquille O'Neal,406,Los Angeles Lakers,LAL vs. WAS,40,17,8,3,5,40-17-8-3-5,True,,,
+2000-01,2001-04-13,Tracy McGrady,1503,Orlando Magic,ORL @ WAS,49,8,7,2,4,49-8-7-2-4,True,,,
+2001-02,2001-11-16,Jamaal Tinsley,2224,Indiana Pacers,IND vs. MIN,12,9,15,6,5,12-9-15-6-5,True,,,
+2001-02,2001-11-22,Jamaal Tinsley,2224,Indiana Pacers,IND vs. WAS,19,11,23,1,1,19-11-23-1-1,True,,,
+2001-02,2001-12-07,Vince Carter,1713,Toronto Raptors,TOR vs. DEN,42,15,6,5,2,42-15-6-5-2,True,,,
+2001-02,2001-12-14,Kevin Garnett,708,Minnesota Timberwolves,MIN vs. SAC,29,24,8,1,2,29-24-8-1-2,True,,,
+2001-02,2001-12-15,Andre Miller,1889,Cleveland Cavaliers,CLE vs. PHI,14,4,22,9,0,14-4-22-9-0,True,,,
+2001-02,2002-01-11,Baron Davis,1884,Charlotte Hornets,CHH vs. LAC,19,6,15,5,3,19-6-15-5-3,True,,,
+2001-02,2002-02-21,Dirk Nowitzki,1717,Dallas Mavericks,DAL vs. BOS,33,23,8,1,4,33-23-8-1-4,True,,,
+2001-02,2002-04-06,Andre Miller,1889,Cleveland Cavaliers,CLE vs. CHI,23,3,16,7,0,23-3-16-7-0,True,,,
+2002-03,2003-02-16,Kevin Garnett,708,Minnesota Timberwolves,MIN vs. GSW,37,22,6,1,5,37-22-6-1-5,True,,,
+2002-03,2003-02-28,Latrell Sprewell,84,New York Knicks,NYK vs. ORL,28,11,11,5,2,28-11-11-5-2,False,Ben Simmons,2020-01-20,34-12-12-5-2
+2002-03,2003-03-04,Tim Duncan,1495,San Antonio Spurs,SAS vs. PHX,35,21,8,2,4,35-21-8-2-4,True,,,
+2002-03,2003-04-14,Elton Brand,1882,Los Angeles Clippers,LAC @ GSW,26,23,5,4,2,26-23-5-4-2,False,Anthony Davis,2024-03-10,27-25-5-7-3
+2003-04,2003-12-03,Andrei Kirilenko,1905,Utah Jazz,UTA @ HOU,19,5,7,8,5,19-5-7-8-5,True,,,
+2003-04,2003-12-05,Kevin Garnett,708,Minnesota Timberwolves,MIN @ SAC,33,25,6,1,3,33-25-6-1-3,True,,,
+2003-04,2004-03-01,Baron Davis,1884,New Orleans Hornets,NOH @ WAS,33,5,11,6,2,33-5-11-6-2,False,James Harden,2019-03-15,41-9-11-6-3
+2003-04,2004-03-21,Shaquille O'Neal,406,Los Angeles Lakers,LAL vs. MIL,31,26,2,0,7,31-26-2-0-7,True,,,
+2004-05,2004-12-02,Dirk Nowitzki,1717,Dallas Mavericks,DAL vs. HOU,53,16,2,3,4,53-16-2-3-4,True,,,
+2004-05,2004-12-02,Tracy McGrady,1503,Houston Rockets,HOU @ DAL,48,9,9,2,3,48-9-9-2-3,True,,,
+2004-05,2004-12-10,Kevin Garnett,708,Minnesota Timberwolves,MIN vs. SAC,35,18,9,4,1,35-18-9-4-1,False,DeMarcus Cousins,2018-01-22,44-23-10-4-1
+2004-05,2004-12-20,Allen Iverson,947,Philadelphia 76ers,PHI vs. UTA,51,1,6,7,0,51-1-6-7-0,True,,,
+2004-05,2005-02-12,Allen Iverson,947,Philadelphia 76ers,PHI vs. ORL,60,4,6,5,1,60-4-6-5-1,True,,,
+2004-05,2005-04-05,Baron Davis,1884,Golden State Warriors,GSW vs. HOU,40,5,13,5,0,40-5-13-5-0,False,Luka Dončić,2025-12-18,45-11-14-5-0
+2004-05,2005-04-19,Darius Miles,2032,Portland Trail Blazers,POR @ DEN,47,12,0,4,5,47-12-0-4-5,True,,,
+2005-06,2006-01-02,Steve Nash,959,Phoenix Suns,PHX @ NYK,28,5,22,1,0,28-5-22-1-0,False,Nikola Jokić,2025-03-07,31-21-22-3-0
+2005-06,2006-01-03,Andrei Kirilenko,1905,Utah Jazz,UTA vs. LAL,14,8,9,6,7,14-8-9-6-7,True,,,
+2005-06,2006-01-13,Gerald Wallace,2222,Charlotte Bobcats,CHA vs. MIL,21,15,4,8,4,21-15-4-8-4,True,,,
+2005-06,2006-01-17,Andrei Kirilenko,1905,Utah Jazz,UTA vs. TOR,18,16,11,3,4,18-16-11-3-4,True,,,
+2005-06,2006-01-22,Kobe Bryant,977,Los Angeles Lakers,LAL vs. TOR,81,6,2,3,1,81-6-2-3-1,True,,,
+2005-06,2006-02-15,LeBron James,2544,Cleveland Cavaliers,CLE @ BOS,43,12,11,2,4,43-12-11-2-4,False,LeBron James,2010-02-18,43-13-15-2-4
+2005-06,2006-03-08,Pau Gasol,2200,Memphis Grizzlies,MEM @ SEA,21,12,12,4,3,21-12-12-4-3,True,,,
+2005-06,2006-04-14,Boris Diaw,2564,Phoenix Suns,PHX @ GSW,11,11,16,2,3,11-11-16-2-3,True,,,
+2006-07,2006-11-16,Baron Davis,1884,Golden State Warriors,GSW vs. SAC,36,8,18,3,0,36-8-18-3-0,True,,,
+2006-07,2006-11-24,Dwyane Wade,2548,Miami Heat,MIA vs. ORL,33,5,15,3,2,33-5-15-3-2,False,Bradley Beal,2019-01-13,43-10-15-3-2
+2006-07,2006-12-01,Chris Paul,101108,New Orleans/Oklahoma City Hornets,NOK vs. CHI,25,11,18,5,1,25-11-18-5-1,True,,,
+2006-07,2006-12-07,Jason Kidd,467,New Jersey Nets,NJN vs. PHX,38,14,14,1,0,38-14-14-1-0,True,,,
+2006-07,2006-12-15,Ben Wallace,1112,Chicago Bulls,CHI vs. MIL,10,27,6,3,3,10-27-6-3-3,True,,,
+2006-07,2006-12-27,Gerald Wallace,2222,Charlotte Bobcats,CHA vs. WAS,40,14,0,6,4,40-14-0-6-4,True,,,
+2006-07,2007-03-23,Baron Davis,1884,Golden State Warriors,GSW vs. WAS,34,9,15,4,0,34-9-15-4-0,False,LeBron James,2019-11-01,39-12-16-4-1
+2006-07,2007-03-23,Gilbert Arenas,2240,Washington Wizards,WAS @ GSW,29,4,13,7,0,29-4-13-7-0,False,Chris Paul,2012-04-22,33-4-13-8-0
+2006-07,2007-04-07,Jason Kidd,467,New Jersey Nets,NJN vs. WAS,10,16,18,4,0,10-16-18-4-0,True,,,
+2006-07,2007-04-07,Vince Carter,1713,New Jersey Nets,NJN vs. WAS,46,16,10,1,3,46-16-10-1-3,True,,,
+2007-08,2007-11-07,LeBron James,2544,Cleveland Cavaliers,CLE @ UTA,32,15,13,3,2,32-15-13-3-2,True,,,
+2007-08,2007-11-14,LeBron James,2544,Cleveland Cavaliers,CLE vs. ORL,39,13,14,0,2,39-13-14-0-2,False,LeBron James,2010-02-18,43-13-15-2-4
+2007-08,2007-11-16,Baron Davis,1884,Golden State Warriors,GSW vs. LAC,21,4,12,3,5,21-4-12-3-5,True,,,
+2007-08,2007-11-30,Andrei Kirilenko,1905,Utah Jazz,UTA vs. LAL,20,11,11,6,4,20-11-11-6-4,True,,,
+2007-08,2007-12-28,Dwyane Wade,2548,Miami Heat,MIA vs. ORL,48,7,11,3,3,48-7-11-3-3,True,,,
+2007-08,2008-01-11,LeBron James,2544,Cleveland Cavaliers,CLE vs. CHA,31,19,8,4,3,31-19-8-4-3,True,,,
+2007-08,2008-01-15,LeBron James,2544,Cleveland Cavaliers,CLE @ MEM,51,8,9,3,1,51-8-9-3-1,False,James Harden,2018-01-30,60-10-11-4-1
+2007-08,2008-01-17,Marcus Camby,948,Denver Nuggets,DEN vs. UTA,8,24,1,2,11,8-24-1-2-11,True,,,
+2007-08,2008-01-23,Josh Smith,2746,Atlanta Hawks,ATL @ DEN,22,12,10,3,5,22-12-10-3-5,False,DeMarcus Cousins,2015-04-01,24-21-10-3-6
+2007-08,2008-02-05,LeBron James,2544,Cleveland Cavaliers,CLE vs. BOS,33,9,12,5,2,33-9-12-5-2,False,Ben Simmons,2020-01-20,34-12-12-5-2
+2007-08,2008-03-05,LeBron James,2544,Cleveland Cavaliers,CLE @ NYK,50,8,10,4,0,50-8-10-4-0,False,James Harden,2018-01-30,60-10-11-4-1
+2008-09,2008-11-05,Amar'e Stoudemire,2405,Phoenix Suns,PHX @ IND,49,11,6,5,2,49-11-6-5-2,True,,,
+2008-09,2008-11-05,Tony Parker,2225,San Antonio Spurs,SAS @ MIN,55,7,10,0,0,55-7-10-0-0,False,Russell Westbrook,2017-03-29,57-13-11-3-0
+2008-09,2008-11-12,Dwight Howard,2730,Orlando Magic,ORL @ OKC,30,19,3,0,10,30-19-3-0-10,True,,,
+2008-09,2008-11-19,Dwyane Wade,2548,Miami Heat,MIA vs. TOR,40,3,11,1,5,40-3-11-1-5,True,,,
+2008-09,2008-12-01,Dwyane Wade,2548,Miami Heat,MIA @ GSW,37,5,13,0,3,37-5-13-0-3,False,LeBron James,2010-02-18,43-13-15-2-4
+2008-09,2009-01-24,Brandon Roy,200750,Portland Trail Blazers,POR vs. WAS,22,5,7,10,2,22-5-7-10-2,True,,,
+2008-09,2009-01-26,Chris Paul,101108,New Orleans Hornets,NOH vs. PHI,27,10,15,7,1,27-10-15-7-1,True,,,
+2008-09,2009-02-04,LeBron James,2544,Cleveland Cavaliers,CLE @ NYK,52,9,11,0,2,52-9-11-0-2,False,Nikola Jokić,2025-12-25,56-16-15-0-2
+2008-09,2009-02-07,Al Jefferson,2744,Minnesota Timberwolves,MIN @ HOU,36,22,4,4,2,36-22-4-4-2,True,,,
+2008-09,2009-02-17,Dwight Howard,2730,Orlando Magic,ORL vs. CHA,45,19,0,1,8,45-19-0-1-8,True,,,
+2008-09,2009-02-28,Dwyane Wade,2548,Miami Heat,MIA vs. NYK,46,8,10,4,4,46-8-10-4-4,True,,,
+2008-09,2009-03-02,Dwyane Wade,2548,Miami Heat,MIA vs. CLE,41,7,9,7,1,41-7-9-7-1,True,,,
+2008-09,2009-03-09,Dwyane Wade,2548,Miami Heat,MIA vs. CHI,48,6,12,4,3,48-6-12-4-3,False,Luka Dončić,2023-12-25,50-6-15-4-3
+2008-09,2009-03-13,LeBron James,2544,Cleveland Cavaliers,CLE @ SAC,51,4,9,2,3,51-4-9-2-3,False,Tyrese Maxey,2025-11-20,54-5-9-3-3
+2008-09,2009-03-14,Dwyane Wade,2548,Miami Heat,MIA vs. UTA,50,10,9,4,2,50-10-9-4-2,True,,,
+2009-10,2009-12-04,Chris Paul,101108,New Orleans Hornets,NOH vs. MIN,16,6,15,8,1,16-6-15-8-1,True,,,
+2009-10,2010-02-18,LeBron James,2544,Cleveland Cavaliers,CLE vs. DEN,43,13,15,2,4,43-13-15-2-4,True,,,
+2009-10,2010-04-02,David Lee,101135,New York Knicks,NYK @ GSW,37,20,10,0,1,37-20-10-0-1,False,DeMarcus Cousins,2018-01-22,44-23-10-4-1
+2010-11,2010-11-02,John Wall,202322,Washington Wizards,WAS vs. PHI,29,2,13,9,0,29-2-13-9-0,True,,,
+2010-11,2010-11-12,Kevin Love,201567,Minnesota Timberwolves,MIN vs. NYK,31,31,5,0,1,31-31-5-0-1,True,,,
+2010-11,2011-01-05,Rajon Rondo,200765,Boston Celtics,BOS vs. SAS,12,10,23,6,1,12-10-23-6-1,True,,,
+2010-11,2011-01-07,Andrew Bogut,101106,Milwaukee Bucks,MIL vs. MIA,12,27,3,3,2,12-27-3-3-2,True,,,
+2011-12,2012-01-12,Dwight Howard,2730,Orlando Magic,ORL @ GSW,45,23,3,4,2,45-23-3-4-2,True,,,
+2011-12,2012-03-04,Rajon Rondo,200765,Boston Celtics,BOS vs. NYK,18,17,20,1,1,18-17-20-1-1,True,,,
+2011-12,2012-03-04,Deron Williams,101114,New Jersey Nets,NJN @ CHA,57,6,7,1,1,57-6-7-1-1,False,LeBron James,2017-11-03,57-11-7-3-2
+2011-12,2012-04-22,Chris Paul,101108,Los Angeles Clippers,LAC vs. NOH,33,4,13,8,0,33-4-13-8-0,True,,,
+2012-13,2012-11-30,Russell Westbrook,201566,Oklahoma City Thunder,OKC vs. UTA,23,13,8,7,0,23-13-8-7-0,False,Jalen Johnson,2025-11-13,31-18-14-7-0
+2012-13,2012-12-31,Nikola Vučević,202696,Orlando Magic,ORL vs. MIA,20,29,2,3,2,20-29-2-3-2,True,,,
+2012-13,2013-02-26,LeBron James,2544,Miami Heat,MIA vs. SAC,40,8,16,2,1,40-8-16-2-1,True,,,
+2012-13,2013-04-10,Kobe Bryant,977,Los Angeles Lakers,LAL @ POR,47,8,5,3,4,47-8-5-3-4,False,Anthony Davis,2016-10-26,50-15-5-5-4
+2013-14,2013-10-31,Chris Paul,101108,Los Angeles Clippers,LAC vs. GSW,42,2,15,6,0,42-2-15-6-0,True,,,
+2013-14,2013-12-01,Kevin Durant,201142,Oklahoma City Thunder,OKC vs. MIN,32,10,12,4,4,32-10-12-4-4,True,,,
+2013-14,2014-03-09,James Harden,201935,Houston Rockets,HOU vs. POR,41,10,6,6,1,41-10-6-6-1,True,,,
+2014-15,2015-03-04,Anthony Davis,203076,New Orleans Pelicans,NOP vs. DET,39,13,2,3,8,39-13-2-3-8,True,,,
+2014-15,2015-03-04,Russell Westbrook,201566,Oklahoma City Thunder,OKC vs. PHI,49,15,10,3,1,49-15-10-3-1,True,,,
+2014-15,2015-03-15,Anthony Davis,203076,New Orleans Pelicans,NOP vs. DEN,36,14,7,1,9,36-14-7-1-9,True,,,
+2014-15,2015-03-22,Russell Westbrook,201566,Oklahoma City Thunder,OKC vs. MIA,12,9,17,4,2,12-9-17-4-2,True,,,
+2014-15,2015-04-01,DeMarcus Cousins,202326,Sacramento Kings,SAC @ HOU,24,21,10,3,6,24-21-10-3-6,True,,,
+2014-15,2015-04-03,DeMarcus Cousins,202326,Sacramento Kings,SAC vs. NOP,24,20,13,1,3,24-20-13-1-3,True,,,
+2015-16,2015-11-03,Andre Drummond,203083,Detroit Pistons,DET vs. IND,25,29,0,3,1,25-29-0-3-1,True,,,
+2015-16,2015-11-08,Andre Drummond,203083,Detroit Pistons,DET @ POR,29,27,0,2,3,29-27-0-2-3,True,,,
+2015-16,2015-11-18,James Harden,201935,Houston Rockets,HOU vs. POR,45,8,11,5,1,45-8-11-5-1,False,Cade Cunningham,2025-11-10,46-12-11-5-2
+2015-16,2015-12-31,Russell Westbrook,201566,Oklahoma City Thunder,OKC vs. PHX,36,1,12,5,1,36-1-12-5-1,False,John Wall,2016-01-16,36-7-13-7-1
+2015-16,2016-01-02,Draymond Green,203110,Golden State Warriors,GSW vs. DEN,29,17,14,4,1,29-17-14-4-1,True,,,
+2015-16,2016-01-04,Rajon Rondo,200765,Sacramento Kings,SAC @ OKC,13,9,19,5,1,13-9-19-5-1,True,,,
+2015-16,2016-01-16,John Wall,202322,Washington Wizards,WAS vs. BOS,36,7,13,7,1,36-7-13-7-1,True,,,
+2015-16,2016-01-20,James Harden,201935,Houston Rockets,HOU vs. DET,33,17,14,1,0,33-17-14-1-0,False,Russell Westbrook,2021-05-08,33-19-15-1-2
+2015-16,2016-02-03,Draymond Green,203110,Golden State Warriors,GSW @ WAS,12,10,12,1,5,12-10-12-1-5,False,Pau Gasol,2016-03-07,12-17-13-1-5
+2015-16,2016-02-19,Damian Lillard,203081,Portland Trail Blazers,POR vs. GSW,51,0,7,6,0,51-0-7-6-0,True,,,
+2015-16,2016-02-21,Anthony Davis,203076,New Orleans Pelicans,NOP @ DET,59,20,4,0,1,59-20-4-0-1,False,Luka Dončić,2022-12-27,60-21-10-2-1
+2015-16,2016-02-22,Giannis Antetokounmpo,203507,Milwaukee Bucks,MIL vs. LAL,27,12,10,3,4,27-12-10-3-4,False,Ben Simmons,2020-01-03,29-13-11-3-4
+2015-16,2016-02-27,Draymond Green,203110,Golden State Warriors,GSW @ OKC,2,14,14,6,4,2-14-14-6-4,True,,,
+2015-16,2016-03-07,Pau Gasol,2200,Chicago Bulls,CHI vs. MIL,12,17,13,1,5,12-17-13-1-5,True,,,
+2015-16,2016-03-13,Giannis Antetokounmpo,203507,Milwaukee Bucks,MIL @ BKN,28,11,14,4,2,28-11-14-4-2,True,,,
+2016-17,2016-10-26,Anthony Davis,203076,New Orleans Pelicans,NOP vs. DEN,50,15,5,5,4,50-15-5-5-4,True,,,
+2016-17,2016-10-28,Russell Westbrook,201566,Oklahoma City Thunder,OKC vs. PHX,51,13,10,2,0,51-13-10-2-0,False,James Harden,2017-01-27,51-13-13-2-1
+2016-17,2016-11-13,Russell Westbrook,201566,Oklahoma City Thunder,OKC vs. ORL,41,12,16,0,0,41-12-16-0-0,False,James Harden,2016-12-31,53-16-17-0-0
+2016-17,2016-11-25,Russell Westbrook,201566,Oklahoma City Thunder,OKC @ DEN,36,11,17,1,1,36-11-17-1-1,False,Luka Dončić,2023-12-02,36-15-18-2-2
+2016-17,2016-12-17,Russell Westbrook,201566,Oklahoma City Thunder,OKC vs. PHX,26,11,22,2,1,26-11-22-2-1,True,,,
+2016-17,2016-12-30,James Harden,201935,Houston Rockets,HOU vs. LAC,30,13,10,5,2,30-13-10-5-2,False,Nikola Jokić,2024-03-11,35-17-12-6-2
+2016-17,2016-12-31,James Harden,201935,Houston Rockets,HOU vs. NYK,53,16,17,0,0,53-16-17-0-0,True,,,
+2016-17,2016-12-31,Giannis Antetokounmpo,203507,Milwaukee Bucks,MIL @ CHI,35,9,8,2,7,35-9-8-2-7,True,,,
+2016-17,2017-01-27,James Harden,201935,Houston Rockets,HOU @ PHI,51,13,13,2,1,51-13-13-2-1,True,,,
+2016-17,2017-02-06,LeBron James,2544,Cleveland Cavaliers,CLE @ WAS,32,7,17,2,2,32-7-17-2-2,False,Luka Dončić,2023-12-02,36-15-18-2-2
+2016-17,2017-02-10,Draymond Green,203110,Golden State Warriors,GSW @ MEM,4,11,10,10,5,4-11-10-10-5,True,,,
+2016-17,2017-02-13,Nikola Jokić,203999,Denver Nuggets,DEN vs. GSW,17,21,12,2,0,17-21-12-2-0,False,Domantas Sabonis,2024-01-03,22-23-12-2-1
+2016-17,2017-02-24,Russell Westbrook,201566,Oklahoma City Thunder,OKC vs. LAL,17,18,17,3,0,17-18-17-3-0,False,Russell Westbrook,2019-04-02,20-20-21-3-0
+2016-17,2017-03-03,Russell Westbrook,201566,Oklahoma City Thunder,OKC @ PHX,48,17,9,3,0,48-17-9-3-0,True,,,
+2016-17,2017-03-07,Russell Westbrook,201566,Oklahoma City Thunder,OKC vs. POR,58,3,9,3,1,58-3-9-3-1,False,James Harden,2018-01-30,60-10-11-4-1
+2016-17,2017-03-09,Jusuf Nurkić,203994,Portland Trail Blazers,POR vs. PHI,28,20,8,2,6,28-20-8-2-6,True,,,
+2016-17,2017-03-24,Devin Booker,1626164,Phoenix Suns,PHX @ BOS,70,8,6,3,1,70-8-6-3-1,True,,,
+2016-17,2017-03-29,Russell Westbrook,201566,Oklahoma City Thunder,OKC @ ORL,57,13,11,3,0,57-13-11-3-0,True,,,
+2016-17,2017-04-09,Russell Westbrook,201566,Oklahoma City Thunder,OKC @ DEN,50,16,10,1,0,50-16-10-1-0,False,Luka Dončić,2022-12-27,60-21-10-2-1
+2017-18,2017-11-03,LeBron James,2544,Cleveland Cavaliers,CLE @ WAS,57,11,7,3,2,57-11-7-3-2,True,,,
+2017-18,2017-11-05,James Harden,201935,Houston Rockets,HOU vs. UTA,56,2,13,2,0,56-2-13-2-0,True,,,
+2017-18,2017-11-09,James Harden,201935,Houston Rockets,HOU vs. CLE,35,11,13,5,1,35-11-13-5-1,False,Nikola Jokić,2026-04-06,35-14-13-5-2
+2017-18,2017-11-15,Joel Embiid,203954,Philadelphia 76ers,PHI @ LAL,46,15,7,0,7,46-15-7-0-7,True,,,
+2017-18,2017-12-08,Draymond Green,203110,Golden State Warriors,GSW @ DET,2,6,13,3,6,2-6-13-3-6,True,,,
+2017-18,2017-12-29,DeMarcus Cousins,202326,New Orleans Pelicans,NOP vs. DAL,32,20,8,2,5,32-20-8-2-5,True,,,
+2017-18,2018-01-14,Anthony Davis,203076,New Orleans Pelicans,NOP @ NYK,48,17,0,4,3,48-17-0-4-3,True,,,
+2017-18,2018-01-20,Lou Williams,101150,LA Clippers,LAC @ UTA,31,2,7,10,0,31-2-7-10-0,True,,,
+2017-18,2018-01-22,DeMarcus Cousins,202326,New Orleans Pelicans,NOP vs. CHI,44,23,10,4,1,44-23-10-4-1,True,,,
+2017-18,2018-01-24,Andre Drummond,203083,Detroit Pistons,DET vs. UTA,30,24,4,3,6,30-24-4-3-6,True,,,
+2017-18,2018-01-30,James Harden,201935,Houston Rockets,HOU vs. ORL,60,10,11,4,1,60-10-11-4-1,True,,,
+2017-18,2018-02-10,Anthony Davis,203076,New Orleans Pelicans,NOP @ BKN,44,17,2,6,3,44-17-2-6-3,True,,,
+2017-18,2018-02-15,Nikola Jokić,203999,Denver Nuggets,DEN @ MIL,30,15,17,1,2,30-15-17-1-2,False,Luka Dončić,2023-12-02,36-15-18-2-2
+2017-18,2018-02-23,Anthony Davis,203076,New Orleans Pelicans,NOP vs. MIA,45,17,2,5,5,45-17-2-5-5,True,,,
+2017-18,2018-02-26,Anthony Davis,203076,New Orleans Pelicans,NOP vs. PHX,53,18,3,1,5,53-18-3-1-5,True,,,
+2017-18,2018-04-11,Russell Westbrook,201566,Oklahoma City Thunder,OKC vs. MEM,6,20,19,2,0,6-20-19-2-0,False,Russell Westbrook,2019-04-02,20-20-21-3-0
+2018-19,2018-10-24,Giannis Antetokounmpo,203507,Milwaukee Bucks,MIL vs. PHI,32,18,10,2,3,32-18-10-2-3,True,,,
+2018-19,2018-11-26,James Harden,201935,Houston Rockets,HOU @ WAS,54,8,13,3,0,54-8-13-3-0,True,,,
+2018-19,2018-12-16,John Wall,202322,Washington Wizards,WAS vs. LAL,40,6,14,3,2,40-6-14-3-2,False,Bradley Beal,2019-01-13,43-10-15-3-2
+2018-19,2018-12-22,Paul George,202331,Oklahoma City Thunder,OKC @ UTA,43,14,6,5,1,43-14-6-5-1,False,Nikola Jokić,2022-12-14,43-14-8-5-1
+2018-19,2018-12-30,Karl-Anthony Towns,1626157,Minnesota Timberwolves,MIN @ MIA,34,18,7,3,6,34-18-7-3-6,True,,,
+2018-19,2019-01-01,Jusuf Nurkić,203994,Portland Trail Blazers,POR @ SAC,24,23,7,5,5,24-23-7-5-5,True,,,
+2018-19,2019-01-02,Anthony Davis,203076,New Orleans Pelicans,NOP @ BKN,34,26,4,1,3,34-26-4-1-3,True,,,
+2018-19,2019-01-03,James Harden,201935,Houston Rockets,HOU @ GSW,44,10,15,1,2,44-10-15-1-2,True,,,
+2018-19,2019-01-10,Russell Westbrook,201566,Oklahoma City Thunder,OKC @ SAS,24,13,24,2,0,24-13-24-2-0,True,,,
+2018-19,2019-01-10,LaMarcus Aldridge,200746,San Antonio Spurs,SAS vs. OKC,56,9,4,0,4,56-9-4-0-4,False,Joel Embiid,2022-11-13,59-11-8-1-7
+2018-19,2019-01-13,Bradley Beal,203078,Washington Wizards,WAS vs. TOR,43,10,15,3,2,43-10-15-3-2,True,,,
+2018-19,2019-01-23,James Harden,201935,Houston Rockets,HOU @ NYK,61,15,4,5,0,61-15-4-5-0,True,,,
+2018-19,2019-02-02,James Harden,201935,Houston Rockets,HOU @ UTA,43,12,5,6,4,43-12-5-6-4,True,,,
+2018-19,2019-03-01,Trae Young,1629027,Atlanta Hawks,ATL vs. CHI,49,8,16,1,1,49-8-16-1-1,True,,,
+2018-19,2019-03-07,Damian Lillard,203081,Portland Trail Blazers,POR vs. OKC,51,5,9,1,2,51-5-9-1-2,False,Kevin Durant,2021-12-12,51-7-9-1-2
+2018-19,2019-03-15,James Harden,201935,Houston Rockets,HOU vs. PHX,41,9,11,6,3,41-9-11-6-3,True,,,
+2018-19,2019-03-17,Giannis Antetokounmpo,203507,Milwaukee Bucks,MIL vs. PHI,52,16,7,2,1,52-16-7-2-1,False,Luka Dončić,2022-12-27,60-21-10-2-1
+2018-19,2019-03-20,James Harden,201935,Houston Rockets,HOU @ MEM,57,7,8,2,2,57-7-8-2-2,True,,,
+2018-19,2019-04-02,Russell Westbrook,201566,Oklahoma City Thunder,OKC vs. LAL,20,20,21,3,0,20-20-21-3-0,False,Nikola Jokić,2025-03-07,31-21-22-3-0
+2019-20,2019-11-01,LeBron James,2544,Los Angeles Lakers,LAL @ DAL,39,12,16,4,1,39-12-16-4-1,True,,,
+2019-20,2019-11-02,Andre Drummond,203083,Detroit Pistons,DET vs. BKN,25,20,6,3,5,25-20-6-3-5,True,,,
+2019-20,2019-12-13,James Harden,201935,Houston Rockets,HOU @ ORL,54,5,7,2,3,54-5-7-2-3,False,Giannis Antetokounmpo,2024-11-13,59-14-7-2-3
+2019-20,2020-01-03,Ben Simmons,1627732,Philadelphia 76ers,PHI @ HOU,29,13,11,3,4,29-13-11-3-4,True,,,
+2019-20,2020-01-20,Ben Simmons,1627732,Philadelphia 76ers,PHI @ BKN,34,12,12,5,2,34-12-12-5-2,False,Nikola Jokić,2024-03-11,35-17-12-6-2
+2019-20,2020-07-31,James Harden,201935,Houston Rockets,HOU @ DAL,49,9,8,3,3,49-9-8-3-3,True,,,
+2019-20,2020-08-08,Luka Dončić,1629029,Dallas Mavericks,DAL vs. MIL,36,14,19,1,0,36-14-19-1-0,True,,,
+2020-21,2021-01-07,Luka Dončić,1629029,Dallas Mavericks,DAL @ DEN,38,9,13,5,1,38-9-13-5-1,True,,,
+2020-21,2021-01-12,Joel Embiid,203954,Philadelphia 76ers,PHI vs. MIA,45,16,4,5,1,45-16-4-5-1,True,,,
+2020-21,2021-01-17,Luka Dončić,1629029,Dallas Mavericks,DAL vs. CHI,36,16,15,2,0,36-16-15-2-0,False,Nikola Jokić,2024-11-10,37-18-15-3-0
+2020-21,2021-02-06,Nikola Jokić,203999,Denver Nuggets,DEN @ SAC,50,8,12,1,3,50-8-12-1-3,True,,,
+2020-21,2021-02-06,Draymond Green,203110,Golden State Warriors,GSW @ DAL,2,6,15,7,4,2-6-15-7-4,True,,,
+2020-21,2021-02-09,James Harden,201935,Brooklyn Nets,BKN @ DET,24,6,12,2,5,24-6-12-2-5,False,Alperen Sengun,2025-12-01,31-8-14-2-5
+2020-21,2021-02-19,Joel Embiid,203954,Philadelphia 76ers,PHI vs. CHI,50,17,5,2,4,50-17-5-2-4,True,,,
+2020-21,2021-03-03,T.J. McConnell,204456,Indiana Pacers,IND @ CLE,16,4,13,10,1,16-4-13-10-1,True,,,
+2020-21,2021-03-18,Russell Westbrook,201566,Washington Wizards,WAS vs. UTA,35,15,13,2,1,35-15-13-2-1,False,Luka Dončić,2023-12-02,36-15-18-2-2
+2020-21,2021-03-29,Russell Westbrook,201566,Washington Wizards,WAS vs. IND,35,14,21,2,1,35-14-21-2-1,True,,,
+2020-21,2021-05-03,Russell Westbrook,201566,Washington Wizards,WAS vs. IND,14,21,24,1,1,14-21-24-1-1,True,,,
+2020-21,2021-05-04,Chris Paul,101108,Phoenix Suns,PHX @ CLE,23,6,16,4,2,23-6-16-4-2,True,,,
+2020-21,2021-05-08,Russell Westbrook,201566,Washington Wizards,WAS @ IND,33,19,15,1,2,33-19-15-1-2,False,Nikola Jokić,2025-01-23,35-22-17-1-2
+2021-22,2021-12-12,Kevin Durant,201142,Brooklyn Nets,BKN @ DET,51,7,9,1,2,51-7-9-1-2,True,,,
+2021-22,2022-01-03,Trae Young,1629027,Atlanta Hawks,ATL @ POR,56,4,14,0,0,56-4-14-0-0,False,Nikola Jokić,2025-12-25,56-16-15-0-2
+2021-22,2022-01-05,Nikola Jokić,203999,Denver Nuggets,DEN vs. UTA,26,21,11,0,2,26-21-11-0-2,False,Nikola Jokić,2024-02-02,27-22-12-1-2
+2021-22,2022-03-06,Nikola Jokić,203999,Denver Nuggets,DEN vs. NOP,46,12,11,3,4,46-12-11-3-4,True,,,
+2021-22,2022-03-09,LeBron James,2544,Los Angeles Lakers,LAL @ HOU,23,14,12,1,4,23-14-12-1-4,True,,,
+2022-23,2022-10-27,Luka Dončić,1629029,Dallas Mavericks,DAL @ BKN,41,11,14,3,0,41-11-14-3-0,False,Luka Dončić,2025-12-18,45-11-14-5-0
+2022-23,2022-11-13,Joel Embiid,203954,Philadelphia 76ers,PHI vs. UTA,59,11,8,1,7,59-11-8-1-7,True,,,
+2022-23,2022-11-22,Anthony Davis,203076,Los Angeles Lakers,LAL @ PHX,37,21,2,5,5,37-21-2-5-5,True,,,
+2022-23,2022-12-04,Anthony Davis,203076,Los Angeles Lakers,LAL @ WAS,55,17,1,0,3,55-17-1-0-3,True,,,
+2022-23,2022-12-14,Nikola Jokić,203999,Denver Nuggets,DEN vs. WAS,43,14,8,5,1,43-14-8-5-1,True,,,
+2022-23,2022-12-18,Nikola Jokić,203999,Denver Nuggets,DEN vs. CHA,40,27,10,2,0,40-27-10-2-0,True,,,
+2022-23,2022-12-25,Nikola Jokić,203999,Denver Nuggets,DEN vs. PHX,41,15,15,0,1,41-15-15-0-1,False,Nikola Jokić,2025-12-25,56-16-15-0-2
+2022-23,2022-12-27,Luka Dončić,1629029,Dallas Mavericks,DAL vs. NYK,60,21,10,2,1,60-21-10-2-1,True,,,
+2022-23,2022-12-28,Giannis Antetokounmpo,203507,Milwaukee Bucks,MIL @ CHI,45,22,7,1,0,45-22-7-1-0,True,,,
+2022-23,2023-01-02,Donovan Mitchell,1628378,Cleveland Cavaliers,CLE vs. CHI,71,8,11,0,1,71-8-11-0-1,True,,,
+2022-23,2023-01-13,Domantas Sabonis,1627734,Sacramento Kings,SAC vs. HOU,19,15,16,2,2,19-15-16-2-2,False,Luka Dončić,2023-12-02,36-15-18-2-2
+2022-23,2023-02-24,De'Aaron Fox,1628368,Sacramento Kings,SAC @ LAC,42,5,12,5,0,42-5-12-5-0,False,Luka Dončić,2025-12-18,45-11-14-5-0
+2022-23,2023-03-29,Giannis Antetokounmpo,203507,Milwaukee Bucks,MIL @ IND,38,17,12,1,0,38-17-12-1-0,True,,,
+2023-24,2023-10-29,Joel Embiid,203954,Philadelphia 76ers,PHI vs. POR,35,15,7,2,6,35-15-7-2-6,True,,,
+2023-24,2023-11-12,Nikola Jokić,203999,Denver Nuggets,DEN @ HOU,36,21,11,0,1,36-21-11-0-1,True,,,
+2023-24,2023-11-17,Nikola Jokić,203999,Denver Nuggets,DEN @ NOP,26,16,18,1,1,26-16-18-1-1,True,,,
+2023-24,2023-12-02,Luka Dončić,1629029,Dallas Mavericks,DAL vs. OKC,36,15,18,2,2,36-15-18-2-2,True,,,
+2023-24,2023-12-25,Luka Dončić,1629029,Dallas Mavericks,DAL @ PHX,50,6,15,4,3,50-6-15-4-3,True,,,
+2023-24,2023-12-30,Anthony Davis,203076,Los Angeles Lakers,LAL @ MIN,33,17,8,4,2,33-17-8-4-2,False,Nikola Jokić,2024-03-11,35-17-12-6-2
+2023-24,2024-01-03,Domantas Sabonis,1627734,Sacramento Kings,SAC vs. ORL,22,23,12,2,1,22-23-12-2-1,True,,,
+2023-24,2024-01-07,Nikola Jokić,203999,Denver Nuggets,DEN vs. DET,4,7,16,0,5,4-7-16-0-5,True,,,
+2023-24,2024-01-22,Luka Dončić,1629029,Dallas Mavericks,DAL vs. BOS,33,18,13,2,0,33-18-13-2-0,False,Nikola Jokić,2024-11-10,37-18-15-3-0
+2023-24,2024-01-22,Joel Embiid,203954,Philadelphia 76ers,PHI vs. SAS,70,18,5,1,1,70-18-5-1-1,True,,,
+2023-24,2024-01-26,Luka Dončić,1629029,Dallas Mavericks,DAL @ ATL,73,10,7,1,0,73-10-7-1-0,True,,,
+2023-24,2024-01-27,LeBron James,2544,Los Angeles Lakers,LAL @ GSW,36,20,12,0,0,36-20-12-0-0,True,,,
+2023-24,2024-01-29,Luka Dončić,1629029,Dallas Mavericks,DAL vs. ORL,45,9,15,2,0,45-9-15-2-0,True,,,
+2023-24,2024-02-02,Nikola Jokić,203999,Denver Nuggets,DEN vs. POR,27,22,12,1,2,27-22-12-1-2,False,Nikola Jokić,2025-01-23,35-22-17-1-2
+2023-24,2024-02-03,Giannis Antetokounmpo,203507,Milwaukee Bucks,MIL @ DAL,48,6,10,5,1,48-6-10-5-1,True,,,
+2023-24,2024-02-13,Domantas Sabonis,1627734,Sacramento Kings,SAC @ PHX,35,18,12,1,3,35-18-12-1-3,True,,,
+2023-24,2024-02-25,Nikola Jokić,203999,Denver Nuggets,DEN @ GSW,32,16,16,4,1,32-16-16-4-1,True,,,
+2023-24,2024-02-27,Luka Dončić,1629029,Dallas Mavericks,DAL @ CLE,45,9,14,3,0,45-9-14-3-0,False,Luka Dončić,2025-12-18,45-11-14-5-0
+2023-24,2024-03-10,Anthony Davis,203076,Los Angeles Lakers,LAL vs. MIN,27,25,5,7,3,27-25-5-7-3,True,,,
+2023-24,2024-03-11,Nikola Jokić,203999,Denver Nuggets,DEN vs. TOR,35,17,12,6,2,35-17-12-6-2,True,,,
+2023-24,2024-03-26,Giannis Antetokounmpo,203507,Milwaukee Bucks,MIL vs. LAL,29,21,11,2,3,29-21-11-2-3,True,,,
+2023-24,2024-03-31,Nikola Jokić,203999,Denver Nuggets,DEN vs. CLE,26,18,16,1,0,26-18-16-1-0,False,Nikola Jokić,2025-01-23,35-22-17-1-2
+2024-25,2024-10-29,Nikola Jokić,203999,Denver Nuggets,DEN @ BKN,29,18,16,0,1,29-18-16-0-1,False,Nikola Jokić,2025-01-23,35-22-17-1-2
+2024-25,2024-11-06,Nikola Jokić,203999,Denver Nuggets,DEN vs. OKC,23,20,16,2,2,23-20-16-2-2,True,,,
+2024-25,2024-11-10,Nikola Jokić,203999,Denver Nuggets,DEN vs. DAL,37,18,15,3,0,37-18-15-3-0,True,,,
+2024-25,2024-11-11,Shai Gilgeous-Alexander,1628983,Oklahoma City Thunder,OKC vs. LAC,45,3,9,5,2,45-3-9-5-2,False,Cade Cunningham,2025-11-10,46-12-11-5-2
+2024-25,2024-11-13,Giannis Antetokounmpo,203507,Milwaukee Bucks,MIL vs. DET,59,14,7,2,3,59-14-7-2-3,True,,,
+2024-25,2024-12-30,Nikola Jokić,203999,Denver Nuggets,DEN @ UTA,36,22,11,4,0,36-22-11-4-0,True,,,
+2024-25,2025-01-23,Nikola Jokić,203999,Denver Nuggets,DEN vs. SAC,35,22,17,1,2,35-22-17-1-2,True,,,
+2024-25,2025-02-12,Trae Young,1629027,Atlanta Hawks,ATL @ NYK,38,1,19,0,0,38-1-19-0-0,True,,,
+2024-25,2025-03-07,Nikola Jokić,203999,Denver Nuggets,DEN vs. PHX,31,21,22,3,0,31-21-22-3-0,True,,,
+2024-25,2025-03-17,Russell Westbrook,201566,Denver Nuggets,DEN @ GSW,12,12,16,3,2,12-12-16-3-2,True,,,
+2024-25,2025-03-22,Josh Giddey,1630581,Chicago Bulls,CHI @ LAL,15,10,17,8,0,15-10-17-8-0,True,,,
+2024-25,2025-04-01,Nikola Jokić,203999,Denver Nuggets,DEN vs. MIN,61,10,10,2,0,61-10-10-2-0,True,,,
+2024-25,2025-04-01,Stephen Curry,201939,Golden State Warriors,GSW @ MEM,52,10,8,5,1,52-10-8-5-1,True,,,
+2024-25,2025-04-03,Giannis Antetokounmpo,203507,Milwaukee Bucks,MIL @ PHI,35,17,20,2,0,35-17-20-2-0,True,,,
+2024-25,2025-04-06,Nikola Jokić,203999,Denver Nuggets,DEN vs. IND,41,15,13,2,1,41-15-13-2-1,True,,,
+2025-26,2025-10-26,LaMelo Ball,1630163,Charlotte Hornets,CHA @ WAS,38,13,13,3,0,38-13-13-3-0,True,,,
+2025-26,2025-10-26,Giannis Antetokounmpo,203507,Milwaukee Bucks,MIL @ CLE,40,14,9,2,2,40-14-9-2-2,False,Giannis Antetokounmpo,2025-11-07,41-15-9-2-2
+2025-26,2025-11-03,Nikola Jokić,203999,Denver Nuggets,DEN vs. SAC,34,7,14,4,2,34-7-14-4-2,True,,,
+2025-26,2025-11-05,Luka Dončić,1629029,Los Angeles Lakers,LAL vs. SAS,35,9,13,5,2,35-9-13-5-2,False,Nikola Jokić,2026-04-06,35-14-13-5-2
+2025-26,2025-11-07,Giannis Antetokounmpo,203507,Milwaukee Bucks,MIL vs. CHI,41,15,9,2,2,41-15-9-2-2,True,,,
+2025-26,2025-11-10,Cade Cunningham,1630595,Detroit Pistons,DET vs. WAS,46,12,11,5,2,46-12-11-5-2,True,,,
+2025-26,2025-11-13,Jalen Johnson,1630552,Atlanta Hawks,ATL @ UTA,31,18,14,7,0,31-18-14-7-0,True,,,
+2025-26,2025-11-17,Nikola Jokić,203999,Denver Nuggets,DEN vs. CHI,36,18,13,1,2,36-18-13-1-2,True,,,
+2025-26,2025-11-20,Tyrese Maxey,1630178,Philadelphia 76ers,PHI @ MIL,54,5,9,3,3,54-5-9-3-3,True,,,
+2025-26,2025-12-01,Alperen Sengun,1630578,Houston Rockets,HOU @ UTA,31,8,14,2,5,31-8-14-2-5,True,,,
+2025-26,2025-12-18,Luka Dončić,1629029,Los Angeles Lakers,LAL @ UTA,45,11,14,5,0,45-11-14-5-0,True,,,
+2025-26,2025-12-25,Nikola Jokić,203999,Denver Nuggets,DEN vs. MIN,56,16,15,0,2,56-16-15-0-2,True,,,
+2025-26,2025-12-28,Kawhi Leonard,202695,LA Clippers,LAC vs. DET,55,11,2,5,3,55-11-2-5-3,True,,,
+2025-26,2025-12-28,Scottie Barnes,1630567,Toronto Raptors,TOR vs. GSW,23,25,10,3,1,23-25-10-3-1,True,,,
+2025-26,2026-02-07,Nikola Jokić,203999,Denver Nuggets,DEN @ CHI,22,14,17,1,4,22-14-17-1-4,True,,,
+2025-26,2026-02-22,Nikola Jokić,203999,Denver Nuggets,DEN @ GSW,35,20,12,3,2,35-20-12-3-2,True,,,
+2025-26,2026-03-10,Bam Adebayo,1628389,Miami Heat,MIA vs. WAS,83,9,3,2,2,83-9-3-2-2,True,,,
+2025-26,2026-03-14,Nikola Jokić,203999,Denver Nuggets,DEN @ LAL,24,16,14,5,1,24-16-14-5-1,True,,,
+2025-26,2026-04-06,Nikola Jokić,203999,Denver Nuggets,DEN vs. POR,35,14,13,5,2,35-14-13-5-2,True,,,
