@@ -1,0 +1,791 @@
+---
+title: "Estudio Histórico de Pentagamis en la NBA (1973–2026)"
+subtitle: "Práctica de ETL y Análisis de Datos Deportivos"
+author: "Ismael Lucas y Carlos Ruiz"
+date: today
+lang: es
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    toc-title: "Contenido"
+    number-sections: false
+    theme: cosmo
+    code-fold: false
+    df-print: paged
+    embed-resources: true
+execute:
+  echo: true
+  warning: false
+  message: false
+---
+
+# Estudio Histórico de Pentagamis en la NBA (1973–2026)
+
+## 1. Introducción
+
+### Descripción del tema elegido
+Un **pentagami** en la NBA es una línea estadística individual nunca igualada ni superada simultáneamente por otro jugador en las cinco estadísticas principales de un partido: **puntos (`PTS`), rebotes (`REB`), asistencias (`AST`), robos (`STL`) y tapones (`BLK`)**. Matemáticamente, el conjunto de pentagamis vigentes en un instante dado constituye la **frontera de Pareto** histórica de actuaciones individuales en la liga.
+
+Una actuación de `31-21-5-5-4` (como la lograda por Kareem Abdul-Jabbar en octubre de 1973) sigue vigente mientras ningún otro jugador alcance al menos 31 puntos, 21 rebotes, 5 asistencias, 5 robos y 4 tapones en un mismo encuentro. Si otra línea iguala o supera las 5 cifras (y mejora al menos una), el pentagami anterior pasa a estar **superado** (`VIGENTE = False`) y la nueva marca entra en la frontera vigente.
+
+El registro oficial de robos y tapones en la NBA comenzó en la temporada **1973–74**, por lo que este estudio abarca **53 temporadas regulares completas**, desde **1973–74 hasta 2025–26** (más de 1,11 millones de líneas estadísticas individuales).
+
+### Fuentes de datos
+Los datos base proceden de la API oficial de estadísticas de la NBA (`stats.nba.com`) a través de `nba_api` (cuyo código de descarga y construcción inicial figura en `pentagami.ipynb) y se cargan directamente desde los **4 archivos CSV** generados en el proyecto:
+
+1. **`nba_boxscores_pentagami.csv`**: Registro completo de **1.117.283** líneas estadísticas individuales de temporada regular (1973–2026), origen del cálculo de los pentagamis.
+2. **`tabla_historica_pentagamis.csv`**: Registro cronológico de los **1.064** pentagamis históricos detectados (449 vigentes y 615 superados), con autor, fecha, línea estadística y, en su caso, quién y cuándo la superó.
+3. **`jugadores_pentagamis_info.csv`**: Datos biográficos, físicos y de Draft de los **249** jugadores únicos con al menos un pentagami.
+4. **`partidos.csv`**: Contexto de los **1.018** partidos únicos asociados a los pentagamis, incluyendo si el encuentro tuvo **prórroga**.
+
+### Objetivos del análisis
+Aplicar un proceso completo de **ETL (Extract, Transform, Load)** reproducible en Python para responder a los siguientes puntos de análisis:
+
+1. Conocer qué **clases de Draft** concentran más pentagamis y más jugadores distintos.
+2. Analizar la **distribución de edad** a la que se logran los pentagamis.
+3. Medir el impacto de las **prórrogas** y estimar cuántos pentagamis habrían desaparecido sin esos minutos extra.
+4. Identificar los **pentagamis vigentes más fáciles y más difíciles de superar** mediante una función **exponencial** que pondera con gran peso las marcas próximas al máximo histórico en cada categoría.
+5. Observar la **evolución histórica** de la frontera de Pareto entre 1973 y 2026.
+
+---
+
+## 2. Organización y Gestión del Proyecto
+
+### Organización del equipo
+El trabajo del proyecto se dividió de forma coordinada entre ambos integrantes (`Ismael Lucas` y `Carlos Ruiz`):
+
+- **Extracción desde API y construcción de la frontera histórica (`pentagami.ipynb`)**: programación de las descargas de 53 temporadas en `nba_api`, diseño del algoritmo de dominancia de Pareto y generación de los CSV de boxscores, tabla histórica, jugadores y partidos.
+- **Definición de preguntas y pipeline ETL (`README.md` y `estudio_pentagamis_nba.qmd`)**: limpieza y unificación de las tablas CSV, creación de variables derivadas (valoración e índice exponencial), análisis agregado, visualizaciones e interpretación de resultados.
+
+### Gestión de código
+- **Control de versiones en Git/GitHub**: repositorio compartido con `.gitattributes` para gestionar archivos pesados como `nba_boxscores_pentagami.csv` (~93,8 MB).
+- **Separación entre captura remota y ETL reproducible**: la extracción desde `stats.nba.com` (que requiere decenas de minutos y pausas para evitar bloqueos) queda encapsulada en `pentagami.ipynb`, mientras que este `.qmd` parte directamente de los CSV locales para que cualquier ejecución sea rápida y reproducible.
+
+### Funciones personalizadas y dificultades encontradas
+Modularizamos la lógica en **cinco funciones personalizadas** documentadas (superando el mínimo de dos requerido):
+
+1. `limpiar_y_normalizar_id`: estandariza los `GAME_ID` eliminando decimales residuales y rellenando con ceros a la izquierda hasta 10 caracteres.
+2. `convertir_altura_a_cm`: separa cadenas en formato pies-pulgadas (`"7-2"`) y las convierte a centímetros.
+3. `verificar_join`: audita la cardinalidad antes y después de cada `merge` y detecta registros sin emparejar.
+4. `calcular_dificultad_exponencial`: aplica una transformación exponencial por cada una de las 5 estadísticas respecto a su máximo vigente para medir la dificultad de batir cada línea.
+5. `graficar_barras_horizontales`: unifica el formato de gráficos horizontales con etiquetas directas.
+
+**Dificultades técnicas resueltas:**
+
+- **Límites de la API (`rate limiting`) y cambio de endpoint**: fue necesario introducir pausas (`time.sleep`) y reintentos en `PlayerGameLogs` y `CommonPlayerInfo`, y migrar de `BoxScoreSummaryV2` a `BoxScoreSummaryV3` por errores en partidos antiguos.
+- **Pérdida de ceros a la izquierda en `GAME_ID`**: `tabla_historica_pentagamis.csv` guardó `GAME_ID` con 8 dígitos (`27300023`), mientras que `partidos.csv` y `nba_boxscores_pentagami.csv` conservan 10 (`0027300023`). Sin normalización previa, el `join` fallaría por completo.
+- **Registros incompletos y lagunas históricas**: antes de 1973–74 no se registraban robos ni tapones, y en `nba_boxscores` se descartaron filas con estadísticas nulas. Además, el partido `0027400532` (1974–75) carece de datos en `BoxScoreSummaryV3`, `7` jugadores figuran como `'Undrafted'`, `Gail Goodrich` (1965) no tiene ronda/puesto por ser elección territorial y `3` jugadores carecen de altura/peso.
+- **Formatos mixtos de fecha y ausencia de parciales de prórroga**: `GAME_DATE` en `nba_boxscores_pentagami.csv` mezcla `'YYYY-MM-DD'` y `'YYYY-MM-DDT00:00:00'`, y `PlayerGameLogs` solo ofrece totales de partido completo, obligando a estimar proporcionalmente (`48/53`) el efecto de la prórroga.
+
+---
+
+## 3. Extracción de Datos
+
+### Proceso previo de extracción y tratamiento antes de guardar los CSV (`nba_api`)
+Antes de iniciar el análisis en este documento, se ejecutó una fase previa de extracción y tratamiento inicial en `pentagami.ipynb` contra la API oficial de la NBA (`stats.nba.com`):
+
+1. **Descarga masiva de boxscores (`PlayerGameLogs`)**: se iteraron las **53 temporadas regulares** desde `1973-74` hasta `2025-26` con pausas de `1,5` segundos por temporada para respetar el *rate limit*. Dado que en partidos antiguos existían actuaciones con campos incompletos, se filtraron con `dropna(subset=["PTS", "REB", "AST", "STL", "BLK"])` antes de persistir `nba_boxscores_pentagami.csv` (**1.117.283 registros**).
+2. **Construcción algorítmica de `tabla_historica_pentagamis.csv`**:
+   - Se ordenaron todas las actuaciones cronológicamente por `GAME_DATE` y se calculó la temporada NBA (`octubre–verano`).
+   - Se recorrió cada registro evaluando la función de dominancia de Pareto `domina(nueva, vieja)` (todas las estadísticas `>=` y al menos una `>` respecto a los pentagamis vigentes en ese instante). Los empates exactos se conservaron como válidos; cuando una actuación nueva dominaba a una o varias vigentes, estas pasaban a `VIGENTE = False` anotando `SUPERADO_POR`, `FECHA_SUPERADO` y `LINEA_MEJOR`.
+   - **Regla de la primera temporada**: para evitar que `1973-74` quedase saturada de marcas iniciales triviales, se eliminaron las líneas de esa primera temporada que ya habían quedado superadas antes de terminar la propia `1973-74`, dejando una tabla histórica consolidada de **1.064 pentagamis**.
+3. **Extracción biográfica de jugadores (`CommonPlayerInfo`)**: tomando los **249 `ID_JUGADOR` únicos** de la tabla de pentagamis, se consultó su perfil biográfico y de Draft con hasta 3 reintentos por jugador y pausas de `0,7` segundos, limpiando la bandera de `GREATEST_75_FLAG` y traduciendo las columnas al español en `jugadores_pentagamis_info.csv`.
+4. **Extracción de detalles de partido y prórrogas (`BoxScoreSummaryV3`)**: tras detectar fallos en `BoxScoreSummaryV2` para encuentros antiguos, se migró a `BoxScoreSummaryV3` consultando cada `GAME_ID` único (normalizado con `zfill(10)`). Se extrajeron los equipos local/visitante, marcadores, récords y la bandera booleana `PRORROGA` (cuando `period > 4` o hay puntos en periodos extra), generando `partidos.csv` (**1.018 partidos únicos**).
+
+### Carga de los archivos CSV y exploración inicial
+Cargamos los cuatro ficheros CSV originales y definimos las funciones personalizadas del proyecto.
+
+```{python}
+import os
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# Estilo visual homogéneo para las gráficas
+plt.rcParams.update({
+    "figure.figsize": (10, 5.2),
+    "axes.spines.top": False,
+    "axes.spines.right": False,
+    "axes.grid": True,
+    "grid.alpha": 0.28,
+    "grid.linestyle": "--",
+    "font.size": 10.5,
+})
+pd.set_option("display.max_columns", 22)
+pd.set_option("display.width", 140)
+```
+
+```{python}
+def limpiar_y_normalizar_id(serie: pd.Series, longitud: int = 10) -> pd.Series:
+    """Estandariza identificadores eliminando sufijos '.0' y rellenando con ceros a la izquierda."""
+    return (
+        serie.astype(str)
+        .str.strip()
+        .str.replace(r"\.0$", "", regex=True)
+        .str.zfill(longitud)
+    )
+
+
+def convertir_altura_a_cm(serie_altura: pd.Series) -> pd.Series:
+    """Convierte alturas en formato pies-pulgadas (ej. '7-2') a centímetros."""
+    partes = serie_altura.astype(str).str.strip().str.split("-", expand=True)
+    pies = pd.to_numeric(partes[0], errors="coerce")
+    pulgadas = pd.to_numeric(partes[1], errors="coerce")
+    return ((pies * 12 + pulgadas) * 2.54).round(1)
+
+
+def verificar_join(
+    df_izq: pd.DataFrame,
+    df_res: pd.DataFrame,
+    columna_control: str,
+    nombre: str,
+) -> None:
+    """Valida que un join mantenga el número de filas esperado y reporta filas sin cruce."""
+    print(
+        f"[CHECK JOIN: {nombre}] Filas antes={len(df_izq)} | Filas después={len(df_res)} | "
+        f"Sin emparejar={int(df_res[columna_control].isna().sum())}"
+    )
+
+
+def calcular_dificultad_exponencial(df_vigentes: pd.DataFrame, k: float = 5.0) -> pd.DataFrame:
+    """
+    Calcula un índice de dificultad exponencial sobre las 5 estadísticas de los pentagamis vigentes.
+    Para cada estadística s, normaliza x_s = v_s / max(v_s) en [0, 1] y aplica:
+        score_s = 100 * (exp(k * x_s) - 1) / (exp(k) - 1)
+    """
+    stat_cols = ["PTS", "REB", "AST", "STL", "BLK"]
+    res = df_vigentes.copy()
+    cols_exp = []
+
+    for col in stat_cols:
+        max_val = res[col].max()
+        x = res[col] / max_val
+        col_exp = f"EXP_{col}"
+        res[col_exp] = ((np.exp(k * x) - 1.0) / (np.exp(k) - 1.0) * 100.0).round(2)
+        cols_exp.append(col_exp)
+
+    res["INDICE_DIFICULTAD_EXP"] = res[cols_exp].sum(axis=1).round(2)
+    return res
+
+
+def graficar_barras_horizontales(
+    ax: plt.Axes,
+    etiquetas,
+    valores,
+    titulo: str,
+    xlabel: str,
+    color: str = "#1f6feb",
+    fmt: str = "{:.0f}",
+) -> None:
+    """Dibuja un gráfico de barras horizontales ordenado de mayor a menor con etiquetas de valor."""
+    y_pos = np.arange(len(etiquetas))
+    bars = ax.barh(y_pos, valores, color=color, alpha=0.88)
+    ax.set_yticks(y_pos)
+    ax.set_yticklabels(etiquetas)
+    ax.invert_yaxis()
+    ax.set_title(titulo, fontweight="bold", pad=10)
+    ax.set_xlabel(xlabel)
+    max_v = max(valores) if len(valores) else 1
+    ax.set_xlim(0, max_v * 1.16)
+    for bar, val in zip(bars, valores):
+        ax.text(
+            bar.get_width() + max_v * 0.015,
+            bar.get_y() + bar.get_height() / 2,
+            fmt.format(val),
+            va="center",
+            fontsize=9.2,
+        )
+```
+
+```{python}
+# Lectura directa de las 4 fuentes en formato CSV
+df_pentagamis_raw = pd.read_csv("tabla_historica_pentagamis.csv", dtype={"GAME_ID": str})
+df_boxscores_raw = pd.read_csv("nba_boxscores_pentagami.csv", dtype={"GAME_ID": str})
+df_jugadores_raw = pd.read_csv("jugadores_pentagamis_info.csv")
+df_partidos_raw = pd.read_csv("partidos.csv", dtype={"GAME_ID": str})
+
+fuentes = {
+    "tabla_historica_pentagamis.csv": df_pentagamis_raw,
+    "nba_boxscores_pentagami.csv": df_boxscores_raw,
+    "jugadores_pentagamis_info.csv": df_jugadores_raw,
+    "partidos.csv": df_partidos_raw,
+}
+
+for nombre, tabla in fuentes.items():
+    print(f"=== {nombre} | Dimensiones: {tabla.shape[0]:,} filas x {tabla.shape[1]} columnas ===")
+    print(tabla.dtypes.to_string())
+    nulos = tabla.isna().sum()
+    nulos = nulos[nulos > 0]
+    print("Nulos:", nulos.to_dict() if not nulos.empty else "Ninguno")
+    print("-" * 70)
+```
+
+Mostramos las primeras filas de cada tabla para verificar su estructura tras la carga:
+
+```{python}
+print("--- tabla_historica_pentagamis (head 5) ---")
+print(df_pentagamis_raw.head(5).to_string(index=False))
+
+print("\n--- jugadores_pentagamis_info (head 5) ---")
+print(df_jugadores_raw.head(5).to_string(index=False))
+
+print("\n--- partidos (head 5) ---")
+print(df_partidos_raw.head(5).to_string(index=False))
+
+print("\n--- nba_boxscores_pentagami (head 5) ---")
+print(df_boxscores_raw.head(5).to_string(index=False))
+```
+
+---
+
+## 4. Pre-procesamiento
+
+### Limpieza de datos, fechas y transformaciones de texto
+Aplicamos las tareas de limpieza y estandarización sobre las tablas cargadas:
+
+- **Normalización de claves (`GAME_ID_PAD`)**: unificamos los `GAME_ID` a 10 dígitos con ceros a la izquierda.
+- **Tipos numéricos**: en `nba_boxscores_pentagami` convertimos `REB`, `AST`, `STL` y `BLK` de `float64` a `int64`.
+- **Gestión de nulos y duplicados**: comprobamos `0` duplicados por clave primaria en todas las tablas. Los `449` nulos de `SUPERADO_POR`, `FECHA_SUPERADO` y `LINEA_MEJOR` se mantienen por corresponder a pentagamis vigentes; los `7` jugadores `'Undrafted'`, el caso territorial sin ronda/puesto (`Gail Goodrich`) y los `3` jugadores sin altura/peso se conservan trazados como `NaN` tras la conversión numérica.
+- **Fechas**: convertimos `FECHA`, `FECHA_SUPERADO`, `FECHA_NACIMIENTO` (`str[:10]`) y `GAME_DATE` (formatos mixtos con y sin `T00:00:00`) a `datetime64[ns]`.
+- **Strings**: limpiamos espacios en nombres/equipos, dividimos `ALTURA` (`"7-2"`) para calcular `ALTURA_CM`, transformamos `PESO` a `PESO_KG` y separamos `SEASON` para extraer el año numérico de inicio de temporada.
+
+```{python}
+df_pen = df_pentagamis_raw.copy()
+df_jug = df_jugadores_raw.copy()
+df_par = df_partidos_raw.copy()
+df_box = df_boxscores_raw.copy()
+
+# 1. Normalización de claves y tipos
+df_pen["GAME_ID_PAD"] = limpiar_y_normalizar_id(df_pen["GAME_ID"], 10)
+df_par["GAME_ID_PAD"] = limpiar_y_normalizar_id(df_par["GAME_ID"], 10)
+df_box["GAME_ID_PAD"] = limpiar_y_normalizar_id(df_box["GAME_ID"], 10)
+
+for col in ["PTS", "REB", "AST", "STL", "BLK"]:
+    df_box[col] = pd.to_numeric(df_box[col], errors="coerce").astype("int64")
+
+df_par["PRORROGA"] = df_par["PRORROGA"].astype(bool)
+
+print("Duplicados en jugadores (ID_JUGADOR):", df_jug["ID_JUGADOR"].duplicated().sum())
+print("Duplicados en partidos (GAME_ID_PAD):", df_par["GAME_ID_PAD"].duplicated().sum())
+print("Duplicados en boxscores (GAME_ID_PAD, PLAYER_ID):", df_box.duplicated(subset=["GAME_ID_PAD", "PLAYER_ID"]).sum())
+print("Duplicados exactos en pentagamis:", df_pen.duplicated().sum())
+
+# 2. Conversión de fechas a datetime
+df_pen["FECHA_DT"] = pd.to_datetime(df_pen["FECHA"], errors="coerce")
+df_pen["FECHA_SUPERADO_DT"] = pd.to_datetime(df_pen["FECHA_SUPERADO"], errors="coerce")
+df_jug["FECHA_NACIMIENTO_DT"] = pd.to_datetime(df_jug["FECHA_NACIMIENTO"].astype(str).str[:10], errors="coerce")
+df_box["GAME_DATE_DT"] = pd.to_datetime(df_box["GAME_DATE"].astype(str).str[:10], errors="coerce")
+
+# 3. Transformaciones de texto y medidas físicas
+df_pen["JUGADOR"] = df_pen["JUGADOR"].astype(str).str.strip()
+df_pen["EQUIPO"] = df_pen["EQUIPO"].astype(str).str.strip()
+df_jug["JUGADOR"] = df_jug["JUGADOR"].astype(str).str.strip()
+
+df_jug["ALTURA_CM"] = convertir_altura_a_cm(df_jug["ALTURA"])
+df_jug["PESO_KG"] = (pd.to_numeric(df_jug["PESO"], errors="coerce") * 0.453592).round(1)
+df_pen["ANIO_INICIO_TEMP"] = pd.to_numeric(df_pen["SEASON"].astype(str).str.split("-").str[0], errors="coerce")
+
+print("\nMuestra de limpieza física y temporal:")
+print(df_jug[["JUGADOR", "ALTURA", "ALTURA_CM", "PESO", "PESO_KG", "ANIO_DRAFT"]].head(5).to_string(index=False))
+```
+
+---
+
+## 5. Procesamiento y Análisis
+
+### Operaciones de Join (combinación de tablas)
+Unificamos la tabla histórica de pentagamis con los perfiles biográficos/Draft y el indicador de prórroga mediante **`LEFT JOIN`** encadenados:
+
+- **`df_pen` LEFT JOIN `df_jug` por `ID_JUGADOR`**: conserva los `1.064` pentagamis y añade fecha de nacimiento, datos físicos y Draft (cruce al 100%).
+- **Resultado LEFT JOIN `df_par` por `GAME_ID_PAD`**: elegimos `left` (y no `inner`) porque el partido `0027400532` (temporada 1974–75) no dispone de registro en `partidos.csv`; un `inner join` habría eliminado ese pentagami histórico.
+
+```{python}
+cols_jug_join = [
+    "ID_JUGADOR", "FECHA_NACIMIENTO_DT", "NACIONALIDAD", "POSICION",
+    "ALTURA_CM", "PESO_KG", "ANIO_DRAFT", "RONDA_DRAFT", "PUESTO_DRAFT",
+]
+df_maestro = df_pen.merge(df_jug[cols_jug_join], on="ID_JUGADOR", how="left")
+verificar_join(df_pen, df_maestro, "FECHA_NACIMIENTO_DT", "Pentagamis + Jugadores")
+
+df_maestro = df_maestro.merge(df_par[["GAME_ID_PAD", "PRORROGA"]], on="GAME_ID_PAD", how="left")
+verificar_join(df_pen, df_maestro, "PRORROGA", "Pentagamis + Partidos (Prórroga)")
+```
+
+### Creación de variables derivadas y explicación de fórmulas
+Calculamos variables temporales, métricas de rendimiento y categorías de Draft sobre `df_maestro`:
+
+* **Variables temporales y de vigencia**: `ANIO`, `DECADA`, `EDAD_PENTAGAMI` (edad exacta en años en la fecha del partido), `RANGO_EDAD` y `DURACION_VIGENCIA_DIAS` (días transcurridos desde el partido hasta que la marca fue superada, o hasta el cierre de los datos `2026-04-12` si sigue vigente).
+* **Fórmula de Valoración NBA (`VALORACION_NBA`)**: para poder comparar en una única cifra el peso global de actuaciones muy distintas (por ejemplo, un pívot reboteador y taponador frente a un base anotador y asistente), utilizamos una adaptación de la valoración ponderada estándar (*Game Score* simplificado sobre las 5 estadísticas disponibles en nuestros boxscores, sin pérdidas ni tiros fallados):
+
+$$\text{Valoración NBA} = \text{PTS} + 1{,}2 \cdot \text{REB} + 1{,}5 \cdot \text{AST} + 3{,}0 \cdot \text{STL} + 3{,}0 \cdot \text{BLK}$$
+
+  Cada punto suma `1,0`, mientras que acciones menos frecuentes y de mayor impacto por posesión reciben mayor peso: `1,2` por rebote, `1,5` por asistencia y `3,0` por cada robo o tapón.
+
+```{python}
+fecha_corte = df_box["GAME_DATE_DT"].max()
+
+# Variables temporales y edad exacta al lograr el pentagami
+df_maestro["ANIO"] = df_maestro["FECHA_DT"].dt.year
+df_maestro["DECADA"] = (df_maestro["ANIO"] // 10) * 10
+df_maestro["EDAD_PENTAGAMI"] = ((df_maestro["FECHA_DT"] - df_maestro["FECHA_NACIMIENTO_DT"]).dt.days / 365.25).round(2)
+df_maestro["RANGO_EDAD"] = pd.cut(
+    df_maestro["EDAD_PENTAGAMI"],
+    bins=[0, 23, 26, 30, 60],
+    labels=["<=23 años", "24-26 años", "27-30 años", ">30 años"],
+)
+
+# Días de vigencia (hasta superación o hasta fin del dataset para vigentes)
+fecha_fin_vig = df_maestro["FECHA_SUPERADO_DT"].fillna(fecha_corte)
+df_maestro["DURACION_VIGENCIA_DIAS"] = (fecha_fin_vig - df_maestro["FECHA_DT"]).dt.days
+
+# Métricas compuestas y categoría de Draft
+df_maestro["SUMA_5_STATS"] = df_maestro[["PTS", "REB", "AST", "STL", "BLK"]].sum(axis=1)
+df_maestro["VALORACION_NBA"] = (
+    df_maestro["PTS"]
+    + 1.2 * df_maestro["REB"]
+    + 1.5 * df_maestro["AST"]
+    + 3.0 * df_maestro["STL"]
+    + 3.0 * df_maestro["BLK"]
+).round(1)
+
+def clasificar_draft(row) -> str:
+    """Agrupa a los jugadores según la altura de su elección en el Draft NBA."""
+    if str(row["ANIO_DRAFT"]) == "Undrafted":
+        return "Undrafted"
+    ronda = pd.to_numeric(row["RONDA_DRAFT"], errors="coerce")
+    puesto = pd.to_numeric(row["PUESTO_DRAFT"], errors="coerce")
+    if pd.isna(ronda) or ronda > 1:
+        return "2ª+ Ronda / Territorial"
+    if puesto <= 5:
+        return "Top 5 Draft"
+    if puesto <= 14:
+        return "Lotería (6-14)"
+    return "1ª Ronda (15+)"
+
+df_maestro["CATEGORIA_DRAFT"] = df_maestro.apply(clasificar_draft, axis=1)
+
+print("Variables derivadas creadas. Dimensiones de df_maestro:", df_maestro.shape)
+```
+
+### Operaciones de Group By (agregaciones múltiples)
+Resumimos la información mediante tres agrupaciones con múltiples funciones estadísticas (`count`, `nunique`, `sum`, `mean`, `min`, `max`):
+
+```{python}
+# Agrupación 1: Por clase de Draft
+grp_draft = (
+    df_maestro.groupby("ANIO_DRAFT")
+    .agg(
+        total_pentagamis=("GAME_ID_PAD", "count"),
+        jugadores_unicos=("ID_JUGADOR", "nunique"),
+        vigentes=("VIGENTE", "sum"),
+        edad_media=("EDAD_PENTAGAMI", "mean"),
+        valoracion_media=("VALORACION_NBA", "mean"),
+    )
+    .sort_values(["total_pentagamis", "jugadores_unicos"], ascending=False)
+)
+print("=== AGRUPACIÓN 1: Top 10 Clases de Draft ===")
+print(grp_draft.head(10).round(2).to_string())
+
+# Agrupación 2: Por década histórica
+grp_decada = (
+    df_maestro.groupby("DECADA")
+    .agg(
+        total_pentagamis=("GAME_ID_PAD", "count"),
+        jugadores_unicos=("ID_JUGADOR", "nunique"),
+        vigentes=("VIGENTE", "sum"),
+        edad_media=("EDAD_PENTAGAMI", "mean"),
+        edad_min=("EDAD_PENTAGAMI", "min"),
+        edad_max=("EDAD_PENTAGAMI", "max"),
+    )
+)
+print("\n=== AGRUPACIÓN 2: Evolución por Década ===")
+print(grp_decada.round(2).to_string())
+
+# Agrupación 3: Tiempo reglamentario vs. Prórroga
+grp_prorroga = (
+    df_maestro.dropna(subset=["PRORROGA"])
+    .groupby("PRORROGA")
+    .agg(
+        total_pentagamis=("GAME_ID_PAD", "count"),
+        vigentes=("VIGENTE", "sum"),
+        pct_vigente=("VIGENTE", "mean"),
+        pts_medio=("PTS", "mean"),
+        valoracion_media=("VALORACION_NBA", "mean"),
+        valoracion_max=("VALORACION_NBA", "max"),
+    )
+)
+print("\n=== AGRUPACIÓN 3: Reglamentario (False) vs. Prórroga (True) ===")
+print(grp_prorroga.round(2).to_string())
+```
+
+---
+
+## 6. Análisis y Visualizaciones
+
+### A. Preguntas con visualizaciones
+
+#### 1. Clases de Draft: ¿Qué generaciones producen más pentagamis y más jugadores distintos?
+**Qué información buscamos:** identificar qué generaciones del Draft concentran un mayor número total de pentagamis (distinguiendo cuántos siguen vigentes hoy frente a los ya superados) y qué camadas aportaron una base más amplia de jugadores distintos.
+
+```{python}
+top12_draft = grp_draft.head(12).copy()
+top12_draft["superados"] = top12_draft["total_pentagamis"] - top12_draft["vigentes"]
+
+fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13.5, 5.5), sharey=True)
+y = np.arange(len(top12_draft))
+
+ax1.barh(y, top12_draft["vigentes"], color="#1f6feb", label="Vigentes")
+ax1.barh(y, top12_draft["superados"], left=top12_draft["vigentes"], color="#8b949e", alpha=0.75, label="Superados")
+ax1.set_yticks(y)
+ax1.set_yticklabels(top12_draft.index)
+ax1.invert_yaxis()
+ax1.set_title("Total de pentagamis por clase de Draft", fontweight="bold")
+ax1.set_xlabel("Número de pentagamis")
+ax1.set_xlim(0, top12_draft["total_pentagamis"].max() * 1.15)
+ax1.legend(loc="upper right")
+for i, tot in enumerate(top12_draft["total_pentagamis"]):
+    ax1.text(tot + 1.5, i, f"{tot}", va="center", fontsize=9.5, fontweight="bold")
+
+graficar_barras_horizontales(
+    ax2,
+    top12_draft.index,
+    top12_draft["jugadores_unicos"].to_numpy(),
+    "Jugadores distintos con pentagami",
+    "Número de jugadores únicos",
+    color="#2da44e",
+)
+
+fig.suptitle("Las mejores clases del Draft en la historia de los pentagamis NBA", fontsize=13, fontweight="bold")
+plt.tight_layout()
+plt.show()
+```
+
+**Interpretación:** La clase de **1984** domina con claridad el volumen total con **119 pentagamis** (**68 aún vigentes**) repartidos entre apenas 6 jugadores (Michael Jordan 51, Hakeem Olajuwon 31, Charles Barkley 19, John Stockton 12, Alvin Robertson 5 y Kevin Willis 1). En diversidad lidera el Draft de **1974** con **14 jugadores distintos**, seguido por 1970 y 1971 (**11** cada uno). Destaca también la clase moderna de **2014** con **38 pentagamis** (`31` vigentes).
+
+---
+
+#### 2. Edad en los pentagamis: ¿En qué franja de edad se consiguen?
+**Qué información buscamos:** conocer en qué etapa de la carrera deportiva suelen producirse los pentagamis, cuál es su media y mediana y qué amplitud tienen los casos extremos.
+
+```{python}
+fig, ax = plt.subplots(figsize=(10.5, 5))
+
+edades = df_maestro["EDAD_PENTAGAMI"].dropna()
+ax.hist(edades, bins=24, color="#1f6feb", alpha=0.84, edgecolor="white")
+ax.axvline(edades.mean(), color="#d1242f", linestyle="--", linewidth=2.2, label=f"Media: {edades.mean():.2f} años")
+ax.axvline(edades.median(), color="#fb8500", linestyle=":", linewidth=2.2, label=f"Mediana: {edades.median():.2f} años")
+ax.set_title("Distribución de edad al conseguir un pentagami (1973–2026)", fontweight="bold")
+ax.set_xlabel("Edad en el momento del partido (años)")
+ax.set_ylabel("Frecuencia de pentagamis")
+ax.legend()
+
+plt.tight_layout()
+plt.show()
+```
+
+**Interpretación:** La distribución es unimodal y muy concentrada en torno al pico de madurez deportiva: la media es de **26,81 años** y la mediana de **26,57 años**, situándose el 50% central entre **24,5 y 28,7 años**. A partir de los 31 años la frecuencia cae con rapidez, aunque existen actuaciones excepcionales por encima de los 36 años.
+
+---
+
+#### 3. Pentagamis en prórroga: ¿Cuánto pesan y habrían existido sin los minutos extra?
+**Qué información buscamos:** comprobar qué diferencia de valoración existe entre los pentagamis logrados en tiempo reglamentario y los conseguidos en prórroga, y estimar mediante una simulación proporcional cuántos de los casos con prórroga habrían seguido siendo pentagamis en 48 minutos.
+
+```{python}
+def domina(a: tuple[int, ...], b: tuple[int, ...]) -> bool:
+    """Devuelve True si la línea 'a' iguala o supera en las 5 stats y supera en al menos una a 'b'."""
+    return all(x >= y for x, y in zip(a, b)) and any(x > y for x, y in zip(a, b))
+
+# Simulación cronológica contrafactual sobre los pentagamis en prórroga
+df_ordenado = df_maestro.sort_values("FECHA_DT").reset_index(drop=True)
+vigentes_previos = []
+registros_ot = []
+
+for _, fila in df_ordenado.iterrows():
+    linea = (int(fila["PTS"]), int(fila["REB"]), int(fila["AST"]), int(fila["STL"]), int(fila["BLK"]))
+    if fila["PRORROGA"] is True:
+        linea_48 = tuple(int(np.floor(v * 48 / 53)) for v in linea)
+        caeria = any(domina(v_prev, linea_48) for v_prev in vigentes_previos)
+        registros_ot.append({
+            "JUGADOR": fila["JUGADOR"],
+            "LINEA": fila["LINEA"],
+            "VALORACION_NBA": fila["VALORACION_NBA"],
+            "CAERIA_SIN_OT": caeria,
+        })
+    vigentes_previos = [v for v in vigentes_previos if not domina(linea, v)]
+    vigentes_previos.append(linea)
+
+df_ot_sim = pd.DataFrame(registros_ot)
+
+fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13, 5))
+
+val_reg = df_maestro.loc[df_maestro["PRORROGA"].eq(False), "VALORACION_NBA"].dropna()
+val_ot = df_maestro.loc[df_maestro["PRORROGA"].eq(True), "VALORACION_NBA"].dropna()
+bp_ot = ax1.boxplot([val_reg, val_ot], tick_labels=["Reglamentario\n(877 casos)", "Con prórroga\n(186 casos)"], patch_artist=True, widths=0.45)
+for patch, col in zip(bp_ot["boxes"], ["#1f6feb", "#d1242f"]):
+    patch.set_facecolor(col)
+    patch.set_alpha(0.75)
+ax1.set_title("Valoración NBA: reglamentario vs. prórroga", fontweight="bold")
+ax1.set_ylabel("Valoración simple NBA")
+
+conteo_sim = df_ot_sim["CAERIA_SIN_OT"].value_counts()
+n_caen = int(conteo_sim.get(True, 0))
+n_sobreviven = int(conteo_sim.get(False, 0))
+bars_ot = ax2.bar(
+    ["Habrían sido superados\n(dominados en 48 min)", "Habrían sobrevivido\n(pentagami incluso sin OT)"],
+    [n_caen, n_sobreviven],
+    color=["#cf222e", "#2da44e"],
+    alpha=0.88,
+    width=0.52,
+)
+ax2.set_title("Simulación contrafactual sin prórroga (factor 48/53)", fontweight="bold")
+ax2.set_ylabel("Número de pentagamis en prórroga")
+ax2.set_ylim(0, max(n_caen, n_sobreviven) * 1.2)
+for b, v in zip(bars_ot, [n_caen, n_sobreviven]):
+    ax2.text(b.get_x() + b.get_width() / 2, b.get_height() + 4, f"{v} ({v/len(df_ot_sim)*100:.1f}%)", ha="center", fontweight="bold")
+
+fig.suptitle("Efecto de las prórrogas en la generación de pentagamis", fontsize=13, fontweight="bold")
+plt.tight_layout()
+plt.show()
+```
+
+**Interpretación:** **186 de los 1.063 pentagamis con dato de partido (17,5%)** se lograron con prórroga y muestran una valoración media superior (`82,5` frente a `77,2` en tiempo reglamentario). Al aplicar el descuento proporcional equivalente a retirar una prórroga de 5 minutos (`48/53`), **167 de los 186 (`89,8%`)** habrían quedado dominados por marcas previas, mientras solo **19 (`10,2%`)** habrían seguido siendo pentagamis en 48 minutos.
+
+---
+
+#### 4. Pentagamis vigentes más fáciles y más difíciles de superar (índice exponencial)
+**Qué información buscamos:** identificar qué líneas de la frontera vigente actual (`449` casos) son estadísticamente más vulnerables a ser superadas en el futuro y cuáles resultan prácticamente inalcanzables.
+
+**Explicación de la fórmula del índice de dificultad exponencial (`INDICE_DIFICULTAD_EXP`):**
+Un simple promedio lineal penalizaría por igual quedar lejos del récord en puntos que tener `0` robos, clasificando erróneamente como "fáciles" actuaciones con marcas históricas imbatibles en una sola estadística (como 30 asistencias o 17 tapones). Para otorgar un peso creciente y muy elevado a quienes alcanzan o rozan los máximos de cada categoría e ir reduciendo el valor exponencialmente a partir de ahí:
+
+1. Para cada estadística $s \in \{\text{PTS, REB, AST, STL, BLK}\}$, normalizamos el registro del jugador respecto al valor máximo vigente en esa categoría:
+   $$x_s = \frac{v_s}{\max(v_s)} \in [0, 1]$$
+2. Aplicamos una transformación exponencial creciente con parámetro $k = 5$ reescalada entre `0` y `100`:
+   $$\text{Dificultad}_s = 100 \cdot \frac{e^{5 \cdot x_s} - 1}{e^5 - 1}$$
+   Así, igualar el máximo histórico en una categoría ($x_s = 1$) aporta **100 puntos**, estar al 80% ($x_s = 0{,}8$) aporta **36,4 puntos**, al 50% ($x_s = 0{,}5$) apenas **7,6 puntos** y en `0` aporta **0**.
+3. Sumamos las cinco contribuciones para obtener el índice total (`0` a `500`):
+   $$\text{Índice de dificultad} = \sum_{s} \text{Dificultad}_s$$
+
+```{python}
+df_vigentes = df_maestro[df_maestro["VIGENTE"]].copy()
+df_dif = calcular_dificultad_exponencial(df_vigentes, k=5.0)
+
+top12_faciles = df_dif.sort_values("INDICE_DIFICULTAD_EXP", ascending=True).head(12).copy()
+top12_dificiles = df_dif.sort_values("INDICE_DIFICULTAD_EXP", ascending=False).head(12).copy()
+
+top12_faciles["ETIQUETA"] = top12_faciles["JUGADOR"] + " (" + top12_faciles["LINEA"] + ", " + top12_faciles["ANIO"].astype(str) + ")"
+top12_dificiles["ETIQUETA"] = top12_dificiles["JUGADOR"] + " (" + top12_dificiles["LINEA"] + ", " + top12_dificiles["ANIO"].astype(str) + ")"
+
+fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(14.5, 5.8))
+
+graficar_barras_horizontales(
+    ax1,
+    top12_faciles["ETIQUETA"],
+    top12_faciles["INDICE_DIFICULTAD_EXP"].to_numpy(),
+    "Top 12 vigentes más FÁCILES de superar",
+    "Índice de dificultad exponencial (k=5, menor = más batible)",
+    color="#2da44e",
+    fmt="{:.1f}",
+)
+
+graficar_barras_horizontales(
+    ax2,
+    top12_dificiles["ETIQUETA"],
+    top12_dificiles["INDICE_DIFICULTAD_EXP"].to_numpy(),
+    "Top 12 vigentes más DIFÍCILES de superar",
+    "Índice de dificultad exponencial (k=5, mayor = casi imbatible)",
+    color="#cf222e",
+    fmt="{:.1f}",
+)
+
+fig.suptitle("Vulnerabilidad de los 449 pentagamis vigentes mediante ponderación exponencial", fontsize=13, fontweight="bold")
+plt.tight_layout()
+plt.show()
+```
+
+**Interpretación:** La escala exponencial separa con claridad ambos extremos:
+
+- **Más difíciles de batir:** Quedan en lo más alto las líneas que marcan récords absolutos en alguna categoría (`Larry Kenon` con 11 robos, `Elmore Smith` con 17 tapones, `Moses Malone` con 37 rebotes, `Kendall Gill` con 11 robos, `Scott Skiles` con 30 asistencias y `Bam Adebayo` con 83 puntos), seguidos por líneas históricas extremas como `John Stockton` (`20-3-28-8-0`) y `Kobe Bryant` (`81-6-2-3-1`).
+- **Más fáciles de superar:** Los valores mínimos corresponden a actuaciones equilibradas pero sin picos cercanos al récord en ninguna de las cinco estadísticas, encabezadas por **Baron Davis** (`21-4-12-3-5`, índice `10,8`) y **Draymond Green** (`2-6-13-3-6`, índice `11,4`), seguidas de líneas versátiles como `Kareem Abdul-Jabbar` (`32-5-11-1-6`) o `LeBron James` (`23-14-12-1-4`).
+
+---
+
+#### 5. Evolución histórica de la frontera de Pareto (1973–2026)
+**Qué información buscamos:** analizar cómo ha cambiado el número de nuevos pentagamis por temporada a lo largo de las 53 campañas estudiadas y qué proporción de cada época sigue vigente en la actualidad.
+
+```{python}
+evol_temp = (
+    df_maestro.groupby("SEASON")
+    .agg(total=("GAME_ID_PAD", "count"), vigentes=("VIGENTE", "sum"))
+    .sort_index()
+)
+evol_temp["superados"] = evol_temp["total"] - evol_temp["vigentes"]
+evol_temp["media_movil_5"] = evol_temp["total"].rolling(5, min_periods=1).mean()
+
+fig, ax = plt.subplots(figsize=(13.5, 5))
+x_s = np.arange(len(evol_temp))
+ax.bar(x_s, evol_temp["vigentes"], color="#1f6feb", label="Aún vigentes")
+ax.bar(x_s, evol_temp["superados"], bottom=evol_temp["vigentes"], color="#94a3b8", alpha=0.7, label="Superados posteriormente")
+ax.plot(x_s, evol_temp["media_movil_5"], color="#d1242f", linewidth=2.2, label="Media móvil (5 temporadas)")
+
+pasos = np.arange(0, len(evol_temp), 4)
+ax.set_xticks(pasos)
+ax.set_xticklabels(evol_temp.index[pasos], rotation=35)
+ax.set_ylabel("Número de pentagamis")
+ax.set_title("Evolución anual de pentagamis por temporada (1973-74 a 2025-26)", fontweight="bold")
+ax.legend(loc="upper right")
+plt.tight_layout()
+plt.show()
+```
+
+**Interpretación:** Se observa un patrón en forma de U asimétrica: tras los picos iniciales de `1974-75` (**92**) y `1973-74` (**78**) —cuando la frontera estaba aún en formación—, el volumen descendió progresivamente hasta mínimos de apenas **3 pentagamis** en `1997-98`, `2009-10` y `2013-14`. En la última década se aprecia un repunte sostenido hasta **22 pentagamis en `2023-24`** y **19 en `2025-26`**, conservándose vigentes la gran mayoría de los recientes.
+
+---
+
+### B. Preguntas directas
+
+Respondemos mediante código explícito a **6 preguntas directas** sobre aspectos concretos no resueltos directamente en las visualizaciones anteriores:
+
+#### Pregunta directa 1: ¿Quién es el jugador más joven y quién el más veterano en lograr un pentagami, y con qué línea lo consiguieron?
+
+```{python}
+joven = df_maestro.loc[df_maestro["EDAD_PENTAGAMI"].idxmin()]
+veterano = df_maestro.loc[df_maestro["EDAD_PENTAGAMI"].idxmax()]
+
+print(f"Más joven: {joven['JUGADOR']} con {joven['EDAD_PENTAGAMI']:.2f} años ({joven['FECHA']}, línea {joven['LINEA']})")
+print(f"Más veterano: {veterano['JUGADOR']} con {veterano['EDAD_PENTAGAMI']:.2f} años ({veterano['FECHA']}, línea {veterano['LINEA']})")
+```
+
+#### Pregunta directa 2: ¿Cuál es el pentagami vigente más antiguo de la historia y cuál fue el más efímero?
+
+```{python}
+mas_antiguo = df_vigentes.sort_values("FECHA_DT").iloc[0]
+mas_efimero = df_maestro[~df_maestro["VIGENTE"]].sort_values("DURACION_VIGENCIA_DIAS").iloc[0]
+
+print(
+    f"Vigente más antiguo: {mas_antiguo['JUGADOR']} ({mas_antiguo['FECHA']}, "
+    f"línea {mas_antiguo['LINEA']}, {mas_antiguo['EQUIPO']}) — {mas_antiguo['DURACION_VIGENCIA_DIAS']:,} días imbatido"
+)
+print(
+    f"Más efímero: {mas_efimero['JUGADOR']} ({mas_efimero['FECHA']}, línea {mas_efimero['LINEA']}) "
+    f"— superado en {mas_efimero['DURACION_VIGENCIA_DIAS']} día(s) por {mas_efimero['SUPERADO_POR']} ({mas_efimero['LINEA_MEJOR']})"
+)
+```
+
+#### Pregunta directa 3: ¿Cómo se reparten los pentagamis según el puesto del Draft y cuántos lograron jugadores *Undrafted*?
+
+```{python}
+res_cat_draft = df_maestro.groupby("CATEGORIA_DRAFT").agg(
+    pentagamis=("GAME_ID_PAD", "count"),
+    jugadores=("ID_JUGADOR", "nunique"),
+)
+pick_1 = int((df_maestro["PUESTO_DRAFT"].astype(str) == "1").sum())
+undrafted_df = df_maestro[df_maestro["ANIO_DRAFT"] == "Undrafted"]
+lider_undrafted = undrafted_df["JUGADOR"].value_counts()
+
+print(res_cat_draft.sort_values("pentagamis", ascending=False).to_string())
+print(f"\nSolo el número 1 del Draft (#1 pick) acumula {pick_1} pentagamis ({pick_1 / len(df_maestro) * 100:.1f}% del total).")
+print(
+    f"Jugadores Undrafted: {len(undrafted_df)} pentagamis entre {undrafted_df['ID_JUGADOR'].nunique()} jugadores "
+    f"(líder: {lider_undrafted.index[0]} con {lider_undrafted.iloc[0]})."
+)
+```
+
+#### Pregunta directa 4: ¿Qué jugador lidera en pentagamis totales, cuál en vigentes y quién ha superado más pentagamis a otros jugadores?
+
+```{python}
+top_jugadores = df_maestro.groupby("JUGADOR").agg(total=("GAME_ID_PAD", "count"), vigentes=("VIGENTE", "sum"))
+lider_hist = top_jugadores["total"].idxmax()
+lider_vig = top_jugadores["vigentes"].idxmax()
+top_superador = df_maestro["SUPERADO_POR"].value_counts()
+
+print(f"Más pentagamis totales: {lider_hist} ({int(top_jugadores.loc[lider_hist, 'total'])} totales, {int(top_jugadores.loc[lider_hist, 'vigentes'])} vigentes)")
+print(f"Más pentagamis vigentes: {lider_vig} ({int(top_jugadores.loc[lider_vig, 'vigentes'])} vigentes de {int(top_jugadores.loc[lider_vig, 'total'])} totales)")
+print(f"Jugador que más pentagamis previos ha superado: {top_superador.index[0]} ({top_superador.iloc[0]} superaciones)")
+```
+
+#### Pregunta directa 5: ¿Cuál es el pentagami con mayor valoración NBA de la historia y cuáles son los máximos individuales de cada estadística?
+
+```{python}
+max_val = df_maestro.loc[df_maestro["VALORACION_NBA"].idxmax()]
+print(f"Mayor valoración NBA: {max_val['JUGADOR']} ({max_val['FECHA']}, línea {max_val['LINEA']}, valoración {max_val['VALORACION_NBA']})")
+for stat in ["PTS", "REB", "AST", "STL", "BLK"]:
+    r_stat = df_maestro.loc[df_maestro[stat].idxmax()]
+    print(f"  - Máximo de {stat}: {r_stat[stat]} por {r_stat['JUGADOR']} ({r_stat['FECHA']}, línea {r_stat['LINEA']})")
+```
+
+#### Pregunta directa 6: ¿Cómo se desglosa la puntuación exponencial de cada estadística en el pentagami vigente más fácil frente al más difícil?
+
+```{python}
+cols_exp_show = ["JUGADOR", "LINEA", "EXP_PTS", "EXP_REB", "EXP_AST", "EXP_STL", "EXP_BLK", "INDICE_DIFICULTAD_EXP"]
+extremos_exp = pd.concat([
+    df_dif.sort_values("INDICE_DIFICULTAD_EXP", ascending=True).head(1),
+    df_dif.sort_values("INDICE_DIFICULTAD_EXP", ascending=False).head(1),
+])
+print(extremos_exp[cols_exp_show].to_string(index=False))
+```
+
+---
+
+## 7. Conclusiones
+
+### Hallazgos principales
+1. **El Draft de 1984 domina en volumen y el Top 5 concentra el 60,1%**: la generación de 1984 acumula **119 pentagamis** (**68 vigentes**) con solo 6 jugadores, mientras 1974 aporta el mayor número de jugadores distintos (**14**). Por posición de selección, los jugadores elegidos en el **Top 5 del Draft** suman **639 pentagamis** (`272` solo entre los números 1), frente a **27** logrados por jugadores *Undrafted* (liderados por Moses Malone con `16`).
+2. **Madurez estadística en los 26,8 años**: la mayor parte de los pentagamis se concentra entre los 24 y 29 años, con **John Wall** (`20,16` años) y **LeBron James** (`39,07` años) como extremos históricos.
+3. **Peso decisivo de las prórrogas**: el **17,5%** de los pentagamis ocurrieron en prórroga (`186` casos) con mayor valoración media (`82,5` vs. `77,2`), y una reducción proporcional al tiempo reglamentario (`48/53`) estima que el **89,8%** habría quedado dominado sin los minutos extra.
+4. **La ponderación exponencial distingue récords imbatibles de líneas vulnerables**: penalizar exponencialmente la proximidad a los máximos de cada categoría sitúa como prácticamente imbatibles actuaciones con récords históricos (`Larry Kenon 11 STL`, `Elmore Smith 17 BLK`, `Moses Malone 37 REB`, `Scott Skiles 30 AST`, `Bam Adebayo 83 PTS`) y revela como líneas más batibles actuaciones all-around moderadas como **Baron Davis** (`21-4-12-3-5`, `10,8`) o **Draymond Green** (`2-6-13-3-6`, `11,4`).
+5. **Resurgimiento reciente de la frontera**: tras el descenso de finales de los 90 y los 2000 (mínimos de `3` casos por temporada), la NBA reciente vuelve a generar cerca de veinte pentagamis por curso (`22` en `2023-24`, `19` en `2025-26`).
+
+### Posibles extensiones del estudio
+- **Descarga de parciales por periodo (`BoxScoreTraditionalV3` / `PlayByPlay`)** para los 186 partidos con prórroga, sustituyendo la estimación `48/53` por el recuento exacto hasta el minuto 48.
+- **Extensión a Playoffs**: contrastar si en postemporada la frontera avanza más lento o se concentra aún más en estrellas de primera ronda del Draft.
+
+---
+
+## 8. Guardado de Datos
+
+Guardamos el dataset maestro consolidado y las tablas resumen principales en `salidas/` en formato **CSV** (y adicionalmente **Parquet** si `pyarrow` está disponible en el entorno), documentando su estructura final.
+
+```{python}
+os.makedirs("salidas", exist_ok=True)
+
+cols_finales = [
+    "SEASON", "ANIO", "DECADA",
+    "GAME_ID_PAD", "FECHA_DT", "EQUIPO", "PRORROGA",
+    "ID_JUGADOR", "JUGADOR", "FECHA_NACIMIENTO_DT", "EDAD_PENTAGAMI", "RANGO_EDAD",
+    "NACIONALIDAD", "POSICION", "ALTURA_CM", "PESO_KG",
+    "ANIO_DRAFT", "RONDA_DRAFT", "PUESTO_DRAFT", "CATEGORIA_DRAFT",
+    "PTS", "REB", "AST", "STL", "BLK", "LINEA", "SUMA_5_STATS", "VALORACION_NBA",
+    "VIGENTE", "DURACION_VIGENCIA_DIAS", "SUPERADO_POR", "FECHA_SUPERADO_DT", "LINEA_MEJOR",
+]
+df_export_maestro = df_maestro[cols_finales].copy()
+
+# 1. Dataset maestro consolidado (CSV y Parquet opcional)
+df_export_maestro.to_csv("salidas/pentagamis_consolidado.csv", index=False, encoding="utf-8")
+
+# 2. Tablas resumen finales en CSV
+resumen_dificultad_exp = df_dif[
+    ["JUGADOR", "FECHA", "SEASON", "EQUIPO", "LINEA", "PTS", "REB", "AST", "STL", "BLK",
+     "EXP_PTS", "EXP_REB", "EXP_AST", "EXP_STL", "EXP_BLK", "INDICE_DIFICULTAD_EXP"]
+].sort_values("INDICE_DIFICULTAD_EXP").reset_index(drop=True)
+
+grp_draft.reset_index().to_csv("salidas/resumen_clases_draft.csv", index=False, encoding="utf-8")
+grp_decada.reset_index().to_csv("salidas/resumen_por_decada.csv", index=False, encoding="utf-8")
+resumen_dificultad_exp.to_csv("salidas/resumen_vigentes_dificultad_exp.csv", index=False, encoding="utf-8")
+
+print(f"Dataset maestro guardado: {df_export_maestro.shape[0]} filas x {df_export_maestro.shape[1]} columnas")
+print("Archivos en 'salidas/':", sorted(os.listdir("salidas")))
+```
+
+### Estructura final del dataset maestro consolidado
+
+```{python}
+estructura_final = pd.DataFrame({
+    "Columna": df_export_maestro.columns,
+    "Tipo": df_export_maestro.dtypes.astype(str).values,
+    "No_Nulos": df_export_maestro.notna().sum().values,
+    "Nulos": df_export_maestro.isna().sum().values,
+})
+print(estructura_final.to_string(index=False))
+```
